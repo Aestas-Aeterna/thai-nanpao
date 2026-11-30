@@ -397,7 +397,7 @@ h1,h2{font-weight:500 !important}
 
 
 :is(h1,h2,h3,.post-t,.t-name):lang(zh),:lang(zh) p[style*="clamp(22px"]{word-break:normal;overflow-wrap:normal;line-break:strict;text-wrap:balance}
-.ab-h1:lang(zh){max-width:none;text-wrap:balance !important;font-size:clamp(32px,3.9vw,56px) !important}
+.ab-h1:lang(zh){max-width:none;text-wrap:balance !important;font-size:clamp(32px,3.4vw,48px) !important}
 
 
 .site-f .f-top{grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:40px 56px;padding:64px 0 48px}
@@ -494,6 +494,111 @@ a.btn.ghost{display:inline-flex;align-items:center;text-decoration:none}
 .faq-legal .legal h2{font-size:18px !important;font-weight:500 !important}
 @media (max-width:980px){.faq-grid{grid-template-columns:minmax(0,1fr);gap:40px}.faq-aside{position:static}}
 
+
+.crumb{align-items:center}
+@media (max-width:760px){.site-f .f-cols a{display:block;min-height:0 !important;padding:10px 0;line-height:24px;overflow-wrap:normal}}
+
+
+@media (max-width:560px){.tile{grid-template-columns:112px minmax(0,1fr) !important}.tile>div:first-child{width:112px}}
+@media (max-width:760px){
+ .posts .post{grid-template-columns:112px minmax(0,1fr) !important;column-gap:16px !important}
+ .posts .post>div:first-child{aspect-ratio:4/3 !important}
+ main:not(.lc) h2:is([style*="clamp(24px"]),.ab-h,.sec h2,.legal h2{font-size:20px !important;line-height:1.35 !important}
+ .p-intro{gap:20px !important}
+}
+
+
+.panel{padding-top:32px !important}
+.tab{min-width:44px}
+.flt-m{border-top:0 !important}
+
+
+.kc-card{border-top-color:var(--line-2) !important}
+.faq-aside{border-top:1px solid var(--line-2) !important}
+
+
+@media (min-width:1200px){
+ .pi-hd,.pi-body{grid-template-columns:minmax(0,520px) minmax(0,1fr) !important}
+ main:has(.pi-hd) .sds-row{margin-left:592px}
+}
+@media (min-width:601px){.rel .card b{min-height:2.8em}}
+@media (min-width:1200px) and (max-width:1600px){.linefab{width:88px !important;right:12px !important}}
+
+
+.blog .post-tx{flex:1}
+.tile>div:last-child{flex:1}
+.tile .go{margin-top:auto !important}
+.soon-list{column-gap:24px !important}
+@media (max-width:1200px){.soon-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:980px){.soon-list{column-gap:16px !important}}
+@media (max-width:640px){.soon-list{grid-template-columns:minmax(0,1fr)}}
+.soon-h{margin:0 !important;font-size:20px !important;font-weight:500 !important;line-height:1.35;color:var(--ink) !important}
+
+
+.mk-bar{display:flex;align-items:flex-end;gap:12px 40px;border-bottom:1px solid var(--line-2);margin:0 0 48px}
+.mk-bar .mk{border-bottom:0 !important;margin:0 !important}
+.mk-bar .cat-link{margin-left:auto;margin-bottom:12px}
+@media (max-width:760px){
+ .mk-bar{flex-direction:column;align-items:stretch;border-bottom:0;margin-bottom:32px;gap:16px}
+ .mk-bar .cat-link{order:-1;margin:0;align-self:flex-start}
+ .mk-bar .mk{border-bottom:1px solid var(--line-2) !important}
+}
+main .ixl a{grid-template-columns:minmax(0,260px) minmax(0,1fr);padding:18px 0}
+main .ixl a i{display:none}
+@media (max-width:760px){main .ixl a{grid-template-columns:minmax(0,1fr)}main .ixl a span{grid-column:1;grid-row:2}}
+
+
+.cmp-m{display:none}
+@media (max-width:760px){
+ .ind-tw{display:none !important}
+ .cmp-m{display:flex;flex-direction:column;gap:32px}
+ .cmp-c{border-top:1px solid var(--line-2)}
+ .cmp-t{margin:0;padding:14px 0 4px;font-size:18px;font-weight:500;color:var(--ink)}
+ .cmp-dl{margin:0}
+ .cmp-dl>div{display:grid;grid-template-columns:38% minmax(0,1fr);gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+ .cmp-dl>div:last-child{border-bottom:0}
+ .cmp-dl dt{font-size:14px;font-weight:500;color:var(--ink-2)}
+ .cmp-dl dd{margin:0;font-size:15px;line-height:1.6;color:var(--ink-body);font-variant-numeric:tabular-nums}
+}
+
+
+.ab-lead-blk{display:flex;flex-direction:column;gap:16px}
+.ab-lead-p{margin:0;font-size:clamp(18px,1.6vw,21px);line-height:1.7;color:var(--ink-2);max-width:40em}
+.ab-div-h{margin:0;font-size:24px;font-weight:500;line-height:1.35}
+.ab-div-p{display:flex;flex-direction:column;gap:12px}
+.ab-div-p p{margin:0;font-size:16px;line-height:1.75;color:var(--ink-2)}
+@media (max-width:760px){
+ .ab-div-h{font-size:20px}
+ .ab-stats{grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:24px 20px !important}
+ .ab-stats>div>span:first-child{font-size:36px !important}
+}
+
+
+@media (min-width:981px){
+ .ct-grid{align-items:stretch}
+ .ct-map{height:100%}
+ .ct-map>div{aspect-ratio:auto !important;min-height:420px;height:100%}
+}
+@media (max-width:760px){.ct-info .btn.red{align-self:stretch}.ct-a{display:inline-block;padding:11px 0}}
+
+
+.faq-main{min-width:0}
+.faq-main .legal{margin-top:96px;padding-top:0 !important;max-width:none}
+@media (max-width:760px){.faq-main .legal{margin-top:64px}}
+
+
+.note-h,.ab-lead .ab-k{font-size:18px !important;color:var(--ink) !important}
+@media (min-width:1100px){
+ .sol-grid.sol-knw{display:block}
+ .sol-knw .sol-aside{position:static;margin-top:var(--sy);padding-top:var(--sy);border-top:1px solid var(--line-2)}
+ .sol-knw .sol-aside h2{font-size:clamp(26px,2.6vw,34px) !important;margin-bottom:var(--hg)}
+ .sol-knw .sol-set{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:32px;border-top:0}
+ .sol-knw .sol-aside .p-cta .btn.red{flex:0 0 auto}
+ .sol-knw .kt-multi .kt-wrap{width:min(1208px,calc(100vw - 112px))}
+ .sol-knw .ab-lead{box-sizing:border-box;width:min(1208px,calc(100vw - 112px));padding-right:calc(min(1208px,calc(100vw - 112px)) - 820px) !important}
+}
+.panel .sub.dup{display:none !important}
+
 </style>
 </head>
 <body>
@@ -552,7 +657,7 @@ a.btn.ghost{display:inline-flex;align-items:center;text-decoration:none}
 <section style="padding: 72px 0 0">
 <div class="wrap" style="display: flex; flex-wrap: wrap; gap: 48px 80px; align-items: center">
 <div style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 28px">
-<h1 class="ab-h1" style="margin: 0; font-size: clamp(40px, 4.6vw, 64px); line-height: 1.22; font-weight: 600; letter-spacing: -0.02em; text-wrap: balance">ผู้เชี่ยวชาญด้านกาวและเรซินจากไต้หวัน</h1>
+<h1 class="ab-h1" style="margin: 0; font-size: clamp(32px, 3.4vw, 48px); line-height: 1.22; font-weight: 600; letter-spacing: -0.02em; text-wrap: balance">ผู้เชี่ยวชาญด้านกาวและเรซินจากไต้หวัน</h1>
 <p style="margin: 0; max-width: 30em; color: var(--ink-2); font-size: 18px">NANPAO เป็นแบรนด์กาวอันดับหนึ่งของไต้หวัน และเป็นหนึ่งในสามแบรนด์กาวรองเท้าชั้นนำของโลก โดยประเทศไทยเป็นฐานแห่งแรกของ NANPAO นอกไต้หวันตั้งแต่ปี 1987</p>
 </div>
 <img fetchpriority="high" src="../assets/10d56b0350c4b6d8.webp" alt="ถังปฏิกรณ์ในโรงงาน NANPAO" style="flex: 1 1 420px; min-width: 0; max-width: 640px; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 4px; display: block">
@@ -560,23 +665,24 @@ a.btn.ghost{display:inline-flex;align-items:center;text-decoration:none}
 </section>
 <section style="padding: var(--sy) 0 0">
 <div class="wrap rv" style="display: flex; flex-direction: column; gap: var(--hg)">
+<div class="ab-lead-blk">
 <h2 style="margin: 0; font-size: clamp(30px, 3.4vw, 44px); line-height: 1.3; font-weight: 600; letter-spacing: -0.015em; max-width: 22ch">สามธุรกิจหลัก บนความเชี่ยวชาญเดียวกัน</h2>
+<p class="ab-lead-p">ด้วยความเชี่ยวชาญดังกล่าว เราจึงเข้าใจความต้องการของลูกค้าได้อย่างลึกซึ้ง</p>
+</div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 40px 56px">
 <div style="display: flex; flex-direction: column; gap: 10px; padding-top: 20px; border-top: 1px solid var(--ink);">
-<span style="font-size: 26px; font-weight: 500; line-height: 1.35">กาวรองเท้า</span>
-<span style="font-size: 16px; color: var(--ink-2); white-space: pre-line">หนึ่งในสามแบรนด์กาวรองเท้าชั้นนำของโลก รองรับความต้องการของอุตสาหกรรมการผลิตรองเท้าทั่วโลก</span>
+<h3 class="ab-div-h">กาวรองเท้า</h3>
+<div class="ab-div-p"><p>หนึ่งในสามแบรนด์กาวรองเท้าชั้นนำของโลก รองรับความต้องการของอุตสาหกรรมการผลิตรองเท้าทั่วโลก</p></div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 10px; padding-top: 20px; border-top: 1px solid var(--ink);">
-<span style="font-size: 26px; font-weight: 500; line-height: 1.35">กาวอุตสาหกรรม</span>
-<span style="font-size: 16px; color: var(--ink-2); white-space: pre-line">NANPAO เป็นแบรนด์ชั้นนำระดับโลกด้านกาวอุตสาหกรรมและกาวยาง มีกลุ่มผลิตภัณฑ์ที่ครบถ้วนที่สุดในอุตสาหกรรม มุ่งมั่นมอบโซลูชันด้านกาวที่ยอดเยี่ยมแก่ลูกค้า ด้วยเทคโนโลยีที่ก้าวหน้า คุณภาพที่สม่ำเสมอ และบริการที่ใส่ใจ เราจึงเป็นพันธมิตรที่ไว้วางใจได้สำหรับความสำเร็จทางธุรกิจของคุณ
-กาวอุตสาหกรรมและกาวยางของเราเหมาะสำหรับงานไม้ สิ่งทอ ผลิตภัณฑ์กระดาษ หนัง ก่อสร้าง ผลิตภัณฑ์สุขอนามัย โลหะ พลาสติก บรรจุภัณฑ์ และฮาร์ดแวร์</span>
+<h3 class="ab-div-h">กาวอุตสาหกรรม</h3>
+<div class="ab-div-p"><p>NANPAO เป็นแบรนด์ชั้นนำระดับโลกด้านกาวอุตสาหกรรมและกาวยาง มีกลุ่มผลิตภัณฑ์ที่ครบถ้วนที่สุดในอุตสาหกรรม มุ่งมั่นมอบโซลูชันด้านกาวที่ยอดเยี่ยมแก่ลูกค้า ด้วยเทคโนโลยีที่ก้าวหน้า คุณภาพที่สม่ำเสมอ และบริการที่ใส่ใจ เราจึงเป็นพันธมิตรที่ไว้วางใจได้สำหรับความสำเร็จทางธุรกิจของคุณ</p><p>กาวอุตสาหกรรมและกาวยางของเราเหมาะสำหรับงานไม้ สิ่งทอ ผลิตภัณฑ์กระดาษ หนัง ก่อสร้าง ผลิตภัณฑ์สุขอนามัย โลหะ พลาสติก บรรจุภัณฑ์ และฮาร์ดแวร์</p></div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 10px; padding-top: 20px; border-top: 1px solid var(--ink);">
-<span style="font-size: 26px; font-weight: 500; line-height: 1.35">เคมีภัณฑ์ก่อสร้าง</span>
-<span style="font-size: 16px; color: var(--ink-2); white-space: pre-line">บริการครบวงจรที่ตอบสนองทุกความต้องการของลูกค้า ด้วยฐานการผลิตทั่วโลก เราพร้อมส่งมอบวัสดุที่มีทั้งคุณภาพและความคุ้มค่า และเป็นพันธมิตรที่คุณไว้วางใจได้</span>
+<h3 class="ab-div-h">เคมีภัณฑ์ก่อสร้าง</h3>
+<div class="ab-div-p"><p>บริการครบวงจรที่ตอบสนองทุกความต้องการของลูกค้า ด้วยฐานการผลิตทั่วโลก เราพร้อมส่งมอบวัสดุที่มีทั้งคุณภาพและความคุ้มค่า และเป็นพันธมิตรที่คุณไว้วางใจได้</p></div>
 </div>
 </div>
-<p style="margin: 0; font-size: clamp(22px, 2.2vw, 28px); line-height: 1.6; font-weight: 500; max-width: 38em">ด้วยความเชี่ยวชาญดังกล่าว เราจึงเข้าใจความต้องการของลูกค้าได้อย่างลึกซึ้ง</p>
 </div>
 </section>
 <section style="padding: var(--sy) 0">

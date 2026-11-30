@@ -575,7 +575,7 @@ h1,h2{font-weight:500 !important}
 
 
 :is(h1,h2,h3,.post-t,.t-name):lang(zh),:lang(zh) p[style*="clamp(22px"]{word-break:normal;overflow-wrap:normal;line-break:strict;text-wrap:balance}
-.ab-h1:lang(zh){max-width:none;text-wrap:balance !important;font-size:clamp(32px,3.9vw,56px) !important}
+.ab-h1:lang(zh){max-width:none;text-wrap:balance !important;font-size:clamp(32px,3.4vw,48px) !important}
 
 
 .site-f .f-top{grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:40px 56px;padding:64px 0 48px}
@@ -672,6 +672,111 @@ a.btn.ghost{display:inline-flex;align-items:center;text-decoration:none}
 .faq-legal .legal h2{font-size:18px !important;font-weight:500 !important}
 @media (max-width:980px){.faq-grid{grid-template-columns:minmax(0,1fr);gap:40px}.faq-aside{position:static}}
 
+
+.crumb{align-items:center}
+@media (max-width:760px){.site-f .f-cols a{display:block;min-height:0 !important;padding:10px 0;line-height:24px;overflow-wrap:normal}}
+
+
+@media (max-width:560px){.tile{grid-template-columns:112px minmax(0,1fr) !important}.tile>div:first-child{width:112px}}
+@media (max-width:760px){
+ .posts .post{grid-template-columns:112px minmax(0,1fr) !important;column-gap:16px !important}
+ .posts .post>div:first-child{aspect-ratio:4/3 !important}
+ main:not(.lc) h2:is([style*="clamp(24px"]),.ab-h,.sec h2,.legal h2{font-size:20px !important;line-height:1.35 !important}
+ .p-intro{gap:20px !important}
+}
+
+
+.panel{padding-top:32px !important}
+.tab{min-width:44px}
+.flt-m{border-top:0 !important}
+
+
+.kc-card{border-top-color:var(--line-2) !important}
+.faq-aside{border-top:1px solid var(--line-2) !important}
+
+
+@media (min-width:1200px){
+ .pi-hd,.pi-body{grid-template-columns:minmax(0,520px) minmax(0,1fr) !important}
+ main:has(.pi-hd) .sds-row{margin-left:592px}
+}
+@media (min-width:601px){.rel .card b{min-height:2.8em}}
+@media (min-width:1200px) and (max-width:1600px){.linefab{width:88px !important;right:12px !important}}
+
+
+.blog .post-tx{flex:1}
+.tile>div:last-child{flex:1}
+.tile .go{margin-top:auto !important}
+.soon-list{column-gap:24px !important}
+@media (max-width:1200px){.soon-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:980px){.soon-list{column-gap:16px !important}}
+@media (max-width:640px){.soon-list{grid-template-columns:minmax(0,1fr)}}
+.soon-h{margin:0 !important;font-size:20px !important;font-weight:500 !important;line-height:1.35;color:var(--ink) !important}
+
+
+.mk-bar{display:flex;align-items:flex-end;gap:12px 40px;border-bottom:1px solid var(--line-2);margin:0 0 48px}
+.mk-bar .mk{border-bottom:0 !important;margin:0 !important}
+.mk-bar .cat-link{margin-left:auto;margin-bottom:12px}
+@media (max-width:760px){
+ .mk-bar{flex-direction:column;align-items:stretch;border-bottom:0;margin-bottom:32px;gap:16px}
+ .mk-bar .cat-link{order:-1;margin:0;align-self:flex-start}
+ .mk-bar .mk{border-bottom:1px solid var(--line-2) !important}
+}
+main .ixl a{grid-template-columns:minmax(0,260px) minmax(0,1fr);padding:18px 0}
+main .ixl a i{display:none}
+@media (max-width:760px){main .ixl a{grid-template-columns:minmax(0,1fr)}main .ixl a span{grid-column:1;grid-row:2}}
+
+
+.cmp-m{display:none}
+@media (max-width:760px){
+ .ind-tw{display:none !important}
+ .cmp-m{display:flex;flex-direction:column;gap:32px}
+ .cmp-c{border-top:1px solid var(--line-2)}
+ .cmp-t{margin:0;padding:14px 0 4px;font-size:18px;font-weight:500;color:var(--ink)}
+ .cmp-dl{margin:0}
+ .cmp-dl>div{display:grid;grid-template-columns:38% minmax(0,1fr);gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+ .cmp-dl>div:last-child{border-bottom:0}
+ .cmp-dl dt{font-size:14px;font-weight:500;color:var(--ink-2)}
+ .cmp-dl dd{margin:0;font-size:15px;line-height:1.6;color:var(--ink-body);font-variant-numeric:tabular-nums}
+}
+
+
+.ab-lead-blk{display:flex;flex-direction:column;gap:16px}
+.ab-lead-p{margin:0;font-size:clamp(18px,1.6vw,21px);line-height:1.7;color:var(--ink-2);max-width:40em}
+.ab-div-h{margin:0;font-size:24px;font-weight:500;line-height:1.35}
+.ab-div-p{display:flex;flex-direction:column;gap:12px}
+.ab-div-p p{margin:0;font-size:16px;line-height:1.75;color:var(--ink-2)}
+@media (max-width:760px){
+ .ab-div-h{font-size:20px}
+ .ab-stats{grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:24px 20px !important}
+ .ab-stats>div>span:first-child{font-size:36px !important}
+}
+
+
+@media (min-width:981px){
+ .ct-grid{align-items:stretch}
+ .ct-map{height:100%}
+ .ct-map>div{aspect-ratio:auto !important;min-height:420px;height:100%}
+}
+@media (max-width:760px){.ct-info .btn.red{align-self:stretch}.ct-a{display:inline-block;padding:11px 0}}
+
+
+.faq-main{min-width:0}
+.faq-main .legal{margin-top:96px;padding-top:0 !important;max-width:none}
+@media (max-width:760px){.faq-main .legal{margin-top:64px}}
+
+
+.note-h,.ab-lead .ab-k{font-size:18px !important;color:var(--ink) !important}
+@media (min-width:1100px){
+ .sol-grid.sol-knw{display:block}
+ .sol-knw .sol-aside{position:static;margin-top:var(--sy);padding-top:var(--sy);border-top:1px solid var(--line-2)}
+ .sol-knw .sol-aside h2{font-size:clamp(26px,2.6vw,34px) !important;margin-bottom:var(--hg)}
+ .sol-knw .sol-set{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:32px;border-top:0}
+ .sol-knw .sol-aside .p-cta .btn.red{flex:0 0 auto}
+ .sol-knw .kt-multi .kt-wrap{width:min(1208px,calc(100vw - 112px))}
+ .sol-knw .ab-lead{box-sizing:border-box;width:min(1208px,calc(100vw - 112px));padding-right:calc(min(1208px,calc(100vw - 112px)) - 820px) !important}
+}
+.panel .sub.dup{display:none !important}
+
 </style>
 </head>
 <body>
@@ -731,11 +836,13 @@ a.btn.ghost{display:inline-flex;align-items:center;text-decoration:none}
 <div class="lst-hd">
 <h1 class="p-h1">製品</h1>
 <p id="lst-intro" data-c="住宅用の防水・補修・床用製品を、カテゴリーとシリーズからお探しいただけます。" data-i="プロ用の防水・床材製品、粉体塗料、接着剤。施工業者、塗装工場、製造業の皆様向けです。お見積りは LINE でお気軽にご依頼ください。" style="margin: 0; font-size: 18px; color: var(--ink-2)">住宅用の防水・補修・床用製品を、カテゴリーとシリーズからお探しいただけます。</p>
-<a class="btn ghost cat-link" href="../catalog/NANPAO-Catalog-JA.pdf" target="_blank" rel="noopener" type="application/pdf">全製品カタログ</a>
 </div>
+<div class="mk-bar">
 <div class="mk" role="tablist" aria-label="製品">
 <button type="button" role="tab" id="tab-mkc" aria-controls="mk-c" tabindex="0" aria-selected="true">住宅用製品</button>
 <button type="button" role="tab" id="tab-mki" aria-controls="mk-ind" tabindex="-1" aria-selected="false">工業用製品</button>
+</div>
+<a class="btn ghost cat-link" href="../catalog/NANPAO-Catalog-JA.pdf" target="_blank" rel="noopener" type="application/pdf">全製品カタログ</a>
 </div>
 <div id="mk-c" role="tabpanel" aria-labelledby="tab-mkc" style="">
 <div class="lst">
@@ -783,19 +890,19 @@ a.btn.ghost{display:inline-flex;align-items:center;text-decoration:none}
 <div class="lst-main">
 <div class="lst-cur"><h2>すべての住宅用製品</h2><p></p></div>
 <div class="cards">
-<a class="card" href="c-pp.html" data-tags="all line-c c-base s-max"><div class="media"><img src="../assets/2332f6bf00d72b16.webp" alt="" loading="lazy" srcset="../assets/2332f6bf00d72b16-400.webp 400w, ../assets/2332f6bf00d72b16-800.webp 800w, ../assets/2332f6bf00d72b16.webp 1200w" sizes="(max-width: 760px) 50vw, 400px"></div><span class="badge">住宅用</span><b>Nanpao PU PRIMER</b><span>多機能 PU 防水プライマー</span></a>
-<a class="card" href="c-roof.html" data-tags="all line-c c-wp s-max"><div class="media"><img src="../assets/e9cb85d45affc376.webp" alt="" loading="lazy" srcset="../assets/e9cb85d45affc376-400.webp 400w, ../assets/e9cb85d45affc376-800.webp 800w, ../assets/e9cb85d45affc376.webp 1200w" sizes="(max-width: 760px) 50vw, 400px"></div><span class="badge">住宅用</span><b>Nanpao ROOF-WATERPROOF MAX</b><span>屋上・ベランダ用高性能防水塗料</span></a>
-<a class="card" href="c-wall.html" data-tags="all line-c c-wp s-max"><div class="media"><img src="../assets/200de6789e8b065d.webp" alt="" loading="lazy" srcset="../assets/200de6789e8b065d-400.webp 400w, ../assets/200de6789e8b065d-800.webp 800w, ../assets/200de6789e8b065d.webp 1200w" sizes="(max-width: 760px) 50vw, 400px"></div><span class="badge">住宅用</span><b>Nanpao WALL-WATERPROOF MAX</b><span>外壁用多色高性能防水塗料</span></a>
-<a class="card" href="c-pool.html" data-tags="all line-c c-wp s-max"><div class="media"><img src="../assets/e4cdb5695b675cdb.webp" alt="" loading="lazy" srcset="../assets/e4cdb5695b675cdb-400.webp 400w, ../assets/e4cdb5695b675cdb-800.webp 800w, ../assets/e4cdb5695b675cdb-1200.webp 1200w, ../assets/e4cdb5695b675cdb.webp 1600w" sizes="(max-width: 760px) 50vw, 400px"></div><span class="badge">住宅用</span><b>Nanpao POOL-WATERPROOF MAX</b><span>プール・浴室・キッチン用防水塗料（屋外対応型）</span></a>
-<a class="card" href="c-cement.html" data-tags="all line-c c-wp s-max"><div class="media"><img src="../assets/0757addb51abbf1a.webp" alt="" loading="lazy" srcset="../assets/0757addb51abbf1a-400.webp 400w, ../assets/0757addb51abbf1a-800.webp 800w, ../assets/0757addb51abbf1a-1200.webp 1200w, ../assets/0757addb51abbf1a.webp 1600w" sizes="(max-width: 760px) 50vw, 400px"></div><span class="badge">住宅用</span><b>Nanpao CEMENT-WATERPROOF MAX</b><span>浴室・屋内の湿気の多い場所用弾性防水塗料</span></a>
-<a class="card" href="c-aio.html" data-tags="all line-c c-wp s-aio"><div class="media"><img src="../assets/50db638bc5963f36.webp" alt="" loading="lazy" srcset="../assets/50db638bc5963f36-400.webp 400w, ../assets/50db638bc5963f36-800.webp 800w, ../assets/50db638bc5963f36.webp 1200w" sizes="(max-width: 760px) 50vw, 400px"></div><span class="badge">住宅用</span><b>Nanpao WATERPROOF ALL IN ONE</b><span>ALL IN ONE 多機能防水・遮熱塗料</span></a>
-<a class="card" href="c-enh.html" data-tags="all line-c c-base s-aio"><div class="media"><img src="../assets/875453ce9f3aaf8d.webp" alt="" loading="lazy" srcset="../assets/875453ce9f3aaf8d-400.webp 400w, ../assets/875453ce9f3aaf8d-800.webp 800w, ../assets/875453ce9f3aaf8d.webp 1200w" sizes="(max-width: 760px) 50vw, 400px"></div><span class="badge">住宅用</span><b>Nanpao ENHANCE PLUS</b><span>ALL IN ONE シリーズ 多用途防水プライマー</span></a>
-<a class="card" href="c-ff.html" data-tags="all line-c c-fix s-easy"><div class="media"><img src="../assets/e7d4f0d3c0a0691b.webp" alt="" loading="lazy" srcset="../assets/e7d4f0d3c0a0691b-400.webp 400w, ../assets/e7d4f0d3c0a0691b-800.webp 800w, ../assets/e7d4f0d3c0a0691b.webp 1200w" sizes="(max-width: 760px) 50vw, 400px"></div><span class="badge">住宅用</span><b>Nanpao FASTFIX</b><span>施工しやすい透明防水補修塗料</span></a>
-<a class="card" href="c-flex.html" data-tags="all line-c c-seal s-easy"><div class="media"><img src="../assets/7293ca30092fe29d.webp" alt="" loading="lazy" srcset="../assets/7293ca30092fe29d-400.webp 400w, ../assets/7293ca30092fe29d-800.webp 800w, ../assets/7293ca30092fe29d.webp 1200w" sizes="(max-width: 760px) 50vw, 400px"></div><span class="badge">住宅用</span><b>Nanpao Flex PU Sealant</b><span>PU 多用途シーリング材</span></a>
-<a class="card" href="c-ep.html" data-tags="all line-c c-epoxy s-epoxy"><div class="media"><img src="../assets/bdac1febaf8f1f01.webp" alt="" loading="lazy" srcset="../assets/bdac1febaf8f1f01-400.webp 400w, ../assets/bdac1febaf8f1f01-800.webp 800w, ../assets/bdac1febaf8f1f01.webp 1200w" sizes="(max-width: 760px) 50vw, 400px"></div><span class="badge">住宅用</span><b>Nanpao EPOXY Primer</b><span>プライマー</span></a>
-<a class="card" href="c-em.html" data-tags="all line-c c-epoxy s-epoxy"><div class="media"><img src="../assets/6e3a97a3ae628f59.webp" alt="" loading="lazy" srcset="../assets/6e3a97a3ae628f59-400.webp 400w, ../assets/6e3a97a3ae628f59-800.webp 800w, ../assets/6e3a97a3ae628f59.webp 1200w" sizes="(max-width: 760px) 50vw, 400px"></div><span class="badge">住宅用</span><b>Nanpao EPOXY Middle</b><span>中塗り</span></a>
-<a class="card" href="c-et.html" data-tags="all line-c c-epoxy s-epoxy"><div class="media"><img src="../assets/fb0c044f984e41e3.webp" alt="" loading="lazy" srcset="../assets/fb0c044f984e41e3-400.webp 400w, ../assets/fb0c044f984e41e3-800.webp 800w, ../assets/fb0c044f984e41e3.webp 1200w" sizes="(max-width: 760px) 50vw, 400px"></div><span class="badge">住宅用</span><b>Nanpao EPOXY Top-coat</b><span>トップコート</span></a>
-<a class="card" href="c-eclr.html" data-tags="all line-c c-epoxy s-epoxy"><div class="media"><img src="../assets/dbdaf1ef673fac0b.webp" alt="" loading="lazy" srcset="../assets/dbdaf1ef673fac0b-400.webp 400w, ../assets/dbdaf1ef673fac0b-800.webp 800w, ../assets/dbdaf1ef673fac0b.webp 1200w" sizes="(max-width: 760px) 50vw, 400px"></div><span class="badge">住宅用</span><b>Nanpao EPOClear</b><span>セルフレベリングトップコート</span></a>
+<a class="card" href="c-pp.html" data-tags="all line-c c-base s-max"><div class="media"><img src="../assets/2332f6bf00d72b16.webp" alt="" loading="lazy" srcset="../assets/2332f6bf00d72b16-400.webp 400w, ../assets/2332f6bf00d72b16-800.webp 800w, ../assets/2332f6bf00d72b16.webp 1200w" sizes="(max-width: 600px) 112px, (max-width: 760px) 50vw, 300px"></div><span class="badge">住宅用</span><b>Nanpao PU PRIMER</b><span>多機能 PU 防水プライマー</span></a>
+<a class="card" href="c-roof.html" data-tags="all line-c c-wp s-max"><div class="media"><img src="../assets/e9cb85d45affc376.webp" alt="" loading="lazy" srcset="../assets/e9cb85d45affc376-400.webp 400w, ../assets/e9cb85d45affc376-800.webp 800w, ../assets/e9cb85d45affc376.webp 1200w" sizes="(max-width: 600px) 112px, (max-width: 760px) 50vw, 300px"></div><span class="badge">住宅用</span><b>Nanpao ROOF-WATERPROOF MAX</b><span>屋上・ベランダ用高性能防水塗料</span></a>
+<a class="card" href="c-wall.html" data-tags="all line-c c-wp s-max"><div class="media"><img src="../assets/200de6789e8b065d.webp" alt="" loading="lazy" srcset="../assets/200de6789e8b065d-400.webp 400w, ../assets/200de6789e8b065d-800.webp 800w, ../assets/200de6789e8b065d.webp 1200w" sizes="(max-width: 600px) 112px, (max-width: 760px) 50vw, 300px"></div><span class="badge">住宅用</span><b>Nanpao WALL-WATERPROOF MAX</b><span>外壁用多色高性能防水塗料</span></a>
+<a class="card" href="c-pool.html" data-tags="all line-c c-wp s-max"><div class="media"><img src="../assets/e4cdb5695b675cdb.webp" alt="" loading="lazy" srcset="../assets/e4cdb5695b675cdb-400.webp 400w, ../assets/e4cdb5695b675cdb-800.webp 800w, ../assets/e4cdb5695b675cdb-1200.webp 1200w, ../assets/e4cdb5695b675cdb.webp 1600w" sizes="(max-width: 600px) 112px, (max-width: 760px) 50vw, 300px"></div><span class="badge">住宅用</span><b>Nanpao POOL-WATERPROOF MAX</b><span>プール・浴室・キッチン用防水塗料（屋外対応型）</span></a>
+<a class="card" href="c-cement.html" data-tags="all line-c c-wp s-max"><div class="media"><img src="../assets/0757addb51abbf1a.webp" alt="" loading="lazy" srcset="../assets/0757addb51abbf1a-400.webp 400w, ../assets/0757addb51abbf1a-800.webp 800w, ../assets/0757addb51abbf1a-1200.webp 1200w, ../assets/0757addb51abbf1a.webp 1600w" sizes="(max-width: 600px) 112px, (max-width: 760px) 50vw, 300px"></div><span class="badge">住宅用</span><b>Nanpao CEMENT-WATERPROOF MAX</b><span>浴室・屋内の湿気の多い場所用弾性防水塗料</span></a>
+<a class="card" href="c-aio.html" data-tags="all line-c c-wp s-aio"><div class="media"><img src="../assets/50db638bc5963f36.webp" alt="" loading="lazy" srcset="../assets/50db638bc5963f36-400.webp 400w, ../assets/50db638bc5963f36-800.webp 800w, ../assets/50db638bc5963f36.webp 1200w" sizes="(max-width: 600px) 112px, (max-width: 760px) 50vw, 300px"></div><span class="badge">住宅用</span><b>Nanpao WATERPROOF ALL IN ONE</b><span>ALL IN ONE 多機能防水・遮熱塗料</span></a>
+<a class="card" href="c-enh.html" data-tags="all line-c c-base s-aio"><div class="media"><img src="../assets/875453ce9f3aaf8d.webp" alt="" loading="lazy" srcset="../assets/875453ce9f3aaf8d-400.webp 400w, ../assets/875453ce9f3aaf8d-800.webp 800w, ../assets/875453ce9f3aaf8d.webp 1200w" sizes="(max-width: 600px) 112px, (max-width: 760px) 50vw, 300px"></div><span class="badge">住宅用</span><b>Nanpao ENHANCE PLUS</b><span>ALL IN ONE シリーズ 多用途防水プライマー</span></a>
+<a class="card" href="c-ff.html" data-tags="all line-c c-fix s-easy"><div class="media"><img src="../assets/e7d4f0d3c0a0691b.webp" alt="" loading="lazy" srcset="../assets/e7d4f0d3c0a0691b-400.webp 400w, ../assets/e7d4f0d3c0a0691b-800.webp 800w, ../assets/e7d4f0d3c0a0691b.webp 1200w" sizes="(max-width: 600px) 112px, (max-width: 760px) 50vw, 300px"></div><span class="badge">住宅用</span><b>Nanpao FASTFIX</b><span>施工しやすい透明防水補修塗料</span></a>
+<a class="card" href="c-flex.html" data-tags="all line-c c-seal s-easy"><div class="media"><img src="../assets/7293ca30092fe29d.webp" alt="" loading="lazy" srcset="../assets/7293ca30092fe29d-400.webp 400w, ../assets/7293ca30092fe29d-800.webp 800w, ../assets/7293ca30092fe29d.webp 1200w" sizes="(max-width: 600px) 112px, (max-width: 760px) 50vw, 300px"></div><span class="badge">住宅用</span><b>Nanpao Flex PU Sealant</b><span>PU 多用途シーリング材</span></a>
+<a class="card" href="c-ep.html" data-tags="all line-c c-epoxy s-epoxy"><div class="media"><img src="../assets/bdac1febaf8f1f01.webp" alt="" loading="lazy" srcset="../assets/bdac1febaf8f1f01-400.webp 400w, ../assets/bdac1febaf8f1f01-800.webp 800w, ../assets/bdac1febaf8f1f01.webp 1200w" sizes="(max-width: 600px) 112px, (max-width: 760px) 50vw, 300px"></div><span class="badge">住宅用</span><b>Nanpao EPOXY Primer</b><span>プライマー</span></a>
+<a class="card" href="c-em.html" data-tags="all line-c c-epoxy s-epoxy"><div class="media"><img src="../assets/6e3a97a3ae628f59.webp" alt="" loading="lazy" srcset="../assets/6e3a97a3ae628f59-400.webp 400w, ../assets/6e3a97a3ae628f59-800.webp 800w, ../assets/6e3a97a3ae628f59.webp 1200w" sizes="(max-width: 600px) 112px, (max-width: 760px) 50vw, 300px"></div><span class="badge">住宅用</span><b>Nanpao EPOXY Middle</b><span>中塗り</span></a>
+<a class="card" href="c-et.html" data-tags="all line-c c-epoxy s-epoxy"><div class="media"><img src="../assets/fb0c044f984e41e3.webp" alt="" loading="lazy" srcset="../assets/fb0c044f984e41e3-400.webp 400w, ../assets/fb0c044f984e41e3-800.webp 800w, ../assets/fb0c044f984e41e3.webp 1200w" sizes="(max-width: 600px) 112px, (max-width: 760px) 50vw, 300px"></div><span class="badge">住宅用</span><b>Nanpao EPOXY Top-coat</b><span>トップコート</span></a>
+<a class="card" href="c-eclr.html" data-tags="all line-c c-epoxy s-epoxy"><div class="media"><img src="../assets/dbdaf1ef673fac0b.webp" alt="" loading="lazy" srcset="../assets/dbdaf1ef673fac0b-400.webp 400w, ../assets/dbdaf1ef673fac0b-800.webp 800w, ../assets/dbdaf1ef673fac0b.webp 1200w" sizes="(max-width: 600px) 112px, (max-width: 760px) 50vw, 300px"></div><span class="badge">住宅用</span><b>Nanpao EPOClear</b><span>セルフレベリングトップコート</span></a>
 </div>
 </div>
 </div>
@@ -830,18 +937,18 @@ a.btn.ghost{display:inline-flex;align-items:center;text-decoration:none}
 <div class="ind-b" data-tags="ind-all ind-eng" style="">
 <h3 class="ind-bh">プロ用</h3>
 <div class="cards">
-<a class="card" href="i-aio.html"><div class="media"><img src="../assets/c16c52e3b79d0da5.webp" alt="" loading="lazy" srcset="../assets/c16c52e3b79d0da5-400.webp 400w, ../assets/c16c52e3b79d0da5-800.webp 800w, ../assets/c16c52e3b79d0da5.webp 1200w" sizes="(max-width: 760px) 50vw, 400px"></div><b>Nanpao AA-10</b><span>1 液型水性弾性耐 UV 防水塗料</span></a>
-<a class="card" href="i-enh.html"><div class="media"><img src="../assets/ae34bb4087de72c3.webp" alt="" loading="lazy" srcset="../assets/ae34bb4087de72c3-400.webp 400w, ../assets/ae34bb4087de72c3-800.webp 800w, ../assets/ae34bb4087de72c3.webp 1200w" sizes="(max-width: 760px) 50vw, 400px"></div><b>Nanpao AA-29</b><span>セメント改質用有機高分子エマルション</span></a>
-<a class="card" href="i-ep.html"><div class="media"><img src="../assets/68804923191f3e85.webp" alt="" loading="lazy" srcset="../assets/68804923191f3e85-400.webp 400w, ../assets/68804923191f3e85-800.webp 800w, ../assets/68804923191f3e85.webp 1200w" sizes="(max-width: 760px) 50vw, 400px"></div><b>Nanpao E401</b><span>プライマー</span></a>
-<a class="card" href="i-em.html"><div class="media"><img src="../assets/4d73b1d10c7b9d96.webp" alt="" loading="lazy" srcset="../assets/4d73b1d10c7b9d96-400.webp 400w, ../assets/4d73b1d10c7b9d96-800.webp 800w, ../assets/4d73b1d10c7b9d96.webp 1200w" sizes="(max-width: 760px) 50vw, 400px"></div><b>Nanpao E402</b><span>中塗り</span></a>
-<a class="card" href="i-et.html"><div class="media"><img src="../assets/ddaf9b1becee250b.webp" alt="" loading="lazy" srcset="../assets/ddaf9b1becee250b-400.webp 400w, ../assets/ddaf9b1becee250b-800.webp 800w, ../assets/ddaf9b1becee250b.webp 1200w" sizes="(max-width: 760px) 50vw, 400px"></div><b>Nanpao E403</b><span>トップコート</span></a>
-<a class="card" href="i-eclr.html"><div class="media"><img src="../assets/bf86944d62e915fc.webp" alt="" loading="lazy" srcset="../assets/bf86944d62e915fc-400.webp 400w, ../assets/bf86944d62e915fc-800.webp 800w, ../assets/bf86944d62e915fc.webp 1200w" sizes="(max-width: 760px) 50vw, 400px"></div><b>Nanpao E403S</b><span>セルフレベリングトップコート</span></a>
-<a class="card" href="i-pp.html"><div class="media"><img src="../assets/289dfefad14a1c3c.webp" alt="" loading="lazy" srcset="../assets/289dfefad14a1c3c-400.webp 400w, ../assets/289dfefad14a1c3c-800.webp 800w, ../assets/289dfefad14a1c3c.webp 1200w" sizes="(max-width: 760px) 50vw, 400px"></div><b>Nanpao PU PRIMER</b><span>1 液型湿気硬化形 PU プライマー</span></a>
-<a class="card" href="i-ff.html"><div class="media"><img src="../assets/3296459509f3a6c7.webp" alt="" loading="lazy" srcset="../assets/3296459509f3a6c7-400.webp 400w, ../assets/3296459509f3a6c7-800.webp 800w, ../assets/3296459509f3a6c7.webp 1200w" sizes="(max-width: 760px) 50vw, 400px"></div><b>Nanpao TR-390</b><span>アクリル系透明防水塗料</span></a>
-<a class="card" href="i-roof.html"><div class="media"><img src="../assets/679c05038487c7b6.webp" alt="" loading="lazy" srcset="../assets/679c05038487c7b6-400.webp 400w, ../assets/679c05038487c7b6-800.webp 800w, ../assets/679c05038487c7b6.webp 1200w" sizes="(max-width: 760px) 50vw, 400px"></div><b>Nanpao WPS-100</b><span>1 液型露出形ポリウレタン防水塗料（溶剤系）</span></a>
-<a class="card" href="i-wall.html"><div class="media"><img src="../assets/0a8a3c906e0e5506.webp" alt="" loading="lazy" srcset="../assets/0a8a3c906e0e5506-400.webp 400w, ../assets/0a8a3c906e0e5506-800.webp 800w, ../assets/0a8a3c906e0e5506.webp 1200w" sizes="(max-width: 760px) 50vw, 400px"></div><b>Nanpao WPW-133</b><span>1 液型水性ポリウレタン露出形カラー防水塗料</span></a>
-<a class="card" href="i-pool.html"><div class="media"><img src="../assets/32903ffed8f7b749.webp" alt="" loading="lazy" srcset="../assets/32903ffed8f7b749-400.webp 400w, ../assets/32903ffed8f7b749-800.webp 800w, ../assets/32903ffed8f7b749-1200.webp 1200w, ../assets/32903ffed8f7b749.webp 1600w" sizes="(max-width: 760px) 50vw, 400px"></div><b>Nanpao WPP-70</b><span>1 液型水性ポリマー改質塗膜防水材</span></a>
-<a class="card" href="i-cement.html"><div class="media"><img src="../assets/f57140abe1d18101.webp" alt="" loading="lazy" srcset="../assets/f57140abe1d18101-400.webp 400w, ../assets/f57140abe1d18101-800.webp 800w, ../assets/f57140abe1d18101-1200.webp 1200w, ../assets/f57140abe1d18101.webp 1600w" sizes="(max-width: 760px) 50vw, 400px"></div><b>Nanpao WPC-200</b><span>2 液型水性ポリマーセメント系弾性塗膜防水材</span></a>
+<a class="card" href="i-aio.html"><div class="media"><img src="../assets/c16c52e3b79d0da5.webp" alt="" loading="lazy" srcset="../assets/c16c52e3b79d0da5-400.webp 400w, ../assets/c16c52e3b79d0da5-800.webp 800w, ../assets/c16c52e3b79d0da5.webp 1200w" sizes="(max-width: 600px) 112px, (max-width: 760px) 50vw, 300px"></div><b>Nanpao AA-10</b><span>1 液型水性弾性耐 UV 防水塗料</span></a>
+<a class="card" href="i-enh.html"><div class="media"><img src="../assets/ae34bb4087de72c3.webp" alt="" loading="lazy" srcset="../assets/ae34bb4087de72c3-400.webp 400w, ../assets/ae34bb4087de72c3-800.webp 800w, ../assets/ae34bb4087de72c3.webp 1200w" sizes="(max-width: 600px) 112px, (max-width: 760px) 50vw, 300px"></div><b>Nanpao AA-29</b><span>セメント改質用有機高分子エマルション</span></a>
+<a class="card" href="i-ep.html"><div class="media"><img src="../assets/68804923191f3e85.webp" alt="" loading="lazy" srcset="../assets/68804923191f3e85-400.webp 400w, ../assets/68804923191f3e85-800.webp 800w, ../assets/68804923191f3e85.webp 1200w" sizes="(max-width: 600px) 112px, (max-width: 760px) 50vw, 300px"></div><b>Nanpao E401</b><span>プライマー</span></a>
+<a class="card" href="i-em.html"><div class="media"><img src="../assets/4d73b1d10c7b9d96.webp" alt="" loading="lazy" srcset="../assets/4d73b1d10c7b9d96-400.webp 400w, ../assets/4d73b1d10c7b9d96-800.webp 800w, ../assets/4d73b1d10c7b9d96.webp 1200w" sizes="(max-width: 600px) 112px, (max-width: 760px) 50vw, 300px"></div><b>Nanpao E402</b><span>中塗り</span></a>
+<a class="card" href="i-et.html"><div class="media"><img src="../assets/ddaf9b1becee250b.webp" alt="" loading="lazy" srcset="../assets/ddaf9b1becee250b-400.webp 400w, ../assets/ddaf9b1becee250b-800.webp 800w, ../assets/ddaf9b1becee250b.webp 1200w" sizes="(max-width: 600px) 112px, (max-width: 760px) 50vw, 300px"></div><b>Nanpao E403</b><span>トップコート</span></a>
+<a class="card" href="i-eclr.html"><div class="media"><img src="../assets/bf86944d62e915fc.webp" alt="" loading="lazy" srcset="../assets/bf86944d62e915fc-400.webp 400w, ../assets/bf86944d62e915fc-800.webp 800w, ../assets/bf86944d62e915fc.webp 1200w" sizes="(max-width: 600px) 112px, (max-width: 760px) 50vw, 300px"></div><b>Nanpao E403S</b><span>セルフレベリングトップコート</span></a>
+<a class="card" href="i-pp.html"><div class="media"><img src="../assets/289dfefad14a1c3c.webp" alt="" loading="lazy" srcset="../assets/289dfefad14a1c3c-400.webp 400w, ../assets/289dfefad14a1c3c-800.webp 800w, ../assets/289dfefad14a1c3c.webp 1200w" sizes="(max-width: 600px) 112px, (max-width: 760px) 50vw, 300px"></div><b>Nanpao PU PRIMER</b><span>1 液型湿気硬化形 PU プライマー</span></a>
+<a class="card" href="i-ff.html"><div class="media"><img src="../assets/3296459509f3a6c7.webp" alt="" loading="lazy" srcset="../assets/3296459509f3a6c7-400.webp 400w, ../assets/3296459509f3a6c7-800.webp 800w, ../assets/3296459509f3a6c7.webp 1200w" sizes="(max-width: 600px) 112px, (max-width: 760px) 50vw, 300px"></div><b>Nanpao TR-390</b><span>アクリル系透明防水塗料</span></a>
+<a class="card" href="i-roof.html"><div class="media"><img src="../assets/679c05038487c7b6.webp" alt="" loading="lazy" srcset="../assets/679c05038487c7b6-400.webp 400w, ../assets/679c05038487c7b6-800.webp 800w, ../assets/679c05038487c7b6.webp 1200w" sizes="(max-width: 600px) 112px, (max-width: 760px) 50vw, 300px"></div><b>Nanpao WPS-100</b><span>1 液型露出形ポリウレタン防水塗料（溶剤系）</span></a>
+<a class="card" href="i-wall.html"><div class="media"><img src="../assets/0a8a3c906e0e5506.webp" alt="" loading="lazy" srcset="../assets/0a8a3c906e0e5506-400.webp 400w, ../assets/0a8a3c906e0e5506-800.webp 800w, ../assets/0a8a3c906e0e5506.webp 1200w" sizes="(max-width: 600px) 112px, (max-width: 760px) 50vw, 300px"></div><b>Nanpao WPW-133</b><span>1 液型水性ポリウレタン露出形カラー防水塗料</span></a>
+<a class="card" href="i-pool.html"><div class="media"><img src="../assets/32903ffed8f7b749.webp" alt="" loading="lazy" srcset="../assets/32903ffed8f7b749-400.webp 400w, ../assets/32903ffed8f7b749-800.webp 800w, ../assets/32903ffed8f7b749-1200.webp 1200w, ../assets/32903ffed8f7b749.webp 1600w" sizes="(max-width: 600px) 112px, (max-width: 760px) 50vw, 300px"></div><b>Nanpao WPP-70</b><span>1 液型水性ポリマー改質塗膜防水材</span></a>
+<a class="card" href="i-cement.html"><div class="media"><img src="../assets/f57140abe1d18101.webp" alt="" loading="lazy" srcset="../assets/f57140abe1d18101-400.webp 400w, ../assets/f57140abe1d18101-800.webp 800w, ../assets/f57140abe1d18101-1200.webp 1200w, ../assets/f57140abe1d18101.webp 1600w" sizes="(max-width: 600px) 112px, (max-width: 760px) 50vw, 300px"></div><b>Nanpao WPC-200</b><span>2 液型水性ポリマーセメント系弾性塗膜防水材</span></a>
 </div>
 </div>
 <div class="ind-b" data-tags="ind-all ind-powder" style="">

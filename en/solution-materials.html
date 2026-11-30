@@ -594,7 +594,7 @@ h1,h2{font-weight:500 !important}
 
 
 :is(h1,h2,h3,.post-t,.t-name):lang(zh),:lang(zh) p[style*="clamp(22px"]{word-break:normal;overflow-wrap:normal;line-break:strict;text-wrap:balance}
-.ab-h1:lang(zh){max-width:none;text-wrap:balance !important;font-size:clamp(32px,3.9vw,56px) !important}
+.ab-h1:lang(zh){max-width:none;text-wrap:balance !important;font-size:clamp(32px,3.4vw,48px) !important}
 
 
 .site-f .f-top{grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:40px 56px;padding:64px 0 48px}
@@ -691,6 +691,111 @@ a.btn.ghost{display:inline-flex;align-items:center;text-decoration:none}
 .faq-legal .legal h2{font-size:18px !important;font-weight:500 !important}
 @media (max-width:980px){.faq-grid{grid-template-columns:minmax(0,1fr);gap:40px}.faq-aside{position:static}}
 
+
+.crumb{align-items:center}
+@media (max-width:760px){.site-f .f-cols a{display:block;min-height:0 !important;padding:10px 0;line-height:24px;overflow-wrap:normal}}
+
+
+@media (max-width:560px){.tile{grid-template-columns:112px minmax(0,1fr) !important}.tile>div:first-child{width:112px}}
+@media (max-width:760px){
+ .posts .post{grid-template-columns:112px minmax(0,1fr) !important;column-gap:16px !important}
+ .posts .post>div:first-child{aspect-ratio:4/3 !important}
+ main:not(.lc) h2:is([style*="clamp(24px"]),.ab-h,.sec h2,.legal h2{font-size:20px !important;line-height:1.35 !important}
+ .p-intro{gap:20px !important}
+}
+
+
+.panel{padding-top:32px !important}
+.tab{min-width:44px}
+.flt-m{border-top:0 !important}
+
+
+.kc-card{border-top-color:var(--line-2) !important}
+.faq-aside{border-top:1px solid var(--line-2) !important}
+
+
+@media (min-width:1200px){
+ .pi-hd,.pi-body{grid-template-columns:minmax(0,520px) minmax(0,1fr) !important}
+ main:has(.pi-hd) .sds-row{margin-left:592px}
+}
+@media (min-width:601px){.rel .card b{min-height:2.8em}}
+@media (min-width:1200px) and (max-width:1600px){.linefab{width:88px !important;right:12px !important}}
+
+
+.blog .post-tx{flex:1}
+.tile>div:last-child{flex:1}
+.tile .go{margin-top:auto !important}
+.soon-list{column-gap:24px !important}
+@media (max-width:1200px){.soon-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:980px){.soon-list{column-gap:16px !important}}
+@media (max-width:640px){.soon-list{grid-template-columns:minmax(0,1fr)}}
+.soon-h{margin:0 !important;font-size:20px !important;font-weight:500 !important;line-height:1.35;color:var(--ink) !important}
+
+
+.mk-bar{display:flex;align-items:flex-end;gap:12px 40px;border-bottom:1px solid var(--line-2);margin:0 0 48px}
+.mk-bar .mk{border-bottom:0 !important;margin:0 !important}
+.mk-bar .cat-link{margin-left:auto;margin-bottom:12px}
+@media (max-width:760px){
+ .mk-bar{flex-direction:column;align-items:stretch;border-bottom:0;margin-bottom:32px;gap:16px}
+ .mk-bar .cat-link{order:-1;margin:0;align-self:flex-start}
+ .mk-bar .mk{border-bottom:1px solid var(--line-2) !important}
+}
+main .ixl a{grid-template-columns:minmax(0,260px) minmax(0,1fr);padding:18px 0}
+main .ixl a i{display:none}
+@media (max-width:760px){main .ixl a{grid-template-columns:minmax(0,1fr)}main .ixl a span{grid-column:1;grid-row:2}}
+
+
+.cmp-m{display:none}
+@media (max-width:760px){
+ .ind-tw{display:none !important}
+ .cmp-m{display:flex;flex-direction:column;gap:32px}
+ .cmp-c{border-top:1px solid var(--line-2)}
+ .cmp-t{margin:0;padding:14px 0 4px;font-size:18px;font-weight:500;color:var(--ink)}
+ .cmp-dl{margin:0}
+ .cmp-dl>div{display:grid;grid-template-columns:38% minmax(0,1fr);gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+ .cmp-dl>div:last-child{border-bottom:0}
+ .cmp-dl dt{font-size:14px;font-weight:500;color:var(--ink-2)}
+ .cmp-dl dd{margin:0;font-size:15px;line-height:1.6;color:var(--ink-body);font-variant-numeric:tabular-nums}
+}
+
+
+.ab-lead-blk{display:flex;flex-direction:column;gap:16px}
+.ab-lead-p{margin:0;font-size:clamp(18px,1.6vw,21px);line-height:1.7;color:var(--ink-2);max-width:40em}
+.ab-div-h{margin:0;font-size:24px;font-weight:500;line-height:1.35}
+.ab-div-p{display:flex;flex-direction:column;gap:12px}
+.ab-div-p p{margin:0;font-size:16px;line-height:1.75;color:var(--ink-2)}
+@media (max-width:760px){
+ .ab-div-h{font-size:20px}
+ .ab-stats{grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:24px 20px !important}
+ .ab-stats>div>span:first-child{font-size:36px !important}
+}
+
+
+@media (min-width:981px){
+ .ct-grid{align-items:stretch}
+ .ct-map{height:100%}
+ .ct-map>div{aspect-ratio:auto !important;min-height:420px;height:100%}
+}
+@media (max-width:760px){.ct-info .btn.red{align-self:stretch}.ct-a{display:inline-block;padding:11px 0}}
+
+
+.faq-main{min-width:0}
+.faq-main .legal{margin-top:96px;padding-top:0 !important;max-width:none}
+@media (max-width:760px){.faq-main .legal{margin-top:64px}}
+
+
+.note-h,.ab-lead .ab-k{font-size:18px !important;color:var(--ink) !important}
+@media (min-width:1100px){
+ .sol-grid.sol-knw{display:block}
+ .sol-knw .sol-aside{position:static;margin-top:var(--sy);padding-top:var(--sy);border-top:1px solid var(--line-2)}
+ .sol-knw .sol-aside h2{font-size:clamp(26px,2.6vw,34px) !important;margin-bottom:var(--hg)}
+ .sol-knw .sol-set{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:32px;border-top:0}
+ .sol-knw .sol-aside .p-cta .btn.red{flex:0 0 auto}
+ .sol-knw .kt-multi .kt-wrap{width:min(1208px,calc(100vw - 112px))}
+ .sol-knw .ab-lead{box-sizing:border-box;width:min(1208px,calc(100vw - 112px));padding-right:calc(min(1208px,calc(100vw - 112px)) - 820px) !important}
+}
+.panel .sub.dup{display:none !important}
+
 </style>
 </head>
 <body>
@@ -757,7 +862,7 @@ a.btn.ghost{display:inline-flex;align-items:center;text-decoration:none}
 </div>
 </section>
 <section style="padding: 64px 0 var(--sy)">
-<div class="wrap rv sol-grid">
+<div class="wrap rv sol-grid sol-knw">
 <div style="max-width: 820px; display: flex; flex-direction: column; gap: 20px">
 <div class="" lang="en" style="display: flex; flex-direction: column; gap: 20px">
 <div style="display: flex; flex-direction: column; gap: 24px; margin: 0 0 28px"><p class="ab-lead"><span class="ab-k">Quick summary</span>For a flat roof that may hold small pools of water after rain and is in the sun for long periods, choose PU; if you want a clear finish or heat insulation as well, choose acrylic; for areas that will be under water for long periods, choose polymer-modified cementitious.</p><div class="kt-multi"><div class="kt-wrap" tabindex="0" role="region"><table class="kt"><thead><tr><th scope="col"></th><th scope="col">PU (polyurethane)</th><th scope="col">Acrylic</th><th scope="col">Polymer-modified (one-component)</th><th scope="col">Polymer-modified cementitious (two-component)</th></tr></thead><tbody><tr><th scope="row">NANPAO products</th><td>Nanpao ROOF-WATERPROOF MAX (solvent-based), Nanpao WALL-WATERPROOF MAX (water-based)</td><td>Nanpao FASTFIX (clear), Nanpao WATERPROOF ALL IN ONE</td><td>Nanpao POOL-WATERPROOF MAX</td><td>Nanpao CEMENT-WATERPROOF MAX</td></tr><tr><th scope="row">Elongation at break</th><td>≥ 550%</td><td>Nanpao FASTFIX ≥ 350%; Nanpao WATERPROOF ALL IN ONE ≥ 550%</td><td>≥ 85%</td><td>≥ 50%</td></tr><tr><th scope="row">Sunlight resistance (can be left exposed)</th><td>Yes</td><td>Yes</td><td>Yes</td><td>No; must be covered with a levelling screed on completion</td></tr><tr><th scope="row">Resistance to standing water</th><td>Nanpao ROOF-WATERPROOF MAX can withstand standing water on roofs</td><td>Not suitable for environments with standing water</td><td>Can withstand long-term immersion</td><td>Can withstand long-term immersion</td></tr><tr><th scope="row">Can be applied to damp substrates</th><td>Must be dry, with no standing water or visible surface water</td><td>Must be dry, with no standing water or visible surface water</td><td>May be damp, but there must be no standing water or visible surface water</td><td>May be damp, but there must be no standing water or visible surface water</td></tr><tr><th scope="row">Suitable locations</th><td>Roofs, balconies, exterior walls</td><td>Exterior walls, pitched roofs, sheet-metal roofs; repair of water seepage on tiled and cement surfaces</td><td>Swimming pools, bathrooms, kitchens</td><td>Indoor damp areas such as bathrooms, basements and water storage pools and tanks</td></tr></tbody></table></div><div class="kc"><div class="kc-card"><p class="kc-t">PU (polyurethane)</p><dl class="kc-dl"><div class="kc-row"><dt>NANPAO products</dt><dd>Nanpao ROOF-WATERPROOF MAX (solvent-based), Nanpao WALL-WATERPROOF MAX (water-based)</dd></div><div class="kc-row"><dt>Elongation at break</dt><dd>≥ 550%</dd></div><div class="kc-row"><dt>Sunlight resistance (can be left exposed)</dt><dd>Yes</dd></div><div class="kc-row"><dt>Resistance to standing water</dt><dd>Nanpao ROOF-WATERPROOF MAX can withstand standing water on roofs</dd></div><div class="kc-row"><dt>Can be applied to damp substrates</dt><dd>Must be dry, with no standing water or visible surface water</dd></div><div class="kc-row"><dt>Suitable locations</dt><dd>Roofs, balconies, exterior walls</dd></div></dl></div><div class="kc-card"><p class="kc-t">Acrylic</p><dl class="kc-dl"><div class="kc-row"><dt>NANPAO products</dt><dd>Nanpao FASTFIX (clear), Nanpao WATERPROOF ALL IN ONE</dd></div><div class="kc-row"><dt>Elongation at break</dt><dd>Nanpao FASTFIX ≥ 350%; Nanpao WATERPROOF ALL IN ONE ≥ 550%</dd></div><div class="kc-row"><dt>Sunlight resistance (can be left exposed)</dt><dd>Yes</dd></div><div class="kc-row"><dt>Resistance to standing water</dt><dd>Not suitable for environments with standing water</dd></div><div class="kc-row"><dt>Can be applied to damp substrates</dt><dd>Must be dry, with no standing water or visible surface water</dd></div><div class="kc-row"><dt>Suitable locations</dt><dd>Exterior walls, pitched roofs, sheet-metal roofs; repair of water seepage on tiled and cement surfaces</dd></div></dl></div><div class="kc-card"><p class="kc-t">Polymer-modified (one-component)</p><dl class="kc-dl"><div class="kc-row"><dt>NANPAO products</dt><dd>Nanpao POOL-WATERPROOF MAX</dd></div><div class="kc-row"><dt>Elongation at break</dt><dd>≥ 85%</dd></div><div class="kc-row"><dt>Sunlight resistance (can be left exposed)</dt><dd>Yes</dd></div><div class="kc-row"><dt>Resistance to standing water</dt><dd>Can withstand long-term immersion</dd></div><div class="kc-row"><dt>Can be applied to damp substrates</dt><dd>May be damp, but there must be no standing water or visible surface water</dd></div><div class="kc-row"><dt>Suitable locations</dt><dd>Swimming pools, bathrooms, kitchens</dd></div></dl></div><div class="kc-card"><p class="kc-t">Polymer-modified cementitious (two-component)</p><dl class="kc-dl"><div class="kc-row"><dt>NANPAO products</dt><dd>Nanpao CEMENT-WATERPROOF MAX</dd></div><div class="kc-row"><dt>Elongation at break</dt><dd>≥ 50%</dd></div><div class="kc-row"><dt>Sunlight resistance (can be left exposed)</dt><dd>No; must be covered with a levelling screed on completion</dd></div><div class="kc-row"><dt>Resistance to standing water</dt><dd>Can withstand long-term immersion</dd></div><div class="kc-row"><dt>Can be applied to damp substrates</dt><dd>May be damp, but there must be no standing water or visible surface water</dd></div><div class="kc-row"><dt>Suitable locations</dt><dd>Indoor damp areas such as bathrooms, basements and water storage pools and tanks</dd></div></dl></div></div></div><h2 class="ab-h">How to choose</h2><ul class="ab-ul"><li><b>Roofs or balconies in the sun for long periods, where you are worried about cracking: </b>Choose PU. Our PU products have an elongation of ≥ 550%, can bridge cracks and can be left exposed.</li><li><b>Exterior walls that you want to waterproof and also colour: </b>Choose Nanpao WALL-WATERPROOF MAX, a water-based PU, available in 7 colours (please check colour availability with NANPAO first).</li><li><b>Water seeping through tiled or cement surfaces, and you do not want to change the appearance: </b>Choose Nanpao FASTFIX, which dries clear.</li><li><b>Roofs that you want to waterproof and also cool: </b>Choose Nanpao WATERPROOF ALL IN ONE.</li><li><b>Swimming pools, or areas under long-term immersion that receive sunlight: </b>Choose Nanpao POOL-WATERPROOF MAX.</li><li><b>Damp indoor areas, substrates that do not dry easily, or basements and water storage pools and tanks: </b>Choose Nanpao CEMENT-WATERPROOF MAX.</li></ul><h2 class="ab-h">Conclusion</h2><ul class="ab-ul"><li>PU has the highest elongation and cementitious the lowest.</li><li>In general, the more elastic a material is (such as PU), the better suited it is to exposed locations that undergo thermal expansion and contraction and have cracks; cementitious materials are highly compatible with concrete and are suited to use beneath tiles or protective layers.</li></ul></div>
@@ -767,32 +872,32 @@ a.btn.ghost{display:inline-flex;align-items:center;text-decoration:none}
 <h2 id="sol-set-h" class="" lang="en">Products mentioned in this article</h2>
 <div class="sol-set">
 <a href="c-roof.html" class="card">
-<div class="media"><img loading="lazy" decoding="async" src="../assets/e9cb85d45affc376.webp" alt="" srcset="../assets/e9cb85d45affc376-400.webp 400w, ../assets/e9cb85d45affc376-800.webp 800w, ../assets/e9cb85d45affc376.webp 1200w" sizes="(max-width: 760px) 50vw, 400px"></div>
+<div class="media"><img loading="lazy" decoding="async" src="../assets/e9cb85d45affc376.webp" alt="" srcset="../assets/e9cb85d45affc376-400.webp 400w, ../assets/e9cb85d45affc376-800.webp 800w, ../assets/e9cb85d45affc376.webp 1200w" sizes="(max-width: 600px) 112px, (max-width: 760px) 50vw, 300px"></div>
 <b>Nanpao ROOF-WATERPROOF MAX</b>
 <span lang="en" class="">High-Performance Waterproof Paint for Roofs and Balconies</span>
 </a>
 <a href="c-wall.html" class="card">
-<div class="media"><img loading="lazy" decoding="async" src="../assets/200de6789e8b065d.webp" alt="" srcset="../assets/200de6789e8b065d-400.webp 400w, ../assets/200de6789e8b065d-800.webp 800w, ../assets/200de6789e8b065d.webp 1200w" sizes="(max-width: 760px) 50vw, 400px"></div>
+<div class="media"><img loading="lazy" decoding="async" src="../assets/200de6789e8b065d.webp" alt="" srcset="../assets/200de6789e8b065d-400.webp 400w, ../assets/200de6789e8b065d-800.webp 800w, ../assets/200de6789e8b065d.webp 1200w" sizes="(max-width: 600px) 112px, (max-width: 760px) 50vw, 300px"></div>
 <b>Nanpao WALL-WATERPROOF MAX</b>
 <span lang="en" class="">High-Performance Waterproof Paint for Exterior Walls (Multiple Colours)</span>
 </a>
 <a href="c-aio.html" class="card">
-<div class="media"><img loading="lazy" decoding="async" src="../assets/50db638bc5963f36.webp" alt="" srcset="../assets/50db638bc5963f36-400.webp 400w, ../assets/50db638bc5963f36-800.webp 800w, ../assets/50db638bc5963f36.webp 1200w" sizes="(max-width: 760px) 50vw, 400px"></div>
+<div class="media"><img loading="lazy" decoding="async" src="../assets/50db638bc5963f36.webp" alt="" srcset="../assets/50db638bc5963f36-400.webp 400w, ../assets/50db638bc5963f36-800.webp 800w, ../assets/50db638bc5963f36.webp 1200w" sizes="(max-width: 600px) 112px, (max-width: 760px) 50vw, 300px"></div>
 <b>Nanpao WATERPROOF ALL IN ONE</b>
 <span lang="en" class="">ALL IN ONE All-Round Waterproof and Cooling Paint</span>
 </a>
 <a href="c-ff.html" class="card">
-<div class="media"><img loading="lazy" decoding="async" src="../assets/e7d4f0d3c0a0691b.webp" alt="" srcset="../assets/e7d4f0d3c0a0691b-400.webp 400w, ../assets/e7d4f0d3c0a0691b-800.webp 800w, ../assets/e7d4f0d3c0a0691b.webp 1200w" sizes="(max-width: 760px) 50vw, 400px"></div>
+<div class="media"><img loading="lazy" decoding="async" src="../assets/e7d4f0d3c0a0691b.webp" alt="" srcset="../assets/e7d4f0d3c0a0691b-400.webp 400w, ../assets/e7d4f0d3c0a0691b-800.webp 800w, ../assets/e7d4f0d3c0a0691b.webp 1200w" sizes="(max-width: 600px) 112px, (max-width: 760px) 50vw, 300px"></div>
 <b>Nanpao FASTFIX</b>
 <span lang="en" class="">Easy-to-Apply Clear Waterproof Repair Coating</span>
 </a>
 <a href="c-pool.html" class="card">
-<div class="media"><img loading="lazy" decoding="async" src="../assets/e4cdb5695b675cdb.webp" alt="" srcset="../assets/e4cdb5695b675cdb-400.webp 400w, ../assets/e4cdb5695b675cdb-800.webp 800w, ../assets/e4cdb5695b675cdb-1200.webp 1200w, ../assets/e4cdb5695b675cdb.webp 1600w" sizes="(max-width: 760px) 50vw, 400px"></div>
+<div class="media"><img loading="lazy" decoding="async" src="../assets/e4cdb5695b675cdb.webp" alt="" srcset="../assets/e4cdb5695b675cdb-400.webp 400w, ../assets/e4cdb5695b675cdb-800.webp 800w, ../assets/e4cdb5695b675cdb-1200.webp 1200w, ../assets/e4cdb5695b675cdb.webp 1600w" sizes="(max-width: 600px) 112px, (max-width: 760px) 50vw, 300px"></div>
 <b>Nanpao POOL-WATERPROOF MAX</b>
 <span lang="en" class="">Waterproof Paint for Swimming Pools, Bathrooms and Kitchens (Outdoor-Specialised)</span>
 </a>
 <a href="c-cement.html" class="card">
-<div class="media"><img loading="lazy" decoding="async" src="../assets/0757addb51abbf1a.webp" alt="" srcset="../assets/0757addb51abbf1a-400.webp 400w, ../assets/0757addb51abbf1a-800.webp 800w, ../assets/0757addb51abbf1a-1200.webp 1200w, ../assets/0757addb51abbf1a.webp 1600w" sizes="(max-width: 760px) 50vw, 400px"></div>
+<div class="media"><img loading="lazy" decoding="async" src="../assets/0757addb51abbf1a.webp" alt="" srcset="../assets/0757addb51abbf1a-400.webp 400w, ../assets/0757addb51abbf1a-800.webp 800w, ../assets/0757addb51abbf1a-1200.webp 1200w, ../assets/0757addb51abbf1a.webp 1600w" sizes="(max-width: 600px) 112px, (max-width: 760px) 50vw, 300px"></div>
 <b>Nanpao CEMENT-WATERPROOF MAX</b>
 <span lang="en" class="">Flexible Waterproof Paint for Bathrooms and Indoor Wet Areas</span>
 </a>

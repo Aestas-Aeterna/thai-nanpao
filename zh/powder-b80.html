@@ -564,7 +564,7 @@ h1,h2{font-weight:500 !important}
 
 
 :is(h1,h2,h3,.post-t,.t-name):lang(zh),:lang(zh) p[style*="clamp(22px"]{word-break:normal;overflow-wrap:normal;line-break:strict;text-wrap:balance}
-.ab-h1:lang(zh){max-width:none;text-wrap:balance !important;font-size:clamp(32px,3.9vw,56px) !important}
+.ab-h1:lang(zh){max-width:none;text-wrap:balance !important;font-size:clamp(32px,3.4vw,48px) !important}
 
 
 .site-f .f-top{grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:40px 56px;padding:64px 0 48px}
@@ -660,6 +660,111 @@ a.btn.ghost{display:inline-flex;align-items:center;text-decoration:none}
 .faq-legal .legal{padding-top:0 !important;max-width:880px}
 .faq-legal .legal h2{font-size:18px !important;font-weight:500 !important}
 @media (max-width:980px){.faq-grid{grid-template-columns:minmax(0,1fr);gap:40px}.faq-aside{position:static}}
+
+
+.crumb{align-items:center}
+@media (max-width:760px){.site-f .f-cols a{display:block;min-height:0 !important;padding:10px 0;line-height:24px;overflow-wrap:normal}}
+
+
+@media (max-width:560px){.tile{grid-template-columns:112px minmax(0,1fr) !important}.tile>div:first-child{width:112px}}
+@media (max-width:760px){
+ .posts .post{grid-template-columns:112px minmax(0,1fr) !important;column-gap:16px !important}
+ .posts .post>div:first-child{aspect-ratio:4/3 !important}
+ main:not(.lc) h2:is([style*="clamp(24px"]),.ab-h,.sec h2,.legal h2{font-size:20px !important;line-height:1.35 !important}
+ .p-intro{gap:20px !important}
+}
+
+
+.panel{padding-top:32px !important}
+.tab{min-width:44px}
+.flt-m{border-top:0 !important}
+
+
+.kc-card{border-top-color:var(--line-2) !important}
+.faq-aside{border-top:1px solid var(--line-2) !important}
+
+
+@media (min-width:1200px){
+ .pi-hd,.pi-body{grid-template-columns:minmax(0,520px) minmax(0,1fr) !important}
+ main:has(.pi-hd) .sds-row{margin-left:592px}
+}
+@media (min-width:601px){.rel .card b{min-height:2.8em}}
+@media (min-width:1200px) and (max-width:1600px){.linefab{width:88px !important;right:12px !important}}
+
+
+.blog .post-tx{flex:1}
+.tile>div:last-child{flex:1}
+.tile .go{margin-top:auto !important}
+.soon-list{column-gap:24px !important}
+@media (max-width:1200px){.soon-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:980px){.soon-list{column-gap:16px !important}}
+@media (max-width:640px){.soon-list{grid-template-columns:minmax(0,1fr)}}
+.soon-h{margin:0 !important;font-size:20px !important;font-weight:500 !important;line-height:1.35;color:var(--ink) !important}
+
+
+.mk-bar{display:flex;align-items:flex-end;gap:12px 40px;border-bottom:1px solid var(--line-2);margin:0 0 48px}
+.mk-bar .mk{border-bottom:0 !important;margin:0 !important}
+.mk-bar .cat-link{margin-left:auto;margin-bottom:12px}
+@media (max-width:760px){
+ .mk-bar{flex-direction:column;align-items:stretch;border-bottom:0;margin-bottom:32px;gap:16px}
+ .mk-bar .cat-link{order:-1;margin:0;align-self:flex-start}
+ .mk-bar .mk{border-bottom:1px solid var(--line-2) !important}
+}
+main .ixl a{grid-template-columns:minmax(0,260px) minmax(0,1fr);padding:18px 0}
+main .ixl a i{display:none}
+@media (max-width:760px){main .ixl a{grid-template-columns:minmax(0,1fr)}main .ixl a span{grid-column:1;grid-row:2}}
+
+
+.cmp-m{display:none}
+@media (max-width:760px){
+ .ind-tw{display:none !important}
+ .cmp-m{display:flex;flex-direction:column;gap:32px}
+ .cmp-c{border-top:1px solid var(--line-2)}
+ .cmp-t{margin:0;padding:14px 0 4px;font-size:18px;font-weight:500;color:var(--ink)}
+ .cmp-dl{margin:0}
+ .cmp-dl>div{display:grid;grid-template-columns:38% minmax(0,1fr);gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+ .cmp-dl>div:last-child{border-bottom:0}
+ .cmp-dl dt{font-size:14px;font-weight:500;color:var(--ink-2)}
+ .cmp-dl dd{margin:0;font-size:15px;line-height:1.6;color:var(--ink-body);font-variant-numeric:tabular-nums}
+}
+
+
+.ab-lead-blk{display:flex;flex-direction:column;gap:16px}
+.ab-lead-p{margin:0;font-size:clamp(18px,1.6vw,21px);line-height:1.7;color:var(--ink-2);max-width:40em}
+.ab-div-h{margin:0;font-size:24px;font-weight:500;line-height:1.35}
+.ab-div-p{display:flex;flex-direction:column;gap:12px}
+.ab-div-p p{margin:0;font-size:16px;line-height:1.75;color:var(--ink-2)}
+@media (max-width:760px){
+ .ab-div-h{font-size:20px}
+ .ab-stats{grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:24px 20px !important}
+ .ab-stats>div>span:first-child{font-size:36px !important}
+}
+
+
+@media (min-width:981px){
+ .ct-grid{align-items:stretch}
+ .ct-map{height:100%}
+ .ct-map>div{aspect-ratio:auto !important;min-height:420px;height:100%}
+}
+@media (max-width:760px){.ct-info .btn.red{align-self:stretch}.ct-a{display:inline-block;padding:11px 0}}
+
+
+.faq-main{min-width:0}
+.faq-main .legal{margin-top:96px;padding-top:0 !important;max-width:none}
+@media (max-width:760px){.faq-main .legal{margin-top:64px}}
+
+
+.note-h,.ab-lead .ab-k{font-size:18px !important;color:var(--ink) !important}
+@media (min-width:1100px){
+ .sol-grid.sol-knw{display:block}
+ .sol-knw .sol-aside{position:static;margin-top:var(--sy);padding-top:var(--sy);border-top:1px solid var(--line-2)}
+ .sol-knw .sol-aside h2{font-size:clamp(26px,2.6vw,34px) !important;margin-bottom:var(--hg)}
+ .sol-knw .sol-set{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:32px;border-top:0}
+ .sol-knw .sol-aside .p-cta .btn.red{flex:0 0 auto}
+ .sol-knw .kt-multi .kt-wrap{width:min(1208px,calc(100vw - 112px))}
+ .sol-knw .ab-lead{box-sizing:border-box;width:min(1208px,calc(100vw - 112px));padding-right:calc(min(1208px,calc(100vw - 112px)) - 820px) !important}
+}
+.panel .sub.dup{display:none !important}
 
 .lst-hd{display:flex;flex-direction:column;gap:16px;max-width:760px;padding:72px 0 48px}
 .lst{display:grid;grid-template-columns:232px minmax(0,1fr);gap:64px;align-items:start;padding-bottom:120px}
@@ -779,7 +884,7 @@ a.btn.ghost{display:inline-flex;align-items:center;text-decoration:none}
 <div class="wrap">
 <p class="crumb" style="padding-top: 32px"><a href="products.html">產品</a><span aria-hidden="true">/</span><a href="products.html#ind">工業用產品</a><span aria-hidden="true">/</span><a href="products.html#ind-powder">粉體塗料</a></p>
 <div class="pc">
-<div class="pc-media"><div class="media"><img fetchpriority="high" src="../assets/78a04e3f830597ba.png" alt="TUTERGA B80" srcset="../assets/78a04e3f830597ba-400.png 400w, ../assets/78a04e3f830597ba-800.png 800w, ../assets/78a04e3f830597ba-1200.png 1200w, ../assets/78a04e3f830597ba.png 1377w" sizes="(max-width: 760px) 50vw, 400px"></div></div>
+<div class="pc-media"><div class="media"><img fetchpriority="high" src="../assets/78a04e3f830597ba.png" alt="TUTERGA B80" srcset="../assets/78a04e3f830597ba-400.png 400w, ../assets/78a04e3f830597ba-800.png 800w, ../assets/78a04e3f830597ba-1200.png 1200w, ../assets/78a04e3f830597ba.png 1377w" sizes="(max-width: 760px) 100vw, (min-width: 1200px) 520px, 400px"></div></div>
 <div class="pc-main">
 <div class="pc-hd"><h1 class="p-h1">TUTERGA B80</h1><p class="p-kind">純聚酯系統 · 超耐候粉體塗料</p></div>
 <div class="p-intro"><p class="tagline">超耐候等級，鋁型材保固 10 年。</p><p>超耐候粉體塗料，可採靜電噴槍或摩擦槍塗裝。保固以塗裝於經完善前處理之鋁擠型材為前提，並依保固條款而定。</p></div>
@@ -790,7 +895,7 @@ a.btn.ghost{display:inline-flex;align-items:center;text-decoration:none}
 <button type="button" class="tab" role="tab" id="tab-i" aria-controls="panel-i" aria-selected="false" tabindex="-1">產品資訊</button>
 </div>
 <div class="panel" role="tabpanel" id="panel-p" aria-labelledby="tab-p" style="">
-<div><h2 class="sub">產品特點</h2><ul class="sells"><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>耐候性絕佳、耐黃變</span></li><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>高光澤</span></li><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>鋁型材保固 10 年</span></li><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>符合 RoHS、REACH、AAMA 2604</span></li></ul></div>
+<div><h2 class="sub dup">產品特點</h2><ul class="sells"><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>耐候性絕佳、耐黃變</span></li><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>高光澤</span></li><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>鋁型材保固 10 年</span></li><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>符合 RoHS、REACH、AAMA 2604</span></li></ul></div>
 <div><h2 class="sub">常見用途</h2><p class="am-uses">鋁擠型材、鋁門窗、鋁建材、室外家具</p></div>
 <div><h2 class="sub">施工要點</h2><ol class="tips"><li>前處理方式依工件與整體製程而異，建議依前處理藥劑供應商提供之條件，處理表面髒污、油漬及皮膜。</li><li>膜厚一般建議為 60–90 μm（下限 50 μm、上限 120 μm），實際仍依使用需求而定。</li><li>施工時請保持空氣流通，塗料應遠離陽光直射及熱源。</li><li>請配戴面罩、手套等防護用具；如不慎入眼，請立即以大量清水沖洗並就醫。</li></ol></div>
 </div>
@@ -808,6 +913,7 @@ a.btn.ghost{display:inline-flex;align-items:center;text-decoration:none}
 <div class="ind-tw"><table class="dtable ind-cmp"><thead><tr><th scope="col"></th><th scope="col">B43</th><th scope="col">B75</th><th scope="col">B76</th><th scope="col">B76E</th><th scope="col">B80</th><th scope="col">B90</th></tr></thead><tbody>
 <tr><th scope="row">樹脂系統</th><td>純環氧</td><td>環氧－聚酯</td><td>純聚酯</td><td>純聚酯</td><td>純聚酯</td><td>氟碳（PVDF）</td></tr><tr><th scope="row">使用環境</th><td>室內</td><td>室內</td><td>室外</td><td>室外鋁建材</td><td>室外鋁建材、室外家具</td><td>室外建材</td></tr><tr><th scope="row">塗裝方式</th><td>靜電噴槍、流動浸漬</td><td>靜電噴槍</td><td>靜電噴槍、摩擦槍</td><td>摩擦槍</td><td>靜電噴槍、摩擦槍</td><td>靜電噴槍、摩擦槍</td></tr><tr><th scope="row">標準硬化</th><td>200 °C × 10 分鐘</td><td>200 °C × 10 分鐘</td><td>200 °C × 10 分鐘</td><td>200 °C × 10 分鐘</td><td>200 °C × 10 分鐘</td><td>200 °C × 15 分鐘</td></tr><tr><th scope="row">法規與標準</th><td>—</td><td>—</td><td>AAMA 2603</td><td>AAMA 2603</td><td>AAMA 2604</td><td>AAMA 2605</td></tr><tr><th scope="row">鋁型材保固</th><td>—</td><td>—</td><td>—</td><td>5–10 年</td><td>10 年</td><td>10–15 年</td></tr>
 </tbody></table></div>
+<div class="cmp-m"><div class="cmp-c"><p class="cmp-t">B43</p><dl class="cmp-dl"><div><dt>樹脂系統</dt><dd>純環氧</dd></div><div><dt>使用環境</dt><dd>室內</dd></div><div><dt>塗裝方式</dt><dd>靜電噴槍、流動浸漬</dd></div><div><dt>標準硬化</dt><dd>200 °C × 10 分鐘</dd></div></dl></div><div class="cmp-c"><p class="cmp-t">B75</p><dl class="cmp-dl"><div><dt>樹脂系統</dt><dd>環氧－聚酯</dd></div><div><dt>使用環境</dt><dd>室內</dd></div><div><dt>塗裝方式</dt><dd>靜電噴槍</dd></div><div><dt>標準硬化</dt><dd>200 °C × 10 分鐘</dd></div></dl></div><div class="cmp-c"><p class="cmp-t">B76</p><dl class="cmp-dl"><div><dt>樹脂系統</dt><dd>純聚酯</dd></div><div><dt>使用環境</dt><dd>室外</dd></div><div><dt>塗裝方式</dt><dd>靜電噴槍、摩擦槍</dd></div><div><dt>標準硬化</dt><dd>200 °C × 10 分鐘</dd></div><div><dt>法規與標準</dt><dd>AAMA 2603</dd></div></dl></div><div class="cmp-c"><p class="cmp-t">B76E</p><dl class="cmp-dl"><div><dt>樹脂系統</dt><dd>純聚酯</dd></div><div><dt>使用環境</dt><dd>室外鋁建材</dd></div><div><dt>塗裝方式</dt><dd>摩擦槍</dd></div><div><dt>標準硬化</dt><dd>200 °C × 10 分鐘</dd></div><div><dt>法規與標準</dt><dd>AAMA 2603</dd></div><div><dt>鋁型材保固</dt><dd>5–10 年</dd></div></dl></div><div class="cmp-c"><p class="cmp-t">B80</p><dl class="cmp-dl"><div><dt>樹脂系統</dt><dd>純聚酯</dd></div><div><dt>使用環境</dt><dd>室外鋁建材、室外家具</dd></div><div><dt>塗裝方式</dt><dd>靜電噴槍、摩擦槍</dd></div><div><dt>標準硬化</dt><dd>200 °C × 10 分鐘</dd></div><div><dt>法規與標準</dt><dd>AAMA 2604</dd></div><div><dt>鋁型材保固</dt><dd>10 年</dd></div></dl></div><div class="cmp-c"><p class="cmp-t">B90</p><dl class="cmp-dl"><div><dt>樹脂系統</dt><dd>氟碳（PVDF）</dd></div><div><dt>使用環境</dt><dd>室外建材</dd></div><div><dt>塗裝方式</dt><dd>靜電噴槍、摩擦槍</dd></div><div><dt>標準硬化</dt><dd>200 °C × 15 分鐘</dd></div><div><dt>法規與標準</dt><dd>AAMA 2605</dd></div><div><dt>鋁型材保固</dt><dd>10–15 年</dd></div></dl></div></div>
 </div>
 </section>
 <section class="rel">
