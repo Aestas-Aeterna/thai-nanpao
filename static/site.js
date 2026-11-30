@@ -49,7 +49,7 @@
     trk.addEventListener('click', function (e) { if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; } }, true);
   });
   try {
-    var fab = d.querySelector('.linefab'), ctas = all('.p-cta, #contact');
+    var fab = d.querySelector('.linefab'), ctas = all('.p-cta, #contact, .ct-info .btn.red, .faq-aside');
     if (fab && ctas.length && 'IntersectionObserver' in window) {
       var seen = [];
       var fio = new IntersectionObserver(function (es) {
@@ -116,6 +116,7 @@
       var lab = '';
       mb.forEach(function (x) { var on = x.getAttribute('data-m') === i; x.setAttribute('aria-pressed', on ? 'true' : 'false'); if (on) lab = x.textContent; });
       mw.forEach(function (w) { w.style.display = w.getAttribute('data-m') === i ? '' : 'none'; });
+      all('[data-mrow]').forEach(function (r) { r.classList.toggle('is-cur', r.getAttribute('data-mrow') === i); });
       var sb = d.querySelector('.flt-m>summary b'); if (sb) sb.textContent = lab;
       var dm = d.querySelector('.flt-m'); if (dm) dm.removeAttribute('open');
     };
