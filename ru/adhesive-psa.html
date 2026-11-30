@@ -975,6 +975,219 @@ main .ixl-t a:hover img{transform:none}
 @media (max-width:760px){:lang(th) .site-f .f-cols>div:nth-child(3){display:flex !important;flex-direction:column}}
 @media (max-width:980px){.faq-aside{border-top:none !important;padding-top:0 !important}}
 
+
+@media (min-width:981px){
+ .hero-in{display:grid !important;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px !important;row-gap:0 !important;align-items:end !important;min-height:680px !important;padding-top:136px !important;padding-bottom:88px !important}
+ .hero-in>div:first-child{grid-column:1 / 7}
+ .hero-art{grid-column:7 / 13;min-height:0 !important;justify-content:flex-end !important}
+ .hero-art .gather{max-width:none !important;width:100% !important}
+}
+
+
+@media (min-width:861px){
+ .lcb-in{min-height:560px !important}
+ .lcb-t{justify-content:flex-start !important;padding-top:120px !important;padding-bottom:120px !important}
+}
+
+
+.lst .cards>.card>b{min-height:0 !important}
+
+
+.p-h1 .pn{white-space:nowrap}
+@media (min-width:761px){html body main .pc-hd h1.p-h1{font-size:clamp(32px,3.1vw,44px) !important;line-height:1.2 !important;text-wrap:balance}}
+@media (max-width:760px){
+ html body main .pc-hd h1.p-h1{font-size:28px !important;line-height:1.2 !important;text-wrap:balance}
+ main:has(.pc-hd) h2:not(.sub):not(.sec h2){font-size:22px !important;line-height:1.3 !important}
+}
+
+
+ul.kf{display:grid !important;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 !important;border-top:1px solid var(--line-2);border-bottom:1px solid var(--line-2)}
+ul.kf li{display:block !important;padding:16px 24px !important;font-size:16px !important;font-weight:500 !important;line-height:1.45}
+ul.kf li:first-child{padding-left:0 !important}
+ul.kf li+li{box-shadow:inset 1px 0 0 var(--line-2)}
+ul.kf img{display:none !important}
+@media (max-width:760px){
+ ul.kf{grid-template-columns:minmax(0,1fr)}
+ ul.kf li{padding:14px 0 !important}
+ ul.kf li+li{box-shadow:inset 0 1px 0 var(--line-2)}
+}
+
+
+main:has(.pi-hd) .pi-body{padding-bottom:0 !important}
+main:has(.pi-hd) .secs>.sec:last-child{padding-bottom:0 !important}
+main:has(.pi-hd) .sds-row{margin-top:48px}
+
+
+@media (max-width:1099px){.sol-aside{border-image:linear-gradient(var(--line-2),var(--line-2)) 1 / 1px 0 0 0 / 0 100vw}}
+@media (min-width:1100px){
+ .sol-knw .sol-aside{border-image:linear-gradient(var(--line-2),var(--line-2)) 1 / 1px 0 0 0 / 0 100vw}
+ .sol-knw>div:first-child{max-width:720px !important}
+ .sol-knw .ab-lead{padding-right:calc(min(1208px,calc(100vw - 112px)) - 720px) !important}
+}
+
+main .sol-grid.sol-knw > div:first-child > div > div:first-child > p.ab-lead:first-child{border-top:1px solid var(--line-2) !important;border-bottom:1px solid var(--line-2) !important;padding-top:24px !important;padding-bottom:24px !important;margin-bottom:24px !important}
+.sol-knw .ab-lead .ab-k{display:block;font-size:20px !important;line-height:1.35 !important;font-weight:500 !important;color:var(--ink) !important;margin-bottom:8px}
+.kt-multi .kt tr>:first-child{width:160px !important;box-sizing:border-box}
+.kt-multi .kt td{word-break:keep-all;overflow-wrap:anywhere;font-size:14px !important}
+:lang(ja) .kt-multi .kt td{word-break:auto-phrase}
+.hy{white-space:nowrap}
+
+
+.ab-stats>.ab-stat{border-top:1px solid var(--line-2);padding-top:16px}
+@media (min-width:1024px){
+ .ab-map-h{display:flex !important;flex-direction:column;align-items:flex-start !important;gap:var(--hg) !important}
+ .ab-map-h>.ab-stats{display:grid !important;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px !important;width:min(100%,592px)}
+}
+@media (max-width:760px){
+ .ab-stats{display:grid !important;grid-template-columns:repeat(3,minmax(0,1fr)) !important;gap:12px !important;width:100%}
+ .ab-stats>div>span:first-child{font-size:26px !important}
+ .ab-stats>div>span:last-child{font-size:14px !important}
+}
+
+
+.faq-legal .legal h2{font-size:20px !important;line-height:1.4 !important;font-weight:500 !important}
+@media (min-width:981px){.faq-legal .legal{max-width:calc(100% - 424px) !important}}
+@media (max-width:980px){.faq-legal .legal{max-width:none !important}}
+@media (max-width:760px){.faq-legal .legal h2{font-size:18px !important}}
+
+
+@media (max-width:600px){
+ :is(.lst,.rel,.picks) .card,.sol-set .card{grid-template-columns:80px minmax(0,1fr) 16px !important}
+ :is(.lst,.rel,.picks) .card>.media,.sol-set .card>.media{width:80px !important;height:80px !important}
+}
+
+
+@media (max-width:760px){
+ table:is(.spec,.dtable,.lc-t){table-layout:fixed;width:100%}
+ table:is(.spec,.dtable,.lc-t) tr>:first-child,.am .dtable th:first-child{width:112px !important;box-sizing:border-box}
+ table:is(.spec,.dtable,.lc-t) tr>:not(:first-child){width:auto !important}
+ .cmp-dl>div,.kc-row{grid-template-columns:112px minmax(0,1fr) !important}
+ table:is(.spec,.dtable,.lc-t,.kt) td,.cmp-dl dd,.kc-row dd{word-break:keep-all;overflow-wrap:anywhere}
+ table:is(.spec,.dtable,.lc-t) tr>:first-child,.cmp-dl dt,.kc-row dt{white-space:normal !important;word-break:normal !important;overflow-wrap:anywhere;hyphens:auto;padding-right:12px !important}
+ table:is(.spec,.dtable,.lc-t) tbody tr>:first-child{font-size:14px !important}
+ table:is(.spec,.dtable,.lc-t) tr>:first-child .hy{white-space:normal}
+ :lang(ja) :is(table:is(.spec,.dtable,.lc-t,.kt) td,.cmp-dl dd,.kc-row dd){word-break:auto-phrase}
+}
+
+
+@media (max-width:760px){
+ .linefab{width:52px !important;right:4px !important}
+ .lf-p{width:22px !important;height:22px !important}
+}
+
+
+.crumb a,.lc-crumb a{padding-left:8px;padding-right:8px;margin-left:-8px;margin-right:-8px}
+@media (max-width:760px){.lc-crumb a{display:inline-flex;align-items:center;min-height:44px;margin-top:-13.5px;margin-bottom:-13.5px;vertical-align:baseline}}
+
+
+@media (min-width:761px){
+ .rel .cards>.card,.lst .cards>.card{display:flex !important;flex-direction:column;grid-row:auto !important;gap:12px !important;margin-bottom:0 !important}
+ .lst .cards{row-gap:44px !important;margin-bottom:0 !important}
+ .rel .cards{row-gap:28px !important;margin-bottom:0 !important}
+ :is(.lst,.rel) .cards>.card>b+span{margin-top:-6px}
+}
+
+@media (max-width:760px){
+ .lst .cards,.rel .cards,.picks,.sol-set{display:grid !important;grid-template-columns:minmax(0,1fr) !important;gap:0 !important;margin-bottom:0 !important}
+ :is(.lst,.rel) .cards>.card,.picks .card,.sol-set .card{display:grid !important;grid-template-columns:80px minmax(0,1fr) 16px !important;grid-template-rows:auto auto 1fr !important;grid-row:auto !important;column-gap:20px !important;row-gap:4px !important;padding:20px 0 !important;margin:0 !important;border-bottom:1px solid var(--line);align-items:start;align-content:start}
+ :is(.lst,.rel,.picks,.sol-set) .card>.media{grid-column:1;grid-row:1 / -1 !important;width:80px !important;height:80px !important}
+ :is(.lst,.rel,.picks,.sol-set) .card>:not(.media){grid-column:2}
+ :is(.lst,.rel,.picks,.sol-set) .card::after{content:"";grid-column:3;grid-row:1 / -1 !important;align-self:center;width:16px;height:16px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23635B56' stroke-width='2'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center/16px no-repeat}
+ :is(.lst,.rel,.picks,.sol-set) .card b{font-size:18px !important;line-height:1.4 !important}
+ :is(.lst,.rel,.picks,.sol-set) .card span:not(.badge){font-size:14px !important}
+}
+
+
+@media (max-width:760px){
+ table:is(.spec,.dtable,.lc-t) tr>:first-child,.am .dtable th:first-child{width:128px !important}
+ .cmp-dl>div,.kc-row{grid-template-columns:128px minmax(0,1fr) !important}
+}
+@media (max-width:480px){
+ table.spec{table-layout:auto !important}
+ table.spec tr>:first-child{width:30% !important}
+ table.spec :is(td,th){overflow-wrap:normal !important}
+}
+
+
+@media (max-width:760px){html body main:not(.lc) :is(.rel,.sol-aside,.sol-more) h2{font-size:22px !important;line-height:1.3 !important}}
+
+
+.ab-hero>img{border-radius:2px !important}
+@media (min-width:981px){
+ .ab-lead-blk+div{display:grid !important;grid-template-columns:repeat(3,minmax(0,1fr)) !important;gap:40px 24px !important;align-items:start !important}
+ .ab-lead-blk+div>div{align-self:start}
+ .ab-lead-blk+div .ab-div-p{max-width:24em}
+}
+@media (min-width:1024px){
+ .ab-map-h{display:grid !important;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px !important;align-items:end !important}
+ .ab-map-h>h2{grid-column:1 / 7}
+ .ab-map-h>.ab-stats{grid-column:7 / 13;width:auto !important;justify-items:stretch !important}
+}
+@media (max-width:760px){
+ .ab-stats{grid-template-columns:minmax(0,1fr) !important;gap:0 !important}
+ .ab-stats>.ab-stat{display:grid !important;grid-template-columns:120px minmax(0,1fr);align-items:baseline;padding:12px 0 !important;border-top:0}
+ .ab-stats>.ab-stat+.ab-stat{border-top:1px solid var(--line-2)}
+}
+
+
+@media (min-width:761px){
+ .sol-grid>div:first-child h2{font-size:28px !important;line-height:1.3 !important}
+ .sol-knw .kt-multi+.ab-h{margin-top:72px !important}
+}
+@media (min-width:761px) and (max-width:1099px){
+ .sol-aside{display:grid !important;grid-template-columns:minmax(0,1fr) auto;column-gap:32px;row-gap:var(--hg)}
+ .sol-aside>h2{grid-column:1;grid-row:1;margin:0 !important}
+ .sol-aside>.p-cta{grid-column:2;grid-row:1;align-self:center;margin:0 !important}
+ .sol-aside>.sol-set{grid-column:1 / -1;grid-row:2}
+}
+@media (min-width:1100px){
+ .sol-knw .sol-aside{display:grid !important;grid-template-columns:minmax(0,1fr) auto;column-gap:32px;row-gap:var(--hg)}
+ .sol-knw .sol-aside>h2{grid-column:1;grid-row:1;margin:0 !important}
+ .sol-knw .sol-aside>.p-cta{grid-column:2;grid-row:1;align-self:center;margin:0 !important}
+ .sol-knw .sol-aside>.sol-set{grid-column:1 / -1;grid-row:2}
+}
+@media (max-width:760px){
+ main .sol-grid.sol-knw > div:first-child > div > div:first-child > p.ab-lead:first-child{border-bottom:0 !important;padding-bottom:0 !important}
+}
+
+
+@media (min-width:761px){.pi-hd>.media{aspect-ratio:4 / 3 !important;height:auto !important}}
+@media (min-width:1100px){
+ main .pi-body{grid-template-columns:repeat(12,minmax(0,1fr)) !important;column-gap:24px !important}
+ main .pi-body>.toc{grid-column:1 / 4}
+ main .pi-body>.secs{grid-column:4 / 13}
+ main:has(.pi-hd) .sds-row{margin-left:calc((100% - 264px) / 12 * 3 + 72px) !important}
+ .pi-body .sec :is(p,ul,ol){max-width:720px}
+}
+
+
+main section:has(.faq-grid){padding-bottom:72px !important}
+.faq-legal{padding-top:72px !important}
+
+
+#mk-ind .lst-cur{border-bottom:0 !important}
+
+
+main:has(.ind-cmp) .pc-media .media img{padding:10% !important;box-sizing:border-box}
+
+
+@media (min-width:981px){
+ .ct-grid{grid-template-columns:repeat(12,minmax(0,1fr)) !important;column-gap:24px !important}
+ .ct-grid>.ct-info{grid-column:1 / 6;max-width:none !important}
+ .ct-grid>.ct-map{grid-column:7 / 13}
+}
+
+
+#contact .wrap>div:last-child{gap:8px 32px !important}
+@media (min-width:861px){.lcb-t{padding-top:144px !important;padding-bottom:144px !important}}
+@media (min-width:761px){.hq .hq-wrap{min-height:0 !important}}
+@media (max-width:760px){
+ .hero-in{min-height:100svh !important;display:flex !important;flex-direction:column !important;flex-wrap:nowrap !important;align-items:stretch !important}
+ .hero-in>*{flex:0 0 auto !important}
+ .hero-art{margin-top:auto}
+ .hero-cta>a:nth-child(3){display:none !important}
+}
+
 .lst-hd{display:flex;flex-direction:column;gap:16px;max-width:760px;padding:72px 0 48px}
 .lst{display:grid;grid-template-columns:232px minmax(0,1fr);gap:64px;align-items:start;padding-bottom:120px}
 .flt{position:sticky;top:100px;display:flex;flex-direction:column;gap:28px}
@@ -1109,7 +1322,7 @@ main .ixl-t a:hover img{transform:none}
 <div class="lst-cur"><h2>V-VP172</h2><p>Акриловый клей, чувствительный к давлению, на растворителе</p></div>
 <div class="am">
 <div><h2 class="sub">Типичные области применения</h2><ul class="sells"><li><img fetchpriority="high" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>Склеивание ПВХ-плёнок для струйной печати</span></li><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>Высокая адгезионная прочность</span></li></ul></div>
-<div><h2 class="sub">Технические характеристики</h2><table class="dtable"><tbody><tr><th scope="row">Основной компонент</th><td>Акриловый клей, чувствительный к давлению, на растворителе</td></tr><tr><th scope="row">Вязкость (мПа·с, 25 °C)</th><td>2,500–5,500</td></tr><tr><th scope="row">Массовая доля нелетучих веществ</th><td>42 ± 1%</td></tr><tr><th scope="row">Срок хранения</th><td>6 месяцев</td></tr></tbody></table>
+<div><h2 class="sub">Технические характеристики</h2><table class="dtable"><tbody><tr><th scope="row">Основной компонент</th><td>Акриловый клей, чувствительный к давлению, на растворителе</td></tr><tr><th scope="row">Вязкость (мПа·с, 25 °C)</th><td>2,500–5,500</td></tr><tr><th scope="row">Массовая доля нелетучих веществ</th><td>42 ± 1%</td></tr><tr><th scope="row">Срок хранения</th><td>6 месяцев</td></tr></tbody></table>
 <p class="ind-src">Данные приведены по техническим описаниям продукции (TDS); фактическая применимость зависит от склеиваемых материалов, условий окружающей среды и технологического процесса. Перед запуском серийного производства проведите пробные испытания.</p></div>
 </div>
 </div>
@@ -1117,15 +1330,15 @@ main .ixl-t a:hover img{transform:none}
 <div class="lst-cur"><h2>618</h2><p>Водно-дисперсионный акриловый клей, чувствительный к давлению</p></div>
 <div class="am">
 <div><h2 class="sub">Типичные области применения</h2><ul class="sells"><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>Плитка ПВХ</span></li><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>Склеивание ПП, ПЭ, ПВХ, нетканых и вспененных материалов</span></li></ul></div>
-<div><h2 class="sub">Технические характеристики</h2><table class="dtable"><tbody><tr><th scope="row">Основной компонент</th><td>Водно-дисперсионный акриловый клей, чувствительный к давлению</td></tr><tr><th scope="row">Вязкость (мПа·с, 25 °C)</th><td>40,000–50,000</td></tr><tr><th scope="row">Массовая доля нелетучих веществ</th><td>55 ± 1.5%</td></tr><tr><th scope="row">Срок хранения</th><td>12 месяцев</td></tr></tbody></table>
+<div><h2 class="sub">Технические характеристики</h2><table class="dtable"><tbody><tr><th scope="row">Основной компонент</th><td>Водно-дисперсионный акриловый клей, чувствительный к давлению</td></tr><tr><th scope="row">Вязкость (мПа·с, 25 °C)</th><td>40,000–50,000</td></tr><tr><th scope="row">Массовая доля нелетучих веществ</th><td>55 ± 1.5%</td></tr><tr><th scope="row">Срок хранения</th><td>12 месяцев</td></tr></tbody></table>
 <p class="ind-src">Данные приведены по техническим описаниям продукции (TDS); фактическая применимость зависит от склеиваемых материалов, условий окружающей среды и технологического процесса. Перед запуском серийного производства проведите пробные испытания.</p></div>
 </div>
 </div>
 <div class="am-w" data-m="2" style="display: none">
 <div class="lst-cur"><h2>Intertac Plus</h2><p>Водно-дисперсионный клей, чувствительный к давлению</p></div>
 <div class="am">
-<div><h2 class="sub">Типичные области применения</h2><ul class="sells"><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>Укладка ковровой плитки и покрытий LVT</span></li><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>Без растворителей, низкое содержание ЛОС (VOC)</span></li><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>Применим при относительной влажности бетонного основания до 99 %</span></li></ul></div>
-<div><h2 class="sub">Технические характеристики</h2><table class="dtable"><tbody><tr><th scope="row">Основной компонент</th><td>Водно-дисперсионный клей, чувствительный к давлению</td></tr><tr><th scope="row">Вязкость (мПа·с, 25 °C)</th><td>20,000–40,000</td></tr><tr><th scope="row">Массовая доля нелетучих веществ</th><td>51 ± 2%</td></tr><tr><th scope="row">Срок хранения</th><td>18 месяцев</td></tr><tr><th scope="row">Фасовка</th><td>20 л, ведро</td></tr></tbody></table>
+<div><h2 class="sub">Типичные области применения</h2><ul class="sells"><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>Укладка ковровой плитки и покрытий LVT</span></li><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>Без растворителей, низкое содержание ЛОС (VOC)</span></li><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>Применим при относительной влажности бетонного основания до 99 %</span></li></ul></div>
+<div><h2 class="sub">Технические характеристики</h2><table class="dtable"><tbody><tr><th scope="row">Основной компонент</th><td>Водно-дисперсионный клей, чувствительный к давлению</td></tr><tr><th scope="row">Вязкость (мПа·с, 25 °C)</th><td>20,000–40,000</td></tr><tr><th scope="row">Массовая доля нелетучих веществ</th><td>51 ± 2%</td></tr><tr><th scope="row">Срок хранения</th><td>18 месяцев</td></tr><tr><th scope="row">Фасовка</th><td>20 л, ведро</td></tr></tbody></table>
 <p class="ind-src">Данные приведены по техническим описаниям продукции (TDS); фактическая применимость зависит от склеиваемых материалов, условий окружающей среды и технологического процесса. Перед запуском серийного производства проведите пробные испытания.</p></div>
 </div>
 </div>
@@ -1136,7 +1349,7 @@ main .ixl-t a:hover img{transform:none}
 <div class="wrap">
 <h2>Сравнение моделей категории</h2>
 <div class="ind-tw"><table class="dtable ind-cmp"><thead><tr><th scope="col" class="">Модель</th><th scope="col" class="">Основной компонент</th><th scope="col" class="">Вязкость (мПа·с)</th><th scope="col" class="">Массовая доля нелетучих веществ</th><th scope="col" class="">Срок хранения</th></tr></thead><tbody>
-<tr><th scope="row">V-VP172</th><td class="">Акриловый клей, чувствительный к давлению, на растворителе</td><td class="">2,500–5,500</td><td class="">42 ± 1%</td><td class="">6 месяцев</td></tr><tr><th scope="row">618</th><td class="">Водно-дисперсионный акриловый клей, чувствительный к давлению</td><td class="">40,000–50,000</td><td class="">55 ± 1.5%</td><td class="">12 месяцев</td></tr><tr><th scope="row">Intertac Plus</th><td class="">Водно-дисперсионный клей, чувствительный к давлению</td><td class="">20,000–40,000</td><td class="">51 ± 2%</td><td class="">18 месяцев</td></tr>
+<tr><th scope="row"><span class="hy">V-VP172</span></th><td class="">Акриловый клей, чувствительный к давлению, на растворителе</td><td class="">2,500–5,500</td><td class="">42 ± 1%</td><td class="">6 месяцев</td></tr><tr><th scope="row">618</th><td class="">Водно-дисперсионный акриловый клей, чувствительный к давлению</td><td class="">40,000–50,000</td><td class="">55 ± 1.5%</td><td class="">12 месяцев</td></tr><tr><th scope="row">Intertac Plus</th><td class="">Водно-дисперсионный клей, чувствительный к давлению</td><td class="">20,000–40,000</td><td class="">51 ± 2%</td><td class="">18 месяцев</td></tr>
 </tbody></table></div>
 <div class="cmp-m"></div>
 <div class="cmp-a"><div class="cmp-a-h"><span>Вязкость (мПа·с)</span><span>Массовая доля нелетучих веществ</span><span>Срок хранения</span></div><div class="cmp-a-r is-cur" data-mrow="0"><b>V-VP172</b><span>2,500–5,500</span><span>42 ± 1%</span><span>6 месяцев</span></div><div class="cmp-a-r " data-mrow="1"><b>618</b><span>40,000–50,000</span><span>55 ± 1.5%</span><span>12 месяцев</span></div><div class="cmp-a-r " data-mrow="2"><b>Intertac Plus</b><span>20,000–40,000</span><span>51 ± 2%</span><span>18 месяцев</span></div></div>

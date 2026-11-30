@@ -975,6 +975,219 @@ main .ixl-t a:hover img{transform:none}
 @media (max-width:760px){:lang(th) .site-f .f-cols>div:nth-child(3){display:flex !important;flex-direction:column}}
 @media (max-width:980px){.faq-aside{border-top:none !important;padding-top:0 !important}}
 
+
+@media (min-width:981px){
+ .hero-in{display:grid !important;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px !important;row-gap:0 !important;align-items:end !important;min-height:680px !important;padding-top:136px !important;padding-bottom:88px !important}
+ .hero-in>div:first-child{grid-column:1 / 7}
+ .hero-art{grid-column:7 / 13;min-height:0 !important;justify-content:flex-end !important}
+ .hero-art .gather{max-width:none !important;width:100% !important}
+}
+
+
+@media (min-width:861px){
+ .lcb-in{min-height:560px !important}
+ .lcb-t{justify-content:flex-start !important;padding-top:120px !important;padding-bottom:120px !important}
+}
+
+
+.lst .cards>.card>b{min-height:0 !important}
+
+
+.p-h1 .pn{white-space:nowrap}
+@media (min-width:761px){html body main .pc-hd h1.p-h1{font-size:clamp(32px,3.1vw,44px) !important;line-height:1.2 !important;text-wrap:balance}}
+@media (max-width:760px){
+ html body main .pc-hd h1.p-h1{font-size:28px !important;line-height:1.2 !important;text-wrap:balance}
+ main:has(.pc-hd) h2:not(.sub):not(.sec h2){font-size:22px !important;line-height:1.3 !important}
+}
+
+
+ul.kf{display:grid !important;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 !important;border-top:1px solid var(--line-2);border-bottom:1px solid var(--line-2)}
+ul.kf li{display:block !important;padding:16px 24px !important;font-size:16px !important;font-weight:500 !important;line-height:1.45}
+ul.kf li:first-child{padding-left:0 !important}
+ul.kf li+li{box-shadow:inset 1px 0 0 var(--line-2)}
+ul.kf img{display:none !important}
+@media (max-width:760px){
+ ul.kf{grid-template-columns:minmax(0,1fr)}
+ ul.kf li{padding:14px 0 !important}
+ ul.kf li+li{box-shadow:inset 0 1px 0 var(--line-2)}
+}
+
+
+main:has(.pi-hd) .pi-body{padding-bottom:0 !important}
+main:has(.pi-hd) .secs>.sec:last-child{padding-bottom:0 !important}
+main:has(.pi-hd) .sds-row{margin-top:48px}
+
+
+@media (max-width:1099px){.sol-aside{border-image:linear-gradient(var(--line-2),var(--line-2)) 1 / 1px 0 0 0 / 0 100vw}}
+@media (min-width:1100px){
+ .sol-knw .sol-aside{border-image:linear-gradient(var(--line-2),var(--line-2)) 1 / 1px 0 0 0 / 0 100vw}
+ .sol-knw>div:first-child{max-width:720px !important}
+ .sol-knw .ab-lead{padding-right:calc(min(1208px,calc(100vw - 112px)) - 720px) !important}
+}
+
+main .sol-grid.sol-knw > div:first-child > div > div:first-child > p.ab-lead:first-child{border-top:1px solid var(--line-2) !important;border-bottom:1px solid var(--line-2) !important;padding-top:24px !important;padding-bottom:24px !important;margin-bottom:24px !important}
+.sol-knw .ab-lead .ab-k{display:block;font-size:20px !important;line-height:1.35 !important;font-weight:500 !important;color:var(--ink) !important;margin-bottom:8px}
+.kt-multi .kt tr>:first-child{width:160px !important;box-sizing:border-box}
+.kt-multi .kt td{word-break:keep-all;overflow-wrap:anywhere;font-size:14px !important}
+:lang(ja) .kt-multi .kt td{word-break:auto-phrase}
+.hy{white-space:nowrap}
+
+
+.ab-stats>.ab-stat{border-top:1px solid var(--line-2);padding-top:16px}
+@media (min-width:1024px){
+ .ab-map-h{display:flex !important;flex-direction:column;align-items:flex-start !important;gap:var(--hg) !important}
+ .ab-map-h>.ab-stats{display:grid !important;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px !important;width:min(100%,592px)}
+}
+@media (max-width:760px){
+ .ab-stats{display:grid !important;grid-template-columns:repeat(3,minmax(0,1fr)) !important;gap:12px !important;width:100%}
+ .ab-stats>div>span:first-child{font-size:26px !important}
+ .ab-stats>div>span:last-child{font-size:14px !important}
+}
+
+
+.faq-legal .legal h2{font-size:20px !important;line-height:1.4 !important;font-weight:500 !important}
+@media (min-width:981px){.faq-legal .legal{max-width:calc(100% - 424px) !important}}
+@media (max-width:980px){.faq-legal .legal{max-width:none !important}}
+@media (max-width:760px){.faq-legal .legal h2{font-size:18px !important}}
+
+
+@media (max-width:600px){
+ :is(.lst,.rel,.picks) .card,.sol-set .card{grid-template-columns:80px minmax(0,1fr) 16px !important}
+ :is(.lst,.rel,.picks) .card>.media,.sol-set .card>.media{width:80px !important;height:80px !important}
+}
+
+
+@media (max-width:760px){
+ table:is(.spec,.dtable,.lc-t){table-layout:fixed;width:100%}
+ table:is(.spec,.dtable,.lc-t) tr>:first-child,.am .dtable th:first-child{width:112px !important;box-sizing:border-box}
+ table:is(.spec,.dtable,.lc-t) tr>:not(:first-child){width:auto !important}
+ .cmp-dl>div,.kc-row{grid-template-columns:112px minmax(0,1fr) !important}
+ table:is(.spec,.dtable,.lc-t,.kt) td,.cmp-dl dd,.kc-row dd{word-break:keep-all;overflow-wrap:anywhere}
+ table:is(.spec,.dtable,.lc-t) tr>:first-child,.cmp-dl dt,.kc-row dt{white-space:normal !important;word-break:normal !important;overflow-wrap:anywhere;hyphens:auto;padding-right:12px !important}
+ table:is(.spec,.dtable,.lc-t) tbody tr>:first-child{font-size:14px !important}
+ table:is(.spec,.dtable,.lc-t) tr>:first-child .hy{white-space:normal}
+ :lang(ja) :is(table:is(.spec,.dtable,.lc-t,.kt) td,.cmp-dl dd,.kc-row dd){word-break:auto-phrase}
+}
+
+
+@media (max-width:760px){
+ .linefab{width:52px !important;right:4px !important}
+ .lf-p{width:22px !important;height:22px !important}
+}
+
+
+.crumb a,.lc-crumb a{padding-left:8px;padding-right:8px;margin-left:-8px;margin-right:-8px}
+@media (max-width:760px){.lc-crumb a{display:inline-flex;align-items:center;min-height:44px;margin-top:-13.5px;margin-bottom:-13.5px;vertical-align:baseline}}
+
+
+@media (min-width:761px){
+ .rel .cards>.card,.lst .cards>.card{display:flex !important;flex-direction:column;grid-row:auto !important;gap:12px !important;margin-bottom:0 !important}
+ .lst .cards{row-gap:44px !important;margin-bottom:0 !important}
+ .rel .cards{row-gap:28px !important;margin-bottom:0 !important}
+ :is(.lst,.rel) .cards>.card>b+span{margin-top:-6px}
+}
+
+@media (max-width:760px){
+ .lst .cards,.rel .cards,.picks,.sol-set{display:grid !important;grid-template-columns:minmax(0,1fr) !important;gap:0 !important;margin-bottom:0 !important}
+ :is(.lst,.rel) .cards>.card,.picks .card,.sol-set .card{display:grid !important;grid-template-columns:80px minmax(0,1fr) 16px !important;grid-template-rows:auto auto 1fr !important;grid-row:auto !important;column-gap:20px !important;row-gap:4px !important;padding:20px 0 !important;margin:0 !important;border-bottom:1px solid var(--line);align-items:start;align-content:start}
+ :is(.lst,.rel,.picks,.sol-set) .card>.media{grid-column:1;grid-row:1 / -1 !important;width:80px !important;height:80px !important}
+ :is(.lst,.rel,.picks,.sol-set) .card>:not(.media){grid-column:2}
+ :is(.lst,.rel,.picks,.sol-set) .card::after{content:"";grid-column:3;grid-row:1 / -1 !important;align-self:center;width:16px;height:16px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23635B56' stroke-width='2'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center/16px no-repeat}
+ :is(.lst,.rel,.picks,.sol-set) .card b{font-size:18px !important;line-height:1.4 !important}
+ :is(.lst,.rel,.picks,.sol-set) .card span:not(.badge){font-size:14px !important}
+}
+
+
+@media (max-width:760px){
+ table:is(.spec,.dtable,.lc-t) tr>:first-child,.am .dtable th:first-child{width:128px !important}
+ .cmp-dl>div,.kc-row{grid-template-columns:128px minmax(0,1fr) !important}
+}
+@media (max-width:480px){
+ table.spec{table-layout:auto !important}
+ table.spec tr>:first-child{width:30% !important}
+ table.spec :is(td,th){overflow-wrap:normal !important}
+}
+
+
+@media (max-width:760px){html body main:not(.lc) :is(.rel,.sol-aside,.sol-more) h2{font-size:22px !important;line-height:1.3 !important}}
+
+
+.ab-hero>img{border-radius:2px !important}
+@media (min-width:981px){
+ .ab-lead-blk+div{display:grid !important;grid-template-columns:repeat(3,minmax(0,1fr)) !important;gap:40px 24px !important;align-items:start !important}
+ .ab-lead-blk+div>div{align-self:start}
+ .ab-lead-blk+div .ab-div-p{max-width:24em}
+}
+@media (min-width:1024px){
+ .ab-map-h{display:grid !important;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px !important;align-items:end !important}
+ .ab-map-h>h2{grid-column:1 / 7}
+ .ab-map-h>.ab-stats{grid-column:7 / 13;width:auto !important;justify-items:stretch !important}
+}
+@media (max-width:760px){
+ .ab-stats{grid-template-columns:minmax(0,1fr) !important;gap:0 !important}
+ .ab-stats>.ab-stat{display:grid !important;grid-template-columns:120px minmax(0,1fr);align-items:baseline;padding:12px 0 !important;border-top:0}
+ .ab-stats>.ab-stat+.ab-stat{border-top:1px solid var(--line-2)}
+}
+
+
+@media (min-width:761px){
+ .sol-grid>div:first-child h2{font-size:28px !important;line-height:1.3 !important}
+ .sol-knw .kt-multi+.ab-h{margin-top:72px !important}
+}
+@media (min-width:761px) and (max-width:1099px){
+ .sol-aside{display:grid !important;grid-template-columns:minmax(0,1fr) auto;column-gap:32px;row-gap:var(--hg)}
+ .sol-aside>h2{grid-column:1;grid-row:1;margin:0 !important}
+ .sol-aside>.p-cta{grid-column:2;grid-row:1;align-self:center;margin:0 !important}
+ .sol-aside>.sol-set{grid-column:1 / -1;grid-row:2}
+}
+@media (min-width:1100px){
+ .sol-knw .sol-aside{display:grid !important;grid-template-columns:minmax(0,1fr) auto;column-gap:32px;row-gap:var(--hg)}
+ .sol-knw .sol-aside>h2{grid-column:1;grid-row:1;margin:0 !important}
+ .sol-knw .sol-aside>.p-cta{grid-column:2;grid-row:1;align-self:center;margin:0 !important}
+ .sol-knw .sol-aside>.sol-set{grid-column:1 / -1;grid-row:2}
+}
+@media (max-width:760px){
+ main .sol-grid.sol-knw > div:first-child > div > div:first-child > p.ab-lead:first-child{border-bottom:0 !important;padding-bottom:0 !important}
+}
+
+
+@media (min-width:761px){.pi-hd>.media{aspect-ratio:4 / 3 !important;height:auto !important}}
+@media (min-width:1100px){
+ main .pi-body{grid-template-columns:repeat(12,minmax(0,1fr)) !important;column-gap:24px !important}
+ main .pi-body>.toc{grid-column:1 / 4}
+ main .pi-body>.secs{grid-column:4 / 13}
+ main:has(.pi-hd) .sds-row{margin-left:calc((100% - 264px) / 12 * 3 + 72px) !important}
+ .pi-body .sec :is(p,ul,ol){max-width:720px}
+}
+
+
+main section:has(.faq-grid){padding-bottom:72px !important}
+.faq-legal{padding-top:72px !important}
+
+
+#mk-ind .lst-cur{border-bottom:0 !important}
+
+
+main:has(.ind-cmp) .pc-media .media img{padding:10% !important;box-sizing:border-box}
+
+
+@media (min-width:981px){
+ .ct-grid{grid-template-columns:repeat(12,minmax(0,1fr)) !important;column-gap:24px !important}
+ .ct-grid>.ct-info{grid-column:1 / 6;max-width:none !important}
+ .ct-grid>.ct-map{grid-column:7 / 13}
+}
+
+
+#contact .wrap>div:last-child{gap:8px 32px !important}
+@media (min-width:861px){.lcb-t{padding-top:144px !important;padding-bottom:144px !important}}
+@media (min-width:761px){.hq .hq-wrap{min-height:0 !important}}
+@media (max-width:760px){
+ .hero-in{min-height:100svh !important;display:flex !important;flex-direction:column !important;flex-wrap:nowrap !important;align-items:stretch !important}
+ .hero-in>*{flex:0 0 auto !important}
+ .hero-art{margin-top:auto}
+ .hero-cta>a:nth-child(3){display:none !important}
+}
+
 </style>
 </head>
 <body>
@@ -986,7 +1199,7 @@ main .ixl-t a:hover img{transform:none}
 <a href="index.html" class="logo" aria-label="NANPAO"><img class="logo-c" src="../assets/d9243d5253f84cea-300.webp" alt="NANPAO"><img class="logo-w" src="../assets/83521372a6e976f2-300.webp" alt=""></a>
 <nav aria-label="主選單" class="mainnav nav">
 <div class="mm">
-<a class="mm-t" href="products.html">產品</a>
+<a class="mm-t" href="products.html" aria-current="page">產品</a>
 <div class="mm-p"><div class="wrap mm-in">
 <div class="mm-side"><p class="mm-h">產品</p><a class="mm-all" href="products.html">查看所有產品</a><a class="mm-all mm-cat" href="products.html#c-wp" target="_blank" rel="noopener" type="application/pdf"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="margin-right: 8px; flex: none"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"></path></svg>產品型錄 (PDF)</a></div>
 <div class="mm-l"><a href="products.html#c-wp">防水塗料</a><a href="products.html#c-fix">抓漏修補</a><a href="products.html#c-base">底漆與水泥增強</a><a href="products.html#c-seal">填縫劑與變性矽利康</a><a href="products.html#c-epoxy">環氧地坪</a></div>
@@ -1036,7 +1249,7 @@ main .ixl-t a:hover img{transform:none}
 <div class="media"><img fetchpriority="high" src="../assets/0a8a3c906e0e5506.webp" alt="Nanpao WPW-133" srcset="../assets/0a8a3c906e0e5506-400.webp 400w, ../assets/0a8a3c906e0e5506-800.webp 800w, ../assets/0a8a3c906e0e5506.webp 1200w" sizes="(max-width: 760px) 100vw, (min-width: 1200px) 520px, 400px"></div>
 <div class="pi-txt">
 <div class="pc-hd">
-<h1 class="p-h1">Nanpao WPW-133</h1>
+<h1 class="p-h1">Nanpao <span class="pn">WPW-133</span></h1>
 <p class="p-kind">單液型水性聚氨酯外露型彩色防水塗料</p>
 </div>
 <div class="p-intro"><p class="">Nanpao WPW-133 是冷施工、單液型、水性液態防水塗膜，高彈性且抗 UV。以水性聚氨酯分散體為基料，搭配助劑、顏料與填料，兼具溶劑型聚氨酯防水塗料的優異機械性能與水性塗料的環保優勢，耐候性與施工性佳。提供多種顏色，可同時作為外牆的防水層與裝飾面層。</p></div>
@@ -1052,29 +1265,29 @@ main .ixl-t a:hover img{transform:none}
 </section>
 <section class="sec" id="s-s1">
 <h2>產品優勢</h2>
-<ul><li>無味、不添加有機溶劑、低 VOC</li><li>耐候性優異</li><li>物理機械性能優異，高彈性、可跨越裂縫</li><li>對多孔與非多孔底材皆有良好附著力</li><li>耐水、耐腐蝕</li><li>低溫柔韌性佳：-35 °C 彎曲不開裂</li><li>單液型，現場開桶即用，施工容易</li></ul>
+<ul><li>無味、不添加有機溶劑、低 VOC</li><li>耐候性優異</li><li>物理機械性能優異，高彈性、可跨越裂縫</li><li>對多孔與非多孔底材皆有良好附著力</li><li>耐水、耐腐蝕</li><li>低溫柔韌性佳：-35 °C 彎曲不開裂</li><li>單液型，現場開桶即用，施工容易</li></ul>
 </section>
 <section class="sec" id="s-s2">
 <h2>包裝與規格</h2>
-<div class="tw"><table class="spec"><caption class="sr">包裝與規格</caption><thead><tr><th scope="col">項目</th><th scope="col">說明</th></tr></thead><tbody><tr><td>外觀</td><td>黏稠液體</td></tr><tr><td>顏色</td><td>7 色</td></tr><tr><td>密度</td><td>1.4–1.6 kg/L</td></tr><tr><td>固含量（重量）</td><td>63–68%</td></tr><tr><td>包裝</td><td>塑膠桶</td></tr><tr><td>包裝規格</td><td>20 kg／桶</td></tr><tr><td>保存期限</td><td>12 個月</td></tr></tbody></table></div>
+<div class="tw"><table class="spec"><caption class="sr">包裝與規格</caption><thead><tr><th scope="col">項目</th><th scope="col">說明</th></tr></thead><tbody><tr><td>外觀</td><td>黏稠液體</td></tr><tr><td>顏色</td><td>7 色</td></tr><tr><td>密度</td><td>1.4–1.6 kg/L</td></tr><tr><td>固含量（重量）</td><td>63–68%</td></tr><tr><td>包裝</td><td>塑膠桶</td></tr><tr><td>包裝規格</td><td>20 kg／桶</td></tr><tr><td>保存期限</td><td>12 個月</td></tr></tbody></table></div>
 </section>
 <section class="sec" id="s-s3">
 <h2>典型性能</h2>
-<div class="tw"><table class="spec"><caption class="sr">典型性能</caption><thead><tr><th scope="col">項目</th><th scope="col">測試方法</th><th scope="col">數值</th></tr></thead><tbody><tr><td>拉伸強度</td><td>ASTM D412</td><td>≥ 2.5 MPa</td></tr><tr><td>斷裂伸長率</td><td>ASTM D412</td><td>≥ 550%</td></tr><tr><td>撕裂強度</td><td>ASTM D624</td><td>≥ 20 N/mm</td></tr><tr><td>混凝土拉拔附著力</td><td>ASTM D7234</td><td>≥ 1.2 MPa</td></tr><tr><td>蕭氏 A 硬度</td><td>ASTM D2240</td><td>≈ 60</td></tr><tr><td>透水性（5 bar，3 天）</td><td>BS EN 12390-8</td><td>≈ 0 mm</td></tr><tr><td>水蒸氣透過率</td><td>ASTM E96</td><td>≈ 42 g/(m²·24h)</td></tr><tr><td>低溫柔韌性（-35 °C）</td><td>ASTM D522</td><td>無裂紋</td></tr><tr><td>裂縫跨越（-26 °C，3.2 mm）</td><td>ASTM C836</td><td>無裂紋</td></tr><tr><td>導熱係數</td><td>ASTM D5930</td><td>≈ 0.4 W/(m·K)</td></tr><tr><td>VOC</td><td>ISO 11890-2</td><td>≈ 0 g/L</td></tr><tr><td>UV 加速老化（2000 小時）</td><td>ASTM G154</td><td>無明顯變化</td></tr><tr><td>SRI（初始）</td><td>ASTM E903</td><td>&gt; 92.9</td></tr><tr><td>SRI（UV 照射 2000 小時後）</td><td>ASTM E903</td><td>&gt; 90.8</td></tr></tbody></table></div>
-<p class="tnote">註：以上數據於標準條件下測得（溫度 23 ± 2 °C，相對濕度 50 ± 10%）。</p>
+<div class="tw"><table class="spec"><caption class="sr">典型性能</caption><thead><tr><th scope="col">項目</th><th scope="col">測試方法</th><th scope="col">數值</th></tr></thead><tbody><tr><td>拉伸強度</td><td>ASTM D412</td><td>≥ 2.5 MPa</td></tr><tr><td>斷裂伸長率</td><td>ASTM D412</td><td>≥ 550%</td></tr><tr><td>撕裂強度</td><td>ASTM D624</td><td>≥ 20 N/mm</td></tr><tr><td>混凝土拉拔附著力</td><td>ASTM D7234</td><td>≥ 1.2 MPa</td></tr><tr><td>蕭氏 A 硬度</td><td>ASTM D2240</td><td>≈ 60</td></tr><tr><td>透水性（5 bar，3 天）</td><td>BS EN <span class="hy">12390-8</span></td><td>≈ 0 mm</td></tr><tr><td>水蒸氣透過率</td><td>ASTM E96</td><td>≈ 42 g/(m²·24h)</td></tr><tr><td>低溫柔韌性（-35 °C）</td><td>ASTM D522</td><td>無裂紋</td></tr><tr><td>裂縫跨越（-26 °C，3.2 mm）</td><td>ASTM C836</td><td>無裂紋</td></tr><tr><td>導熱係數</td><td>ASTM D5930</td><td>≈ 0.4 W/(m·K)</td></tr><tr><td>VOC</td><td>ISO <span class="hy">11890-2</span></td><td>≈ 0 g/L</td></tr><tr><td>UV 加速老化（2000 小時）</td><td>ASTM G154</td><td>無明顯變化</td></tr><tr><td>SRI（初始）</td><td>ASTM E903</td><td>&gt; 92.9</td></tr><tr><td>SRI（UV 照射 2000 小時後）</td><td>ASTM E903</td><td>&gt; 90.8</td></tr></tbody></table></div>
+<p class="tnote">註：以上數據於標準條件下測得（溫度 23 ± 2 °C，相對濕度 50 ± 10%）。</p>
 </section>
 <section class="sec" id="s-s4">
 <h2>施工資訊</h2>
-<div class="tw"><table class="spec"><caption class="sr">施工資訊</caption><thead><tr><th scope="col">項目</th><th scope="col">說明</th></tr></thead><tbody><tr><td>用量</td><td>牆面：2.2 kg/m²（2 道）；屋頂：3.3 kg/m²（3 道）</td></tr><tr><td>環境溫度</td><td>最低 5 °C／最高 40 °C</td></tr><tr><td>相對濕度</td><td>&lt; 85%</td></tr><tr><td>底材溫度</td><td>最低 5 °C／最高 40 °C；高於露點至少 3 °C，注意結露</td></tr></tbody></table></div>
+<div class="tw"><table class="spec"><caption class="sr">施工資訊</caption><thead><tr><th scope="col">項目</th><th scope="col">說明</th></tr></thead><tbody><tr><td>用量</td><td>牆面：2.2 kg/m²（2 道）；屋頂：3.3 kg/m²（3 道）</td></tr><tr><td>環境溫度</td><td>最低 5 °C／最高 40 °C</td></tr><tr><td>相對濕度</td><td>&lt; 85%</td></tr><tr><td>底材溫度</td><td>最低 5 °C／最高 40 °C；高於露點至少 3 °C，注意結露</td></tr></tbody></table></div>
 <p class="tnote">註：實際用量依底材孔隙與紋理而異。</p>
 </section>
 <section class="sec" id="s-s5">
 <h2>施工要點</h2>
-<ul><li>施工溫度 5–35 °C；雨天、雪天禁止室外施工。</li><li>底材處理：底材需平整、堅實、乾淨，無明水、浮灰與油污；陰陽角與管口處做圓角處理。</li><li>細部加強：陰陽角、管口、落水頭等節點先塗 2–3 道加強層，並夾入補強布，確保塗料完全浸透補強布，無皺褶、翹邊。</li><li>大面施工：先立面、後平面，分 2–3 道塗佈；前一道乾燥後才可塗下一道，且塗刷方向與前一道垂直。</li><li>保護層：潮濕環境下乾燥較慢，應延長乾燥時間；防水層完全乾燥後進行試水，驗收合格後再依設計施作保護隔離層、貼磚等後續工序。</li></ul>
+<ul><li>施工溫度 5–35 °C；雨天、雪天禁止室外施工。</li><li>底材處理：底材需平整、堅實、乾淨，無明水、浮灰與油污；陰陽角與管口處做圓角處理。</li><li>細部加強：陰陽角、管口、落水頭等節點先塗 2–3 道加強層，並夾入補強布，確保塗料完全浸透補強布，無皺褶、翹邊。</li><li>大面施工：先立面、後平面，分 2–3 道塗佈；前一道乾燥後才可塗下一道，且塗刷方向與前一道垂直。</li><li>保護層：潮濕環境下乾燥較慢，應延長乾燥時間；防水層完全乾燥後進行試水，驗收合格後再依設計施作保護隔離層、貼磚等後續工序。</li></ul>
 </section>
 <section class="sec" id="s-s6">
 <h2>儲存與運輸</h2>
-<p class="">運輸時做好防凍，避免日曬、雨淋、擠壓與碰撞，保持包裝完整；存放於陰涼、通風、乾燥的倉庫，避免雨淋與陽光直射，遠離火源；儲存溫度 5–35 °C；正常條件下保存期限 12 個月。</p>
+<p class="">運輸時做好防凍，避免日曬、雨淋、擠壓與碰撞，保持包裝完整；存放於陰涼、通風、乾燥的倉庫，避免雨淋與陽光直射，遠離火源；儲存溫度 5–35 °C；正常條件下保存期限 12 個月。</p>
 </section>
 <section class="sec" id="s-s7">
 <h2>注意事項</h2>
@@ -1095,10 +1308,10 @@ main .ixl-t a:hover img{transform:none}
 <div class="wrap rv">
 <h2>其他工程產品</h2>
 <div class="cards">
-<a class="card" href="i-roof.html"><div class="media"><img loading="lazy" decoding="async" src="../assets/679c05038487c7b6.webp" alt="" srcset="../assets/679c05038487c7b6-400.webp 400w, ../assets/679c05038487c7b6-800.webp 800w, ../assets/679c05038487c7b6.webp 1200w" sizes="(max-width: 600px) 112px, (max-width: 760px) 50vw, 300px"></div><b>Nanpao WPS-100</b><span>單液型外露型聚氨酯防水塗料（溶劑型）</span></a>
-<a class="card" href="i-aio.html"><div class="media"><img loading="lazy" decoding="async" src="../assets/c16c52e3b79d0da5.webp" alt="" srcset="../assets/c16c52e3b79d0da5-400.webp 400w, ../assets/c16c52e3b79d0da5-800.webp 800w, ../assets/c16c52e3b79d0da5.webp 1200w" sizes="(max-width: 600px) 112px, (max-width: 760px) 50vw, 300px"></div><b>Nanpao AA-10</b><span>單液型水性彈性抗 UV 防水塗料</span></a>
-<a class="card" href="i-pool.html"><div class="media"><img loading="lazy" decoding="async" src="../assets/32903ffed8f7b749.webp" alt="" srcset="../assets/32903ffed8f7b749-400.webp 400w, ../assets/32903ffed8f7b749-800.webp 800w, ../assets/32903ffed8f7b749-1200.webp 1200w, ../assets/32903ffed8f7b749.webp 1600w" sizes="(max-width: 600px) 112px, (max-width: 760px) 50vw, 300px"></div><b>Nanpao WPP-70</b><span>單液型水性聚合物改性防水塗料</span></a>
-<a class="card" href="i-cement.html"><div class="media"><img loading="lazy" decoding="async" src="../assets/f57140abe1d18101.webp" alt="" srcset="../assets/f57140abe1d18101-400.webp 400w, ../assets/f57140abe1d18101-800.webp 800w, ../assets/f57140abe1d18101-1200.webp 1200w, ../assets/f57140abe1d18101.webp 1600w" sizes="(max-width: 600px) 112px, (max-width: 760px) 50vw, 300px"></div><b>Nanpao WPC-200</b><span>雙液型水性聚合物改性水泥基彈性防水塗料</span></a>
+<a class="card" href="i-roof.html"><div class="media"><img loading="lazy" decoding="async" src="../assets/679c05038487c7b6.webp" alt="" srcset="../assets/679c05038487c7b6-400.webp 400w, ../assets/679c05038487c7b6-800.webp 800w, ../assets/679c05038487c7b6.webp 1200w" sizes="(max-width: 760px) 80px, 300px"></div><b>Nanpao WPS-100</b><span>單液型外露型聚氨酯防水塗料（溶劑型）</span></a>
+<a class="card" href="i-aio.html"><div class="media"><img loading="lazy" decoding="async" src="../assets/c16c52e3b79d0da5.webp" alt="" srcset="../assets/c16c52e3b79d0da5-400.webp 400w, ../assets/c16c52e3b79d0da5-800.webp 800w, ../assets/c16c52e3b79d0da5.webp 1200w" sizes="(max-width: 760px) 80px, 300px"></div><b>Nanpao AA-10</b><span>單液型水性彈性抗 UV 防水塗料</span></a>
+<a class="card" href="i-pool.html"><div class="media"><img loading="lazy" decoding="async" src="../assets/32903ffed8f7b749.webp" alt="" srcset="../assets/32903ffed8f7b749-400.webp 400w, ../assets/32903ffed8f7b749-800.webp 800w, ../assets/32903ffed8f7b749-1200.webp 1200w, ../assets/32903ffed8f7b749.webp 1600w" sizes="(max-width: 760px) 80px, 300px"></div><b>Nanpao WPP-70</b><span>單液型水性聚合物改性防水塗料</span></a>
+<a class="card" href="i-cement.html"><div class="media"><img loading="lazy" decoding="async" src="../assets/f57140abe1d18101.webp" alt="" srcset="../assets/f57140abe1d18101-400.webp 400w, ../assets/f57140abe1d18101-800.webp 800w, ../assets/f57140abe1d18101-1200.webp 1200w, ../assets/f57140abe1d18101.webp 1600w" sizes="(max-width: 760px) 80px, 300px"></div><b>Nanpao WPC-200</b><span>雙液型水性聚合物改性水泥基彈性防水塗料</span></a>
 </div>
 </div>
 </section>
