@@ -35,7 +35,7 @@
     };
     trk.addEventListener('scroll', upd, { passive: true }); window.addEventListener('resize', upd); setTimeout(function () { requestAnimationFrame(upd); }, 60);
     var sx = 0, sl = 0, down = false, moved = false;
-    trk.addEventListener('pointerdown', function (e) { if (e.pointerType !== 'mouse' || e.button !== 0) return; down = true; moved = false; sx = e.clientX; sl = trk.scrollLeft; });
+    trk.addEventListener('pointerdown', function (e) { if (e.pointerType !== 'mouse' || e.button !== 0 || trk.scrollWidth <= trk.clientWidth + 8) return; down = true; moved = false; sx = e.clientX; sl = trk.scrollLeft; });
     window.addEventListener('pointermove', function (e) { if (!down) return; var dx = e.clientX - sx; if (Math.abs(dx) > 4) { moved = true; trk.classList.add('drag'); } if (moved) trk.scrollLeft = sl - dx; });
     window.addEventListener('pointerup', function () {
       if (!down) return; down = false;
@@ -48,6 +48,18 @@
     });
     trk.addEventListener('click', function (e) { if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; } }, true);
   });
+  try {
+    var fab = d.querySelector('.linefab'), ctas = all('.p-cta, #contact');
+    if (fab && ctas.length && 'IntersectionObserver' in window) {
+      var seen = [];
+      var fio = new IntersectionObserver(function (es) {
+        es.forEach(function (e) { var i = seen.indexOf(e.target); if (e.isIntersecting && i < 0) seen.push(e.target); if (!e.isIntersecting && i >= 0) seen.splice(i, 1); });
+        fab.classList.toggle('is-off', seen.length > 0);
+      });
+      ctas.forEach(function (c) { fio.observe(c); });
+    }
+  } catch (err) {}
+  all('.spec td, .dtable td, .kt td').forEach(function (c) { var t = (c.textContent || '').trim(); if (t && t.length <= 10 && !c.querySelector('*')) c.classList.add('nw'); });
   var ts = all('[role=tab]');
   function sel(t) {
     ts.forEach(function (x) {
@@ -109,4 +121,29 @@
     };
     mb.forEach(function (b) { b.addEventListener('click', function () { pickM(b.getAttribute('data-m')); }); });
   }
+})();
+(function () {
+  try {
+    var L = document.documentElement.lang || '';
+    if (!/^(zh|ja)/i.test(L) || !window.Intl || !Intl.Segmenter) return;
+    var seg = new Intl.Segmenter(/^ja/i.test(L) ? 'ja' : 'zh', { granularity: 'word' });
+    var P = /^[，。、？！：；）」』】,.!?:;)]/;
+    document.querySelectorAll('h1,h2,h3,.post-t,.t-name,.lc-quote,.lcb-h,.soon-tx b').forEach(function (el) {
+      var w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT), ns = [];
+      while (w.nextNode()) ns.push(w.currentNode);
+      ns.forEach(function (n) {
+        var t = n.nodeValue; if (!/[㐀-鿿]/.test(t)) return;
+        var parts = Array.from(seg.segment(t)).map(function (s) { return s.segment; });
+        var f = document.createDocumentFragment();
+        parts.forEach(function (p, i) {
+          f.appendChild(document.createTextNode(p));
+          var nx = parts[i + 1];
+          var one = function (x) { return /^[基型劑性式化液]$/.test(x); };
+          if (nx && !P.test(nx) && !/^\s/.test(nx) && !/\s$/.test(p) && !one(nx)) f.appendChild(document.createElement('wbr'));
+        });
+        n.parentNode.replaceChild(f, n);
+      });
+      el.style.wordBreak = 'keep-all'; el.style.overflowWrap = 'anywhere';
+    });
+  } catch (e) {}
 })();
