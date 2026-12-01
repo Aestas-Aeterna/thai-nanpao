@@ -1199,6 +1199,44 @@ main:has(.ind-cmp) .pc-media .media img{padding:10% !important;box-sizing:border
  .hero-cta>a:nth-child(3){display:none !important}
 }
 
+
+@media (min-width:761px){.pi-hd>.media{aspect-ratio:1 / 1 !important}}
+.pi-txt>.pi-scope{padding:24px 0 0 !important;margin-top:32px;border-top:1px solid var(--line-2) !important;border-bottom:0 !important}
+.pi-txt>.pi-scope>h2{margin:0 0 12px !important}
+.pi-txt>.pi-scope :is(p,ul){max-width:none}
+
+
+@media (min-width:981px){
+ .ab-lead-blk+div{grid-template-rows:auto auto auto;row-gap:0 !important}
+ .ab-lead-blk+div>div{display:contents !important}
+ .ab-lead-blk+div>div>h3{grid-row:1;margin:0 !important;padding-top:20px;border-top:1px solid var(--ink)}
+ .ab-lead-blk+div>div:nth-child(1)>*{grid-column:1}
+ .ab-lead-blk+div>div:nth-child(2)>*{grid-column:2}
+ .ab-lead-blk+div>div:nth-child(3)>*{grid-column:3}
+ .ab-lead-blk+div>div>.ab-div-p{grid-row:2;margin-top:12px}
+ .ab-lead-blk+div>div:nth-child(2)>.ab-div-p{display:contents}
+ .ab-lead-blk+div>div:nth-child(2)>.ab-div-p>p{grid-column:2;grid-row:2;margin-top:12px}
+ .ab-lead-blk+div>div:nth-child(2)>.ab-div-p>p+p{grid-column:1 / -1;grid-row:3;margin-top:24px;max-width:none}
+}
+
+
+main section:has(.faq-grid){padding-bottom:96px !important}
+.faq-legal{background:var(--surface) !important;padding:96px 0 !important;border-top:0 !important}
+.faq-legal .legal :is(h2,h3){font-size:20px !important;line-height:1.4 !important;font-weight:500 !important;margin:0 !important}
+@media (max-width:760px){.faq-legal{padding:64px 0 !important}.faq-legal .legal :is(h2,h3){font-size:18px !important}}
+
+
+@media (max-width:760px){.lst .cards>.card,.rel .cards>.card,.picks .card,.sol-set .card{grid-template-rows:auto auto minmax(0,1fr) !important}}
+
+
+@media (max-width:760px){
+ .hero-art .gather,.hero-art img{width:100% !important;max-width:350px !important}
+ #contact .wrap>div:last-child{flex-direction:column;align-items:stretch;gap:8px !important;width:100%}
+ #contact .wrap>div:last-child>.btn-red{justify-content:center}
+ #contact .wrap>div:last-child>.btn-line{align-self:flex-start}
+}
+
+.pr-lc{background:#F3EEE5;padding:56px 0}.pr-lc-a{display:grid;grid-template-columns:minmax(0,616px) minmax(0,1fr) auto;align-items:center;gap:0 24px;padding:0;background:none;color:#2B2723;text-decoration:none}.pr-lc-k{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(32px,3vw,44px);letter-spacing:.06em;line-height:1}.pr-lc-t{font-size:17px;color:#4A443E}.pr-lc-go{display:inline-flex;align-items:center;gap:8px;font-size:15px;font-weight:500;min-height:44px}.pr-lc-a:hover .pr-lc-go svg{transform:translateX(3px)}.pr-lc-go svg{transition:transform .2s}@media (max-width:1100px){.pr-lc-a{grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto}}@media (max-width:760px){.pr-lc{padding:40px 0}.pr-lc-a{grid-template-columns:minmax(0,1fr);gap:12px}}
 </style>
 </head>
 <body>
@@ -1372,11 +1410,12 @@ main:has(.ind-cmp) .pc-media .media img{padding:10% !important;box-sizing:border
 </div>
 </div>
 </div>
+
 </main>
 <footer class="site-f">
 <div class="wrap">
 <div class="f-top">
-<div class="f-brand"><img src="../assets/d9243d5253f84cea.png" alt="NANPAO" width="120" height="30"><div class="f-cta"><a class="f-btn" href="https://line.me/ti/p/9h7lSzwZlH" target="_blank" rel="noopener">Консультация в LINE</a></div></div>
+<div class="f-brand"><img loading="lazy" decoding="async" src="../assets/d9243d5253f84cea.png" alt="NANPAO" width="120" height="30"><div class="f-cta"><a class="f-btn" href="https://line.me/ti/p/9h7lSzwZlH" target="_blank" rel="noopener">Консультация в LINE</a></div></div>
 <nav class="f-cols" aria-label="Карта сайта">
 <div><p class="f-h">Продукция</p><a href="products.html#c-wp">Гидроизоляционные покрытия</a><a href="products.html#c-fix">Устранение протечек</a><a href="products.html#c-base">Грунтовки и добавки для цемента</a><a href="products.html#c-seal">Герметики и модифицированные силиконовые (MS-полимерные) герметики</a><a href="products.html#c-epoxy">Эпоксидные полы</a><a href="products.html">Вся продукция</a></div>
 <div><p class="f-h">Решения</p><a href="solution-roof.html">Протечки кровли</a><a href="solution-wall.html">Полы заводов и складов</a><a href="solution-heat.html">Снижение нагрева кровли</a><a href="solutions.html">Все решения</a></div>
@@ -1386,17 +1425,17 @@ main:has(.ind-cmp) .pc-media .media img{padding:10% !important;box-sizing:border
 <div class="f-certs">
 <p class="f-h">Устойчивое развитие и международные сертификаты Thai Nanpao</p>
 <div class="certs">
-<img class="c-sp" src="../assets/3f982090525080c9-120.webp" alt="S&amp;P Global Sustainability Yearbook Member 2024">
-<img class="c-z" src="../assets/1d673938c71e03e9-160.webp" alt="ZDHC Contributor">
-<img class="c-b" src="../assets/c1d56cb3bc06f9f8-160.webp" alt="bluesign System Partner">
-<img class="c-iso" src="../assets/50fa95557704993c-700.webp" alt="BSI Mark of Trust: ISO 9001, ISO 14001, ISO 14064-1, ISO 45001">
+<img loading="lazy" decoding="async" class="c-sp" src="../assets/3f982090525080c9-120.webp" alt="S&amp;P Global Sustainability Yearbook Member 2024">
+<img loading="lazy" decoding="async" class="c-z" src="../assets/1d673938c71e03e9-160.webp" alt="ZDHC Contributor">
+<img loading="lazy" decoding="async" class="c-b" src="../assets/c1d56cb3bc06f9f8-160.webp" alt="bluesign System Partner">
+<img loading="lazy" decoding="async" class="c-iso" src="../assets/50fa95557704993c-700.webp" alt="BSI Mark of Trust: ISO 9001, ISO 14001, ISO 14064-1, ISO 45001">
 </div>
 </div>
 <div class="f-bottom"><span>© 2026 บริษัท ไทย นันเปา เรซินส์ เคมีคอล จำกัด</span><span>Входит в группу NANPAO Resins</span></div>
 </div>
 </footer>
 <a class="linefab" href="https://line.me/ti/p/9h7lSzwZlH" target="_blank" rel="noopener" aria-label="Консультация в LINE">
-<img class="lf-m" src="../assets/d2ca0facc87fc32f-240.webp" alt="">
+<img loading="lazy" decoding="async" class="lf-m" src="../assets/d2ca0facc87fc32f-240.webp" alt="">
 <span class="lf-p"><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="27" fill="currentColor" stroke="#fff" stroke-width="2"></circle><path d="M28 12C17.5 12 10 18.3 10 25.8c0 6.8 6.2 12.4 14.4 13.5l-.9 5.2c-.1.7.5 1.1 1.2.7 3.8-2.4 8.8-5.5 12-8.5C42 34 46 30.2 46 25.8 46 18.3 38.5 12 28 12z" fill="#fff"></path><text x="28" y="29.6" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="9.6" letter-spacing=".2" fill="currentColor">LINE</text></svg></span>
 </a>
 </div>

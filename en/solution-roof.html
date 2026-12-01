@@ -1218,6 +1218,43 @@ main:has(.ind-cmp) .pc-media .media img{padding:10% !important;box-sizing:border
  .hero-cta>a:nth-child(3){display:none !important}
 }
 
+
+@media (min-width:761px){.pi-hd>.media{aspect-ratio:1 / 1 !important}}
+.pi-txt>.pi-scope{padding:24px 0 0 !important;margin-top:32px;border-top:1px solid var(--line-2) !important;border-bottom:0 !important}
+.pi-txt>.pi-scope>h2{margin:0 0 12px !important}
+.pi-txt>.pi-scope :is(p,ul){max-width:none}
+
+
+@media (min-width:981px){
+ .ab-lead-blk+div{grid-template-rows:auto auto auto;row-gap:0 !important}
+ .ab-lead-blk+div>div{display:contents !important}
+ .ab-lead-blk+div>div>h3{grid-row:1;margin:0 !important;padding-top:20px;border-top:1px solid var(--ink)}
+ .ab-lead-blk+div>div:nth-child(1)>*{grid-column:1}
+ .ab-lead-blk+div>div:nth-child(2)>*{grid-column:2}
+ .ab-lead-blk+div>div:nth-child(3)>*{grid-column:3}
+ .ab-lead-blk+div>div>.ab-div-p{grid-row:2;margin-top:12px}
+ .ab-lead-blk+div>div:nth-child(2)>.ab-div-p{display:contents}
+ .ab-lead-blk+div>div:nth-child(2)>.ab-div-p>p{grid-column:2;grid-row:2;margin-top:12px}
+ .ab-lead-blk+div>div:nth-child(2)>.ab-div-p>p+p{grid-column:1 / -1;grid-row:3;margin-top:24px;max-width:none}
+}
+
+
+main section:has(.faq-grid){padding-bottom:96px !important}
+.faq-legal{background:var(--surface) !important;padding:96px 0 !important;border-top:0 !important}
+.faq-legal .legal :is(h2,h3){font-size:20px !important;line-height:1.4 !important;font-weight:500 !important;margin:0 !important}
+@media (max-width:760px){.faq-legal{padding:64px 0 !important}.faq-legal .legal :is(h2,h3){font-size:18px !important}}
+
+
+@media (max-width:760px){.lst .cards>.card,.rel .cards>.card,.picks .card,.sol-set .card{grid-template-rows:auto auto minmax(0,1fr) !important}}
+
+
+@media (max-width:760px){
+ .hero-art .gather,.hero-art img{width:100% !important;max-width:350px !important}
+ #contact .wrap>div:last-child{flex-direction:column;align-items:stretch;gap:8px !important;width:100%}
+ #contact .wrap>div:last-child>.btn-red{justify-content:center}
+ #contact .wrap>div:last-child>.btn-line{align-self:flex-start}
+}
+
 </style>
 </head>
 <body>
@@ -1290,10 +1327,10 @@ main:has(.ind-cmp) .pc-media .media img{padding:10% !important;box-sizing:border
 <h2 style="margin: 0; font-size: clamp(24px, 2.4vw, 30px); line-height: 1.35; font-weight: 600">Cause</h2>
 <div style="display: flex; flex-direction: column; gap: 14px; margin: 0 0 28px"><p style="margin: 0; font-size: 18px; color: var(--ink-body); line-height: 1.85">The causes of the problem are usually as follows:</p><ol style="margin: 0; padding-left: 1.5em; display: flex; flex-direction: column; gap: 12px; font-size: 18px; color: var(--ink-body); line-height: 1.85"><li>Prolonged exposure to sun and rain causes the waterproofing layer to crack, blister or peel, or the layer is damaged by the roots of plants on the roof surface or by construction work involving hammering, so that during the rainy season rainwater penetrates directly through to the floor slab and ceiling.</li><li>Insufficient drainage slope causes water to pond on the roof, and sustained water pressure forces water into minute gaps.</li><li>Cracks form in the building through thermal expansion and contraction caused by temperature differences, or through structural movement.</li><li>In addition, where the waterproofing material lacks elasticity or has aged, rainwater readily enters along gaps.</li></ol></div>
 <h2 style="margin: 0; font-size: clamp(24px, 2.4vw, 30px); line-height: 1.35; font-weight: 600">Solution</h2>
-<div style="display: flex; flex-direction: column; gap: 14px; margin: 0 0 28px"><ol style="margin: 0; padding-left: 1.5em; display: flex; flex-direction: column; gap: 12px; font-size: 18px; color: var(--ink-body); line-height: 1.85"><li><b style="font-weight: 500; color: var(--ink)">Cleaning and mould removal</b>: Thailand's climate is hot and humid, and roofs are highly prone to moss and mould growth. Before application, the roof may be cleaned with a high-pressure water jet; where moss is present, a biocidal anti-fungal wash is brushed on first and left for a period of time to ensure its effectiveness, as otherwise the waterproofing layer is liable to peel away from the base at a later date.</li><li><b style="font-weight: 500; color: var(--ink)">Sealing cracks and corners</b>: Larger structural cracks, parapet corners and the areas around drainage outlets must first be filled with PU sealant and left to cure.</li><li>Apply the PU primer, then lay the anti-crack reinforcing mesh.</li><li>Apply a total of three coats of PU intermediate and top coat to ensure waterproofing performance. A cross-coat (criss-cross) application is normally used (the first coat applied horizontally, the second vertically) to ensure there are no missed areas. After completion, a curing period of 3–7 days is normally required to reach full cure.</li></ol></div>
+<div style="display: flex; flex-direction: column; gap: 14px; margin: 0 0 28px"><ol style="margin: 0; padding-left: 1.5em; display: flex; flex-direction: column; gap: 12px; font-size: 18px; color: var(--ink-body); line-height: 1.85"><li><b style="font-weight: 500; color: var(--ink)">Cleaning and mould removal</b>: Thailand's climate is hot and humid, and roofs are highly prone to moss and mould growth. Before application, the roof may be cleaned with a high-pressure water jet; where moss is present, a biocidal anti-fungal wash is brushed on first and left for a period of time to ensure its effectiveness, as otherwise the waterproofing layer is liable to peel away from the base at a later date.</li><li><b style="font-weight: 500; color: var(--ink)">Sealing cracks and corners</b>: Larger structural cracks, parapet corners and the areas around drainage outlets must first be filled with PU sealant and left to cure.</li><li>Apply the PU primer, then lay the anti-crack reinforcing mesh.</li><li>Apply a total of three coats of PU intermediate and top coat to ensure waterproofing performance. A cross-coat (criss-cross) application is normally used (the first coat applied horizontally, the second vertically) to ensure there are no missed areas. After completion, a curing period of 3⁠–⁠7 days is normally required to reach full cure.</li></ol></div>
 <aside class="note">
 <p class="note-h">Application notes</p>
-<p style="margin: 0; font-size: 16px; color: var(--ink-body)">The roof surface must be clean and dry. After the primer has been applied, allow approximately 6–8 hours (depending on how humid the weather is), and apply the waterproofing layer once it has dried. The waterproofing coating contains solvent; please apply it outdoors in a well-ventilated location. It is not suitable for locations subject to long-term immersion. Do not apply directly onto bituminous materials. During application, please switch off nearby air conditioning, and the coating must not be applied near the air intakes of air-conditioning or ventilation equipment. The use of exterior coatings indoors is not recommended.</p>
+<p style="margin: 0; font-size: 16px; color: var(--ink-body)">The roof surface must be clean and dry. After the primer has been applied, allow approximately 6⁠–⁠8 hours (depending on how humid the weather is), and apply the waterproofing layer once it has dried. The waterproofing coating contains solvent; please apply it outdoors in a well-ventilated location. It is not suitable for locations subject to long-term immersion. Do not apply directly onto bituminous materials. During application, please switch off nearby air conditioning, and the coating must not be applied near the air intakes of air-conditioning or ventilation equipment. The use of exterior coatings indoors is not recommended.</p>
 </aside>
 </div>
 </div>

@@ -1188,6 +1188,43 @@ main:has(.ind-cmp) .pc-media .media img{padding:10% !important;box-sizing:border
  .hero-cta>a:nth-child(3){display:none !important}
 }
 
+
+@media (min-width:761px){.pi-hd>.media{aspect-ratio:1 / 1 !important}}
+.pi-txt>.pi-scope{padding:24px 0 0 !important;margin-top:32px;border-top:1px solid var(--line-2) !important;border-bottom:0 !important}
+.pi-txt>.pi-scope>h2{margin:0 0 12px !important}
+.pi-txt>.pi-scope :is(p,ul){max-width:none}
+
+
+@media (min-width:981px){
+ .ab-lead-blk+div{grid-template-rows:auto auto auto;row-gap:0 !important}
+ .ab-lead-blk+div>div{display:contents !important}
+ .ab-lead-blk+div>div>h3{grid-row:1;margin:0 !important;padding-top:20px;border-top:1px solid var(--ink)}
+ .ab-lead-blk+div>div:nth-child(1)>*{grid-column:1}
+ .ab-lead-blk+div>div:nth-child(2)>*{grid-column:2}
+ .ab-lead-blk+div>div:nth-child(3)>*{grid-column:3}
+ .ab-lead-blk+div>div>.ab-div-p{grid-row:2;margin-top:12px}
+ .ab-lead-blk+div>div:nth-child(2)>.ab-div-p{display:contents}
+ .ab-lead-blk+div>div:nth-child(2)>.ab-div-p>p{grid-column:2;grid-row:2;margin-top:12px}
+ .ab-lead-blk+div>div:nth-child(2)>.ab-div-p>p+p{grid-column:1 / -1;grid-row:3;margin-top:24px;max-width:none}
+}
+
+
+main section:has(.faq-grid){padding-bottom:96px !important}
+.faq-legal{background:var(--surface) !important;padding:96px 0 !important;border-top:0 !important}
+.faq-legal .legal :is(h2,h3){font-size:20px !important;line-height:1.4 !important;font-weight:500 !important;margin:0 !important}
+@media (max-width:760px){.faq-legal{padding:64px 0 !important}.faq-legal .legal :is(h2,h3){font-size:18px !important}}
+
+
+@media (max-width:760px){.lst .cards>.card,.rel .cards>.card,.picks .card,.sol-set .card{grid-template-rows:auto auto minmax(0,1fr) !important}}
+
+
+@media (max-width:760px){
+ .hero-art .gather,.hero-art img{width:100% !important;max-width:350px !important}
+ #contact .wrap>div:last-child{flex-direction:column;align-items:stretch;gap:8px !important;width:100%}
+ #contact .wrap>div:last-child>.btn-red{justify-content:center}
+ #contact .wrap>div:last-child>.btn-line{align-self:flex-start}
+}
+
 .lst-hd{display:flex;flex-direction:column;gap:16px;max-width:760px;padding:72px 0 48px}
 .lst{display:grid;grid-template-columns:232px minmax(0,1fr);gap:64px;align-items:start;padding-bottom:120px}
 .flt{position:sticky;top:100px;display:flex;flex-direction:column;gap:28px}
@@ -1322,7 +1359,7 @@ main:has(.ind-cmp) .pc-media .media img{padding:10% !important;box-sizing:border
 <div class="lst-cur"><h2>DA-101</h2><p>EVA エマルション</p></div>
 <div class="am">
 <div><h2 class="sub">主な用途</h2><ul class="sells"><li><img fetchpriority="high" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>PVC フィルム、TP 合板、紙、PU／EVA／PS フォームの貼り合わせ</span></li><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>初期接着性に優れる（立ち上がりが早い）</span></li></ul></div>
-<div><h2 class="sub">仕様</h2><table class="dtable"><tbody><tr><th scope="row">主成分</th><td>EVA エマルション</td></tr><tr><th scope="row">粘度（cps、25 °C）</th><td>1,500–2,500</td></tr><tr><th scope="row">固形分</th><td>55 ± 1%</td></tr><tr><th scope="row">保存期間</th><td>9 か月</td></tr></tbody></table>
+<div><h2 class="sub">仕様</h2><table class="dtable"><tbody><tr><th scope="row">主成分</th><td>EVA エマルション</td></tr><tr><th scope="row">粘度（cps、25 °C）</th><td>1,500⁠–⁠2,500</td></tr><tr><th scope="row">固形分</th><td>55 ± 1%</td></tr><tr><th scope="row">保存期間</th><td>9 か月</td></tr></tbody></table>
 <p class="ind-src">数値は製品技術資料（TDS）によります。実際の適合性は被着材、使用環境および工程によって異なりますので、量産前に試作にてご確認ください。</p></div>
 </div>
 </div>
@@ -1330,7 +1367,7 @@ main:has(.ind-cmp) .pc-media .media img{padding:10% !important;box-sizing:border
 <div class="lst-cur"><h2>DA-102H</h2><p>EVA エマルション</p></div>
 <div class="am">
 <div><h2 class="sub">主な用途</h2><ul class="sells"><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>PVC フィルム、TP 合板、紙、PU／EVA／PS フォームの貼り合わせ</span></li><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>初期接着性に優れる（立ち上がりが早い）</span></li></ul></div>
-<div><h2 class="sub">仕様</h2><table class="dtable"><tbody><tr><th scope="row">主成分</th><td>EVA エマルション</td></tr><tr><th scope="row">粘度（cps、25 °C）</th><td>3,500–4,500</td></tr><tr><th scope="row">固形分</th><td>55 ± 1%</td></tr><tr><th scope="row">保存期間</th><td>9 か月</td></tr></tbody></table>
+<div><h2 class="sub">仕様</h2><table class="dtable"><tbody><tr><th scope="row">主成分</th><td>EVA エマルション</td></tr><tr><th scope="row">粘度（cps、25 °C）</th><td>3,500⁠–⁠4,500</td></tr><tr><th scope="row">固形分</th><td>55 ± 1%</td></tr><tr><th scope="row">保存期間</th><td>9 か月</td></tr></tbody></table>
 <p class="ind-src">数値は製品技術資料（TDS）によります。実際の適合性は被着材、使用環境および工程によって異なりますので、量産前に試作にてご確認ください。</p></div>
 </div>
 </div>
@@ -1338,7 +1375,7 @@ main:has(.ind-cmp) .pc-media .media img{padding:10% !important;box-sizing:border
 <div class="lst-cur"><h2>LP-120H</h2><p>EVA エマルション</p></div>
 <div class="am">
 <div><h2 class="sub">主な用途</h2><ul class="sells"><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>PVC フィルム、TP 合板、紙、PU／EVA／PS フォームの貼り合わせ</span></li><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>初期接着性に優れる（立ち上がりが早い）</span></li></ul></div>
-<div><h2 class="sub">仕様</h2><table class="dtable"><tbody><tr><th scope="row">主成分</th><td>EVA エマルション</td></tr><tr><th scope="row">粘度（cps、25 °C）</th><td>3,500–4,500</td></tr><tr><th scope="row">固形分</th><td>55 ± 1%</td></tr><tr><th scope="row">保存期間</th><td>9 か月</td></tr></tbody></table>
+<div><h2 class="sub">仕様</h2><table class="dtable"><tbody><tr><th scope="row">主成分</th><td>EVA エマルション</td></tr><tr><th scope="row">粘度（cps、25 °C）</th><td>3,500⁠–⁠4,500</td></tr><tr><th scope="row">固形分</th><td>55 ± 1%</td></tr><tr><th scope="row">保存期間</th><td>9 か月</td></tr></tbody></table>
 <p class="ind-src">数値は製品技術資料（TDS）によります。実際の適合性は被着材、使用環境および工程によって異なりますので、量産前に試作にてご確認ください。</p></div>
 </div>
 </div>
@@ -1346,7 +1383,7 @@ main:has(.ind-cmp) .pc-media .media img{padding:10% !important;box-sizing:border
 <div class="lst-cur"><h2>LP-120HW</h2><p>EVA エマルション</p></div>
 <div class="am">
 <div><h2 class="sub">主な用途</h2><ul class="sells"><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>PVC フィルム、TP 合板、紙、PU／EVA／PS フォームの貼り合わせ</span></li><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>耐黄変性に優れる</span></li></ul></div>
-<div><h2 class="sub">仕様</h2><table class="dtable"><tbody><tr><th scope="row">主成分</th><td>EVA エマルション</td></tr><tr><th scope="row">粘度（cps、25 °C）</th><td>2,500–4,500</td></tr><tr><th scope="row">固形分</th><td>55 ± 1%</td></tr><tr><th scope="row">保存期間</th><td>9 か月</td></tr></tbody></table>
+<div><h2 class="sub">仕様</h2><table class="dtable"><tbody><tr><th scope="row">主成分</th><td>EVA エマルション</td></tr><tr><th scope="row">粘度（cps、25 °C）</th><td>2,500⁠–⁠4,500</td></tr><tr><th scope="row">固形分</th><td>55 ± 1%</td></tr><tr><th scope="row">保存期間</th><td>9 か月</td></tr></tbody></table>
 <p class="ind-src">数値は製品技術資料（TDS）によります。実際の適合性は被着材、使用環境および工程によって異なりますので、量産前に試作にてご確認ください。</p></div>
 </div>
 </div>
@@ -1354,7 +1391,7 @@ main:has(.ind-cmp) .pc-media .media img{padding:10% !important;box-sizing:border
 <div class="lst-cur"><h2>LP-1107</h2><p>EVA エマルション</p></div>
 <div class="am">
 <div><h2 class="sub">主な用途</h2><ul class="sells"><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>木製家具・建材、天然皮革、布、木片、PS フォーム、紙箱、コルク成形</span></li><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>乾燥後の風合いが柔らかい</span></li></ul></div>
-<div><h2 class="sub">仕様</h2><table class="dtable"><tbody><tr><th scope="row">主成分</th><td>EVA エマルション</td></tr><tr><th scope="row">粘度（cps、25 °C）</th><td>1,500–2,500</td></tr><tr><th scope="row">固形分</th><td>55 ± 1%</td></tr><tr><th scope="row">保存期間</th><td>6 か月</td></tr></tbody></table>
+<div><h2 class="sub">仕様</h2><table class="dtable"><tbody><tr><th scope="row">主成分</th><td>EVA エマルション</td></tr><tr><th scope="row">粘度（cps、25 °C）</th><td>1,500⁠–⁠2,500</td></tr><tr><th scope="row">固形分</th><td>55 ± 1%</td></tr><tr><th scope="row">保存期間</th><td>6 か月</td></tr></tbody></table>
 <p class="ind-src">数値は製品技術資料（TDS）によります。実際の適合性は被着材、使用環境および工程によって異なりますので、量産前に試作にてご確認ください。</p></div>
 </div>
 </div>
@@ -1362,7 +1399,7 @@ main:has(.ind-cmp) .pc-media .media img{padding:10% !important;box-sizing:border
 <div class="lst-cur"><h2>S-LP5338</h2><p>EVA エマルション</p></div>
 <div class="am">
 <div><h2 class="sub">主な用途</h2><ul class="sells"><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>木製家具・建材、天然皮革、布、木片、PS フォーム、紙箱、コルク成形</span></li><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>乾燥後の風合いが柔らかい</span></li></ul></div>
-<div><h2 class="sub">仕様</h2><table class="dtable"><tbody><tr><th scope="row">主成分</th><td>EVA エマルション</td></tr><tr><th scope="row">粘度（cps、25 °C）</th><td>65,000–75,000</td></tr><tr><th scope="row">固形分</th><td>53 ± 2%</td></tr><tr><th scope="row">保存期間</th><td>6 か月</td></tr></tbody></table>
+<div><h2 class="sub">仕様</h2><table class="dtable"><tbody><tr><th scope="row">主成分</th><td>EVA エマルション</td></tr><tr><th scope="row">粘度（cps、25 °C）</th><td>65,000⁠–⁠75,000</td></tr><tr><th scope="row">固形分</th><td>53 ± 2%</td></tr><tr><th scope="row">保存期間</th><td>6 か月</td></tr></tbody></table>
 <p class="ind-src">数値は製品技術資料（TDS）によります。実際の適合性は被着材、使用環境および工程によって異なりますので、量産前に試作にてご確認ください。</p></div>
 </div>
 </div>
@@ -1370,7 +1407,7 @@ main:has(.ind-cmp) .pc-media .media img{padding:10% !important;box-sizing:border
 <div class="lst-cur"><h2>NO.6（S-LP5950LL）</h2><p>EVA エマルション</p></div>
 <div class="am">
 <div><h2 class="sub">主な用途</h2><ul class="sells"><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>PVC フィルム、TP 合板、紙、フォーム、不織布</span></li><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>ローラー塗布、スプレー塗布、注入塗布が可能</span></li></ul></div>
-<div><h2 class="sub">仕様</h2><table class="dtable"><tbody><tr><th scope="row">主成分</th><td>EVA エマルション</td></tr><tr><th scope="row">粘度（cps、25 °C）</th><td>400–600</td></tr><tr><th scope="row">固形分</th><td>51 ± 1%</td></tr><tr><th scope="row">保存期間</th><td>6 か月</td></tr><tr><th scope="row">法規・規格</th><td>成分はすべて US FDA 21 CFR 175.105 に収載</td></tr></tbody></table>
+<div><h2 class="sub">仕様</h2><table class="dtable"><tbody><tr><th scope="row">主成分</th><td>EVA エマルション</td></tr><tr><th scope="row">粘度（cps、25 °C）</th><td>400⁠–⁠600</td></tr><tr><th scope="row">固形分</th><td>51 ± 1%</td></tr><tr><th scope="row">保存期間</th><td>6 か月</td></tr><tr><th scope="row">法規・規格</th><td>成分はすべて US FDA 21 CFR 175.105 に収載</td></tr></tbody></table>
 <p class="ind-src">数値は製品技術資料（TDS）によります。実際の適合性は被着材、使用環境および工程によって異なりますので、量産前に試作にてご確認ください。</p></div>
 </div>
 </div>
@@ -1378,7 +1415,7 @@ main:has(.ind-cmp) .pc-media .media img{padding:10% !important;box-sizing:border
 <div class="lst-cur"><h2>S-LP5352</h2><p>EVA／アクリル変性エマルション</p></div>
 <div class="am">
 <div><h2 class="sub">主な用途</h2><ul class="sells"><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>UV ニス仕上げ紙箱の貼り合わせ</span></li></ul></div>
-<div><h2 class="sub">仕様</h2><table class="dtable"><tbody><tr><th scope="row">主成分</th><td>EVA／アクリル変性エマルション</td></tr><tr><th scope="row">粘度（cps、25 °C）</th><td>15,000–30,000</td></tr><tr><th scope="row">固形分</th><td>52 ± 2%</td></tr><tr><th scope="row">保存期間</th><td>6 か月</td></tr></tbody></table>
+<div><h2 class="sub">仕様</h2><table class="dtable"><tbody><tr><th scope="row">主成分</th><td>EVA／アクリル変性エマルション</td></tr><tr><th scope="row">粘度（cps、25 °C）</th><td>15,000⁠–⁠30,000</td></tr><tr><th scope="row">固形分</th><td>52 ± 2%</td></tr><tr><th scope="row">保存期間</th><td>6 か月</td></tr></tbody></table>
 <p class="ind-src">数値は製品技術資料（TDS）によります。実際の適合性は被着材、使用環境および工程によって異なりますので、量産前に試作にてご確認ください。</p></div>
 </div>
 </div>
@@ -1386,7 +1423,7 @@ main:has(.ind-cmp) .pc-media .media img{padding:10% !important;box-sizing:border
 <div class="lst-cur"><h2>PR-382H</h2><p>酢酸ビニル共重合エマルション（PVAc）</p></div>
 <div class="am">
 <div><h2 class="sub">主な用途</h2><ul class="sells"><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>家具・建材、天然皮革、布、木片、PS フォーム、紙箱、コルク成形</span></li></ul></div>
-<div><h2 class="sub">仕様</h2><table class="dtable"><tbody><tr><th scope="row">主成分</th><td>酢酸ビニル共重合エマルション（PVAc）</td></tr><tr><th scope="row">粘度（cps、25 °C）</th><td>70,000–80,000</td></tr><tr><th scope="row">固形分</th><td>50 ± 1%</td></tr><tr><th scope="row">保存期間</th><td>6 か月</td></tr><tr><th scope="row">荷姿</th><td>20 kg 箱入り／100 kg ドラム缶入り</td></tr></tbody></table>
+<div><h2 class="sub">仕様</h2><table class="dtable"><tbody><tr><th scope="row">主成分</th><td>酢酸ビニル共重合エマルション（PVAc）</td></tr><tr><th scope="row">粘度（cps、25 °C）</th><td>70,000⁠–⁠80,000</td></tr><tr><th scope="row">固形分</th><td>50 ± 1%</td></tr><tr><th scope="row">保存期間</th><td>6 か月</td></tr><tr><th scope="row">荷姿</th><td>20 kg 箱入り／100 kg ドラム缶入り</td></tr></tbody></table>
 <p class="ind-src">数値は製品技術資料（TDS）によります。実際の適合性は被着材、使用環境および工程によって異なりますので、量産前に試作にてご確認ください。</p></div>
 </div>
 </div>
@@ -1394,7 +1431,7 @@ main:has(.ind-cmp) .pc-media .media img{padding:10% !important;box-sizing:border
 <div class="lst-cur"><h2>3850HD-B</h2><p>酢酸ビニル共重合エマルション（PVAc、青色）</p></div>
 <div class="am">
 <div><h2 class="sub">主な用途</h2><ul class="sells"><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>家具・建材、天然皮革、布、木片、PS フォーム、紙箱、コルク成形</span></li></ul></div>
-<div><h2 class="sub">仕様</h2><table class="dtable"><tbody><tr><th scope="row">主成分</th><td>酢酸ビニル共重合エマルション（PVAc、青色）</td></tr><tr><th scope="row">粘度（cps、25 °C）</th><td>70,000–80,000</td></tr><tr><th scope="row">固形分</th><td>50 ± 1%</td></tr><tr><th scope="row">保存期間</th><td>6 か月</td></tr><tr><th scope="row">荷姿</th><td>20 kg 箱入り／100 kg ドラム缶入り</td></tr></tbody></table>
+<div><h2 class="sub">仕様</h2><table class="dtable"><tbody><tr><th scope="row">主成分</th><td>酢酸ビニル共重合エマルション（PVAc、青色）</td></tr><tr><th scope="row">粘度（cps、25 °C）</th><td>70,000⁠–⁠80,000</td></tr><tr><th scope="row">固形分</th><td>50 ± 1%</td></tr><tr><th scope="row">保存期間</th><td>6 か月</td></tr><tr><th scope="row">荷姿</th><td>20 kg 箱入り／100 kg ドラム缶入り</td></tr></tbody></table>
 <p class="ind-src">数値は製品技術資料（TDS）によります。実際の適合性は被着材、使用環境および工程によって異なりますので、量産前に試作にてご確認ください。</p></div>
 </div>
 </div>
@@ -1402,7 +1439,7 @@ main:has(.ind-cmp) .pc-media .media img{padding:10% !important;box-sizing:border
 <div class="lst-cur"><h2>PR-276X</h2><p>酢酸ビニル共重合エマルション（PVAc）</p></div>
 <div class="am">
 <div><h2 class="sub">主な用途</h2><ul class="sells"><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>家具・建材、天然皮革、布、木片、PS フォーム、紙箱、コルク成形</span></li></ul></div>
-<div><h2 class="sub">仕様</h2><table class="dtable"><tbody><tr><th scope="row">主成分</th><td>酢酸ビニル共重合エマルション（PVAc）</td></tr><tr><th scope="row">粘度（cps、25 °C）</th><td>120,000–140,000</td></tr><tr><th scope="row">固形分</th><td>35 ± 1%</td></tr><tr><th scope="row">保存期間</th><td>6 か月</td></tr><tr><th scope="row">荷姿</th><td>20 kg 箱入り／100 kg ドラム缶入り</td></tr></tbody></table>
+<div><h2 class="sub">仕様</h2><table class="dtable"><tbody><tr><th scope="row">主成分</th><td>酢酸ビニル共重合エマルション（PVAc）</td></tr><tr><th scope="row">粘度（cps、25 °C）</th><td>120,000⁠–⁠140,000</td></tr><tr><th scope="row">固形分</th><td>35 ± 1%</td></tr><tr><th scope="row">保存期間</th><td>6 か月</td></tr><tr><th scope="row">荷姿</th><td>20 kg 箱入り／100 kg ドラム缶入り</td></tr></tbody></table>
 <p class="ind-src">数値は製品技術資料（TDS）によります。実際の適合性は被着材、使用環境および工程によって異なりますので、量産前に試作にてご確認ください。</p></div>
 </div>
 </div>
@@ -1410,7 +1447,7 @@ main:has(.ind-cmp) .pc-media .media img{padding:10% !important;box-sizing:border
 <div class="lst-cur"><h2>PR-001</h2><p>PVA 水溶液（ポリビニルアルコール）</p></div>
 <div class="am">
 <div><h2 class="sub">主な用途</h2><ul class="sells"><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>木工用接着剤、紙用接着剤、建築用接着剤、再湿接着剤の配合原料</span></li></ul></div>
-<div><h2 class="sub">仕様</h2><table class="dtable"><tbody><tr><th scope="row">主成分</th><td>PVA 水溶液（ポリビニルアルコール）</td></tr><tr><th scope="row">粘度（cps、25 °C）</th><td>70,000–80,000</td></tr><tr><th scope="row">固形分</th><td>19 ± 1%</td></tr><tr><th scope="row">保存期間</th><td>4 か月</td></tr></tbody></table>
+<div><h2 class="sub">仕様</h2><table class="dtable"><tbody><tr><th scope="row">主成分</th><td>PVA 水溶液（ポリビニルアルコール）</td></tr><tr><th scope="row">粘度（cps、25 °C）</th><td>70,000⁠–⁠80,000</td></tr><tr><th scope="row">固形分</th><td>19 ± 1%</td></tr><tr><th scope="row">保存期間</th><td>4 か月</td></tr></tbody></table>
 <p class="ind-src">数値は製品技術資料（TDS）によります。実際の適合性は被着材、使用環境および工程によって異なりますので、量産前に試作にてご確認ください。</p></div>
 </div>
 </div>
@@ -1421,10 +1458,10 @@ main:has(.ind-cmp) .pc-media .media img{padding:10% !important;box-sizing:border
 <div class="wrap">
 <h2>本カテゴリーの品番比較</h2>
 <div class="ind-tw"><table class="dtable ind-cmp"><thead><tr><th scope="col" class="">品番</th><th scope="col" class="">主成分</th><th scope="col" class="">粘度（cps）</th><th scope="col" class="">固形分</th><th scope="col" class="">保存期間</th></tr></thead><tbody>
-<tr><th scope="row"><span class="hy">DA-101</span></th><td class="">EVA エマルション</td><td class="">1,500–2,500</td><td class="">55 ± 1%</td><td class="">9 か月</td></tr><tr><th scope="row"><span class="hy">DA-102H</span></th><td class="">EVA エマルション</td><td class="">3,500–4,500</td><td class="">55 ± 1%</td><td class="">9 か月</td></tr><tr><th scope="row"><span class="hy">LP-120H</span></th><td class="">EVA エマルション</td><td class="">3,500–4,500</td><td class="">55 ± 1%</td><td class="">9 か月</td></tr><tr><th scope="row"><span class="hy">LP-120HW</span></th><td class="">EVA エマルション</td><td class="">2,500–4,500</td><td class="">55 ± 1%</td><td class="">9 か月</td></tr><tr><th scope="row"><span class="hy">LP-1107</span></th><td class="">EVA エマルション</td><td class="">1,500–2,500</td><td class="">55 ± 1%</td><td class="">6 か月</td></tr><tr><th scope="row"><span class="hy">S-LP5338</span></th><td class="">EVA エマルション</td><td class="">65,000–75,000</td><td class="">53 ± 2%</td><td class="">6 か月</td></tr><tr><th scope="row">NO.6（<span class="hy">S-LP5950LL</span>）</th><td class="">EVA エマルション</td><td class="">400–600</td><td class="">51 ± 1%</td><td class="">6 か月</td></tr><tr><th scope="row"><span class="hy">S-LP5352</span></th><td class="">EVA／アクリル変性エマルション</td><td class="">15,000–30,000</td><td class="">52 ± 2%</td><td class="">6 か月</td></tr><tr><th scope="row"><span class="hy">PR-382H</span></th><td class="">酢酸ビニル共重合エマルション（PVAc）</td><td class="">70,000–80,000</td><td class="">50 ± 1%</td><td class="">6 か月</td></tr><tr><th scope="row"><span class="hy">3850HD-B</span></th><td class="">酢酸ビニル共重合エマルション（PVAc、青色）</td><td class="">70,000–80,000</td><td class="">50 ± 1%</td><td class="">6 か月</td></tr><tr><th scope="row"><span class="hy">PR-276X</span></th><td class="">酢酸ビニル共重合エマルション（PVAc）</td><td class="">120,000–140,000</td><td class="">35 ± 1%</td><td class="">6 か月</td></tr><tr><th scope="row"><span class="hy">PR-001</span></th><td class="">PVA 水溶液（ポリビニルアルコール）</td><td class="">70,000–80,000</td><td class="">19 ± 1%</td><td class="">4 か月</td></tr>
+<tr><th scope="row"><span class="hy">DA-101</span></th><td class="">EVA エマルション</td><td class="">1,500⁠–⁠2,500</td><td class="">55 ± 1%</td><td class="">9 か月</td></tr><tr><th scope="row"><span class="hy">DA-102H</span></th><td class="">EVA エマルション</td><td class="">3,500⁠–⁠4,500</td><td class="">55 ± 1%</td><td class="">9 か月</td></tr><tr><th scope="row"><span class="hy">LP-120H</span></th><td class="">EVA エマルション</td><td class="">3,500⁠–⁠4,500</td><td class="">55 ± 1%</td><td class="">9 か月</td></tr><tr><th scope="row"><span class="hy">LP-120HW</span></th><td class="">EVA エマルション</td><td class="">2,500⁠–⁠4,500</td><td class="">55 ± 1%</td><td class="">9 か月</td></tr><tr><th scope="row"><span class="hy">LP-1107</span></th><td class="">EVA エマルション</td><td class="">1,500⁠–⁠2,500</td><td class="">55 ± 1%</td><td class="">6 か月</td></tr><tr><th scope="row"><span class="hy">S-LP5338</span></th><td class="">EVA エマルション</td><td class="">65,000⁠–⁠75,000</td><td class="">53 ± 2%</td><td class="">6 か月</td></tr><tr><th scope="row">NO.6（<span class="hy">S-LP5950LL</span>）</th><td class="">EVA エマルション</td><td class="">400⁠–⁠600</td><td class="">51 ± 1%</td><td class="">6 か月</td></tr><tr><th scope="row"><span class="hy">S-LP5352</span></th><td class="">EVA／アクリル変性エマルション</td><td class="">15,000⁠–⁠30,000</td><td class="">52 ± 2%</td><td class="">6 か月</td></tr><tr><th scope="row"><span class="hy">PR-382H</span></th><td class="">酢酸ビニル共重合エマルション（PVAc）</td><td class="">70,000⁠–⁠80,000</td><td class="">50 ± 1%</td><td class="">6 か月</td></tr><tr><th scope="row"><span class="hy">3850HD-B</span></th><td class="">酢酸ビニル共重合エマルション（PVAc、青色）</td><td class="">70,000⁠–⁠80,000</td><td class="">50 ± 1%</td><td class="">6 か月</td></tr><tr><th scope="row"><span class="hy">PR-276X</span></th><td class="">酢酸ビニル共重合エマルション（PVAc）</td><td class="">120,000⁠–⁠140,000</td><td class="">35 ± 1%</td><td class="">6 か月</td></tr><tr><th scope="row"><span class="hy">PR-001</span></th><td class="">PVA 水溶液（ポリビニルアルコール）</td><td class="">70,000⁠–⁠80,000</td><td class="">19 ± 1%</td><td class="">4 か月</td></tr>
 </tbody></table></div>
 <div class="cmp-m"></div>
-<div class="cmp-a"><div class="cmp-a-h"><span>粘度（cps）</span><span>固形分</span><span>保存期間</span></div><div class="cmp-a-r is-cur" data-mrow="0"><b>DA-101</b><span>1,500–2,500</span><span>55 ± 1%</span><span>9 か月</span></div><div class="cmp-a-r " data-mrow="1"><b>DA-102H</b><span>3,500–4,500</span><span>55 ± 1%</span><span>9 か月</span></div><div class="cmp-a-r " data-mrow="2"><b>LP-120H</b><span>3,500–4,500</span><span>55 ± 1%</span><span>9 か月</span></div><div class="cmp-a-r " data-mrow="3"><b>LP-120HW</b><span>2,500–4,500</span><span>55 ± 1%</span><span>9 か月</span></div><div class="cmp-a-r " data-mrow="4"><b>LP-1107</b><span>1,500–2,500</span><span>55 ± 1%</span><span>6 か月</span></div><div class="cmp-a-r " data-mrow="5"><b>S-LP5338</b><span>65,000–75,000</span><span>53 ± 2%</span><span>6 か月</span></div><div class="cmp-a-r " data-mrow="6"><b>NO.6（S-LP5950LL）</b><span>400–600</span><span>51 ± 1%</span><span>6 か月</span></div><div class="cmp-a-r " data-mrow="7"><b>S-LP5352</b><span>15,000–30,000</span><span>52 ± 2%</span><span>6 か月</span></div><div class="cmp-a-r " data-mrow="8"><b>PR-382H</b><span>70,000–80,000</span><span>50 ± 1%</span><span>6 か月</span></div><div class="cmp-a-r " data-mrow="9"><b>3850HD-B</b><span>70,000–80,000</span><span>50 ± 1%</span><span>6 か月</span></div><div class="cmp-a-r " data-mrow="10"><b>PR-276X</b><span>120,000–140,000</span><span>35 ± 1%</span><span>6 か月</span></div><div class="cmp-a-r " data-mrow="11"><b>PR-001</b><span>70,000–80,000</span><span>19 ± 1%</span><span>4 か月</span></div></div>
+<div class="cmp-a"><div class="cmp-a-h"><span>粘度（cps）</span><span>固形分</span><span>保存期間</span></div><div class="cmp-a-r is-cur" data-mrow="0"><b>DA-101</b><span>1,500⁠–⁠2,500</span><span>55 ± 1%</span><span>9 か月</span></div><div class="cmp-a-r " data-mrow="1"><b>DA-102H</b><span>3,500⁠–⁠4,500</span><span>55 ± 1%</span><span>9 か月</span></div><div class="cmp-a-r " data-mrow="2"><b>LP-120H</b><span>3,500⁠–⁠4,500</span><span>55 ± 1%</span><span>9 か月</span></div><div class="cmp-a-r " data-mrow="3"><b>LP-120HW</b><span>2,500⁠–⁠4,500</span><span>55 ± 1%</span><span>9 か月</span></div><div class="cmp-a-r " data-mrow="4"><b>LP-1107</b><span>1,500⁠–⁠2,500</span><span>55 ± 1%</span><span>6 か月</span></div><div class="cmp-a-r " data-mrow="5"><b>S-LP5338</b><span>65,000⁠–⁠75,000</span><span>53 ± 2%</span><span>6 か月</span></div><div class="cmp-a-r " data-mrow="6"><b>NO.6（S-LP5950LL）</b><span>400⁠–⁠600</span><span>51 ± 1%</span><span>6 か月</span></div><div class="cmp-a-r " data-mrow="7"><b>S-LP5352</b><span>15,000⁠–⁠30,000</span><span>52 ± 2%</span><span>6 か月</span></div><div class="cmp-a-r " data-mrow="8"><b>PR-382H</b><span>70,000⁠–⁠80,000</span><span>50 ± 1%</span><span>6 か月</span></div><div class="cmp-a-r " data-mrow="9"><b>3850HD-B</b><span>70,000⁠–⁠80,000</span><span>50 ± 1%</span><span>6 か月</span></div><div class="cmp-a-r " data-mrow="10"><b>PR-276X</b><span>120,000⁠–⁠140,000</span><span>35 ± 1%</span><span>6 か月</span></div><div class="cmp-a-r " data-mrow="11"><b>PR-001</b><span>70,000⁠–⁠80,000</span><span>19 ± 1%</span><span>4 か月</span></div></div>
 </div>
 </section>
 <section class="rel">

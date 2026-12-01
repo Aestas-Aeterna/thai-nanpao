@@ -1188,6 +1188,43 @@ main:has(.ind-cmp) .pc-media .media img{padding:10% !important;box-sizing:border
  .hero-cta>a:nth-child(3){display:none !important}
 }
 
+
+@media (min-width:761px){.pi-hd>.media{aspect-ratio:1 / 1 !important}}
+.pi-txt>.pi-scope{padding:24px 0 0 !important;margin-top:32px;border-top:1px solid var(--line-2) !important;border-bottom:0 !important}
+.pi-txt>.pi-scope>h2{margin:0 0 12px !important}
+.pi-txt>.pi-scope :is(p,ul){max-width:none}
+
+
+@media (min-width:981px){
+ .ab-lead-blk+div{grid-template-rows:auto auto auto;row-gap:0 !important}
+ .ab-lead-blk+div>div{display:contents !important}
+ .ab-lead-blk+div>div>h3{grid-row:1;margin:0 !important;padding-top:20px;border-top:1px solid var(--ink)}
+ .ab-lead-blk+div>div:nth-child(1)>*{grid-column:1}
+ .ab-lead-blk+div>div:nth-child(2)>*{grid-column:2}
+ .ab-lead-blk+div>div:nth-child(3)>*{grid-column:3}
+ .ab-lead-blk+div>div>.ab-div-p{grid-row:2;margin-top:12px}
+ .ab-lead-blk+div>div:nth-child(2)>.ab-div-p{display:contents}
+ .ab-lead-blk+div>div:nth-child(2)>.ab-div-p>p{grid-column:2;grid-row:2;margin-top:12px}
+ .ab-lead-blk+div>div:nth-child(2)>.ab-div-p>p+p{grid-column:1 / -1;grid-row:3;margin-top:24px;max-width:none}
+}
+
+
+main section:has(.faq-grid){padding-bottom:96px !important}
+.faq-legal{background:var(--surface) !important;padding:96px 0 !important;border-top:0 !important}
+.faq-legal .legal :is(h2,h3){font-size:20px !important;line-height:1.4 !important;font-weight:500 !important;margin:0 !important}
+@media (max-width:760px){.faq-legal{padding:64px 0 !important}.faq-legal .legal :is(h2,h3){font-size:18px !important}}
+
+
+@media (max-width:760px){.lst .cards>.card,.rel .cards>.card,.picks .card,.sol-set .card{grid-template-rows:auto auto minmax(0,1fr) !important}}
+
+
+@media (max-width:760px){
+ .hero-art .gather,.hero-art img{width:100% !important;max-width:350px !important}
+ #contact .wrap>div:last-child{flex-direction:column;align-items:stretch;gap:8px !important;width:100%}
+ #contact .wrap>div:last-child>.btn-red{justify-content:center}
+ #contact .wrap>div:last-child>.btn-line{align-self:flex-start}
+}
+
 </style>
 </head>
 <body>
@@ -1265,12 +1302,12 @@ main:has(.ind-cmp) .pc-media .media img{padding:10% !important;box-sizing:border
 <div class="panel" role="tabpanel" id="panel-p" aria-labelledby="tab-p" style="">
 <div><h2 class="sub">Key Features</h2><ul class="kf"><li><span>開桶即用</span></li><li><span>可外露耐曬</span></li><li><span>無接縫防水</span></li></ul></div>
 <div><h2 class="sub">優點</h2><ul class="sells"><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>單液型，開桶即用，使用方便</span></li><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>乾燥後可形成無接縫防水層</span></li><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>耐候、抗 UV，適合外露面使用</span></li><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>天冷也可保持彈性</span></li><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>對多數底材具良好附著力（建議先洽詢 NANPAO）</span></li><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>新建或翻修建築都適用</span></li></ul></div>
-<div><h2 class="sub">小提醒</h2><ol class="tips"><li>本品含溶劑，請在通風良好的室外施工；不建議用於室內。</li><li>施工時請關閉附近的冷氣，請勿在運轉中的冷氣、換氣設備進風口附近施工。</li><li>開桶後請在 3 小時內用完。</li><li>屋頂表面須乾淨、乾燥；建議先塗佈底漆，以減少針孔。</li><li>氣溫或濕度上升時，請勿塗佈於會吸水的水泥面。</li><li>不適用於長期泡水的位置（如水池）。</li><li>請勿直接塗佈於瀝青類材料與塑膠飲用水管上。</li></ol></div>
+<div><h2 class="sub">小提醒</h2><ol class="tips"><li>本品含溶劑，請在通風良好的室外施工；不建議用於室內。</li><li>施工時請關閉附近的冷氣，請勿在運轉中的冷氣、換氣設備進風口附近施工。</li><li>開桶後請在 3 小時內用完。</li><li>屋頂表面須乾淨、乾燥；建議先塗佈底漆，以減少針孔。</li><li>氣溫或濕度上升時，請勿塗佈於會吸水的水泥面。</li><li>不適用於長期泡水的位置（如水池）。</li><li>請勿直接塗佈於瀝青類材料與塑膠飲用水管上。</li></ol></div>
 </div>
 <div class="panel" role="tabpanel" id="panel-i" aria-labelledby="tab-i" style="display: none">
 <div>
 <table class="dtable"><caption class="sr">Info</caption><thead><tr><th scope="col">項目</th><th scope="col">說明</th></tr></thead><tbody>
-<tr><th scope="row">產品類型</th><td>屋頂與陽台高效防水漆</td></tr><tr><th scope="row">顏色</th><td>灰色</td></tr><tr><th scope="row">包裝</th><td>25 kg／鐵桶</td></tr><tr><th scope="row">一桶大約能塗</th><td>約 10 m²（塗 3 道；依屋頂狀況而異）</td></tr><tr><th scope="row">適合用在</th><td>屋頂、陽台之對外平面</td></tr><tr><th scope="row">施工工具</th><td>刮板、滾筒、刷子</td></tr><tr><th scope="row">保存期限</th><td>12 個月以上</td></tr>
+<tr><th scope="row">產品類型</th><td>屋頂與陽台高效防水漆</td></tr><tr><th scope="row">顏色</th><td>灰色</td></tr><tr><th scope="row">包裝</th><td>25 kg／鐵桶</td></tr><tr><th scope="row">一桶大約能塗</th><td>約 10 m²（塗 3 道；依屋頂狀況而異）</td></tr><tr><th scope="row">適合用在</th><td>屋頂、陽台之對外平面</td></tr><tr><th scope="row">施工工具</th><td>刮板、滾筒、刷子</td></tr><tr><th scope="row">保存期限</th><td>12 個月以上</td></tr>
 </tbody></table></div>
 <div><h2 class="sub">標準與認證</h2><ul class="certs-l"><li>—</li></ul></div>
 </div>

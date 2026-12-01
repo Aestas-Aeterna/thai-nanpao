@@ -1188,6 +1188,44 @@ main:has(.ind-cmp) .pc-media .media img{padding:10% !important;box-sizing:border
  .hero-cta>a:nth-child(3){display:none !important}
 }
 
+
+@media (min-width:761px){.pi-hd>.media{aspect-ratio:1 / 1 !important}}
+.pi-txt>.pi-scope{padding:24px 0 0 !important;margin-top:32px;border-top:1px solid var(--line-2) !important;border-bottom:0 !important}
+.pi-txt>.pi-scope>h2{margin:0 0 12px !important}
+.pi-txt>.pi-scope :is(p,ul){max-width:none}
+
+
+@media (min-width:981px){
+ .ab-lead-blk+div{grid-template-rows:auto auto auto;row-gap:0 !important}
+ .ab-lead-blk+div>div{display:contents !important}
+ .ab-lead-blk+div>div>h3{grid-row:1;margin:0 !important;padding-top:20px;border-top:1px solid var(--ink)}
+ .ab-lead-blk+div>div:nth-child(1)>*{grid-column:1}
+ .ab-lead-blk+div>div:nth-child(2)>*{grid-column:2}
+ .ab-lead-blk+div>div:nth-child(3)>*{grid-column:3}
+ .ab-lead-blk+div>div>.ab-div-p{grid-row:2;margin-top:12px}
+ .ab-lead-blk+div>div:nth-child(2)>.ab-div-p{display:contents}
+ .ab-lead-blk+div>div:nth-child(2)>.ab-div-p>p{grid-column:2;grid-row:2;margin-top:12px}
+ .ab-lead-blk+div>div:nth-child(2)>.ab-div-p>p+p{grid-column:1 / -1;grid-row:3;margin-top:24px;max-width:none}
+}
+
+
+main section:has(.faq-grid){padding-bottom:96px !important}
+.faq-legal{background:var(--surface) !important;padding:96px 0 !important;border-top:0 !important}
+.faq-legal .legal :is(h2,h3){font-size:20px !important;line-height:1.4 !important;font-weight:500 !important;margin:0 !important}
+@media (max-width:760px){.faq-legal{padding:64px 0 !important}.faq-legal .legal :is(h2,h3){font-size:18px !important}}
+
+
+@media (max-width:760px){.lst .cards>.card,.rel .cards>.card,.picks .card,.sol-set .card{grid-template-rows:auto auto minmax(0,1fr) !important}}
+
+
+@media (max-width:760px){
+ .hero-art .gather,.hero-art img{width:100% !important;max-width:350px !important}
+ #contact .wrap>div:last-child{flex-direction:column;align-items:stretch;gap:8px !important;width:100%}
+ #contact .wrap>div:last-child>.btn-red{justify-content:center}
+ #contact .wrap>div:last-child>.btn-line{align-self:flex-start}
+}
+
+@media (max-width:760px){.pi-scope h2{margin-bottom:0}.pi-scope{padding-bottom:32px}.pi-scope+.sec{border-top:1px solid var(--line);padding-top:32px}}
 </style>
 </head>
 <body>
@@ -1254,15 +1292,12 @@ main:has(.ind-cmp) .pc-media .media img{padding:10% !important;box-sizing:border
 </div>
 <div class="p-intro"><p class="">Nanpao AA-10 เป็นเมมเบรนกันซึมชนิดเหลว สูตรน้ำ ส่วนผสมเดียว ใช้งานแบบเย็น ผลิตจากโพลิเมอร์อิมัลชันชนิดอิ่มตัว ยืดหยุ่นสูง ทน UV ช่วยยืดอายุการใช้งานของผนังภายนอกและหลังคาที่เสื่อมสภาพ เป็นทางออกที่คุ้มค่า ในฐานะชั้นเคลือบสะท้อนแสง ช่วยลดต้นทุนการทำความเย็นและเพิ่มประสิทธิภาพพลังงาน</p></div>
 <div class="p-cta"><a class="btn red" href="https://line.me/ti/p/9h7lSzwZlH" target="_blank" rel="noopener">ปรึกษาฝ่ายเทคนิคทาง LINE</a><a class="btn" href="#sds"><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23635B56%22%20stroke-width%3D%221.6%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M6%203h8l4%204v14H6z%22%2F%3E%3Cpath%20d%3D%22M14%203v4h4M9%2013h6M9%2017h6%22%2F%3E%3C%2Fsvg%3E" alt="">ดาวน์โหลด SDS</a></div>
+<section class="sec pi-scope" id="s-s0"><h2 class="sub">ขอบเขตการใช้งาน</h2><p class="">งานกันซึมสำหรับอาคารสร้างใหม่และงานปรับปรุง ครอบคลุมผนังภายนอกและหลังคาทั้งใหม่และเก่า เช่น คอนกรีต พื้นผิวฉาบปูน อิฐ เหล็ก หรือพื้นผิวฐานปูนซีเมนต์ที่เข้ากันได้</p></section>
 </div>
 </div>
 <div class="pi-body">
-<nav class="toc" aria-label="ในหน้านี้"><p class="sub">ในหน้านี้</p><a href="#s-s0">ขอบเขตการใช้งาน</a><a href="#s-s1">ข้อดีของผลิตภัณฑ์</a><a href="#s-s2">บรรจุภัณฑ์และข้อมูลจำเพาะ</a><a href="#s-s3">คุณสมบัติทางเทคนิคโดยทั่วไป</a><a href="#s-s4">ข้อมูลการใช้งาน</a><a href="#s-s5">แนวทางการใช้งาน</a><a href="#s-s6">การจัดเก็บและการขนส่ง</a><a href="#s-s7">ข้อควรระวัง</a><a href="#s-s8">ความปลอดภัย</a></nav>
+<nav class="toc" aria-label="ในหน้านี้"><p class="sub">ในหน้านี้</p><a href="#s-s1">ข้อดีของผลิตภัณฑ์</a><a href="#s-s2">บรรจุภัณฑ์และข้อมูลจำเพาะ</a><a href="#s-s3">คุณสมบัติทางเทคนิคโดยทั่วไป</a><a href="#s-s4">ข้อมูลการใช้งาน</a><a href="#s-s5">แนวทางการใช้งาน</a><a href="#s-s6">การจัดเก็บและการขนส่ง</a><a href="#s-s7">ข้อควรระวัง</a><a href="#s-s8">ความปลอดภัย</a></nav>
 <div class="secs">
-<section class="sec" id="s-s0">
-<h2>ขอบเขตการใช้งาน</h2>
-<p class="">งานกันซึมสำหรับอาคารสร้างใหม่และงานปรับปรุง ครอบคลุมผนังภายนอกและหลังคาทั้งใหม่และเก่า เช่น คอนกรีต พื้นผิวฉาบปูน อิฐ เหล็ก หรือพื้นผิวฐานปูนซีเมนต์ที่เข้ากันได้</p>
-</section>
 <section class="sec" id="s-s1">
 <h2>ข้อดีของผลิตภัณฑ์</h2>
 <ul><li>ความแข็งแรงสูง ยืดหยุ่นสูง</li><li>ใช้งานแบบเย็น ไม่ต้องให้ความร้อนหรือใช้เปลวไฟ</li><li>เมมเบรนกันซึมไร้รอยต่อ</li><li>ทน UV มีเสถียรภาพต่อ UV</li><li>ยืดหยุ่นสูง และปิดรอยร้าวได้</li><li>เมื่อจำเป็นสามารถทาทับใหม่ได้โดยตรง ไม่ต้องลอกชั้นเดิมออก</li><li>ประหยัด เป็นทางเลือกที่คุ้มค่าในการยืดอายุหลังคาที่เสื่อมสภาพ</li><li>ส่วนผสมเดียว พร้อมใช้ ใช้งานง่าย</li><li>สูตรน้ำ ไม่เป็นพิษ VOC ต่ำ</li></ul>
@@ -1273,20 +1308,20 @@ main:has(.ind-cmp) .pc-media .media img{padding:10% !important;box-sizing:border
 </section>
 <section class="sec" id="s-s3">
 <h2>คุณสมบัติทางเทคนิคโดยทั่วไป</h2>
-<div class="tw"><table class="spec"><caption class="sr">คุณสมบัติทางเทคนิคโดยทั่วไป</caption><thead><tr><th scope="col">รายการ</th><th scope="col">วิธีทดสอบ</th><th scope="col">ค่า</th></tr></thead><tbody><tr><td>แรงดึงขาด</td><td>ASTM D412</td><td>≥ 2.5 MPa</td></tr><tr><td>ยืดตัวก่อนขาด</td><td>ASTM D412</td><td>≥ 550%</td></tr><tr><td>แรงยึดเกาะแบบดึง</td><td>BS EN 1542</td><td>≥ 1.20 MPa</td></tr><tr><td>การโค้งงอที่อุณหภูมิต่ำ (-30 °C)</td><td>ASTM D522</td><td>ไม่พบรอยแตกร้าว</td></tr><tr><td>การเร่งสภาพอายุเทียม (หลอดซีนอนอาร์ก, 720 ชั่วโมง)</td><td>BS EN ISO <span class="hy">16474-2</span>:2013+A1:2022</td><td>ลักษณะภายนอกไม่เปลี่ยนแปลง</td></tr><tr><td>VOC</td><td>ASTM D2346</td><td>≈ 0 g/L</td></tr><tr><td>ค่าการแผ่รังสีความร้อน</td><td>ASTM C1371</td><td>0.9</td></tr><tr><td>ค่าการสะท้อนรังสีแสงอาทิตย์</td><td>ASTM E903</td><td>82%</td></tr><tr><td>SRI</td><td>ASTM E1980</td><td>103</td></tr></tbody></table></div>
+<div class="tw"><table class="spec"><caption class="sr">คุณสมบัติทางเทคนิคโดยทั่วไป</caption><thead><tr><th scope="col">รายการ</th><th scope="col">วิธีทดสอบ</th><th scope="col">ค่า</th></tr></thead><tbody><tr><td>แรงดึงขาด</td><td>ASTM D412</td><td>≥ 2.5 MPa</td></tr><tr><td>ยืดตัวก่อนขาด</td><td>ASTM D412</td><td>≥ 550%</td></tr><tr><td>แรงยึดเกาะแบบดึง</td><td>BS EN 1542</td><td>≥ 1.20 MPa</td></tr><tr><td>การโค้งงอที่อุณหภูมิต่ำ (-30 °C)</td><td>ASTM D522</td><td>ไม่พบรอยแตกร้าว</td></tr><tr><td>การเร่งสภาพอายุเทียม (หลอดซีนอนอาร์ก, 720 ชั่วโมง)</td><td>BS EN ISO <span class="hy">16474⁠-⁠2</span>:2013+A1:2022</td><td>ลักษณะภายนอกไม่เปลี่ยนแปลง</td></tr><tr><td>VOC</td><td>ASTM D2346</td><td>≈ 0 g/L</td></tr><tr><td>ค่าการแผ่รังสีความร้อน</td><td>ASTM C1371</td><td>0.9</td></tr><tr><td>ค่าการสะท้อนรังสีแสงอาทิตย์</td><td>ASTM E903</td><td>82%</td></tr><tr><td>SRI</td><td>ASTM E1980</td><td>103</td></tr></tbody></table></div>
 <p class="tnote">หมายเหตุ: ข้อมูลข้างต้นวัดภายใต้สภาวะมาตรฐาน (อุณหภูมิ 23 ± 2 °C ความชื้นสัมพัทธ์ 50 ± 10%)</p>
 </section>
 <section class="sec" id="s-s4">
 <h2>ข้อมูลการใช้งาน</h2>
-<div class="tw"><table class="spec"><caption class="sr">ข้อมูลการใช้งาน</caption><thead><tr><th scope="col">รายการ</th><th scope="col">รายละเอียด</th></tr></thead><tbody><tr><td>อุณหภูมิแวดล้อม</td><td>ต่ำสุด +5 °C/สูงสุด +35 °C</td></tr><tr><td>อุณหภูมิพื้นผิวฐาน</td><td>ต่ำสุด +5 °C/สูงสุด +35 °C</td></tr><tr><td>ความชื้นในพื้นผิวฐาน</td><td>≤ 4%</td></tr><tr><td>ระยะเวลาทาซ้ำ</td><td>ที่ +30 °C สั้นสุด 2–3 ชั่วโมง ยาวสุด 1 วัน</td></tr><tr><td>เปิดใช้งานพื้นที่ได้</td><td>ที่ +30 °C 72 ชั่วโมง</td></tr><tr><td>ปริมาณการใช้</td><td>ผนัง: 2 kg/m²; หลังคา: 3 kg/m²</td></tr><tr><td>ปริมาณที่แนะนำต่อชั้น</td><td>0.8–1.0 kg/m²</td></tr></tbody></table></div>
+<div class="tw"><table class="spec"><caption class="sr">ข้อมูลการใช้งาน</caption><thead><tr><th scope="col">รายการ</th><th scope="col">รายละเอียด</th></tr></thead><tbody><tr><td>อุณหภูมิแวดล้อม</td><td>ต่ำสุด +5 °C/สูงสุด +35 °C</td></tr><tr><td>อุณหภูมิพื้นผิวฐาน</td><td>ต่ำสุด +5 °C/สูงสุด +35 °C</td></tr><tr><td>ความชื้นในพื้นผิวฐาน</td><td>≤ 4%</td></tr><tr><td>ระยะเวลาทาซ้ำ</td><td>ที่ +30 °C สั้นสุด 2⁠–⁠3 ชั่วโมง ยาวสุด 1 วัน</td></tr><tr><td>เปิดใช้งานพื้นที่ได้</td><td>ที่ +30 °C 72 ชั่วโมง</td></tr><tr><td>ปริมาณการใช้</td><td>ผนัง: 2 kg/m²; หลังคา: 3 kg/m²</td></tr><tr><td>ปริมาณที่แนะนำต่อชั้น</td><td>0.8⁠–⁠1.0 kg/m²</td></tr></tbody></table></div>
 </section>
 <section class="sec" id="s-s5">
 <h2>แนวทางการใช้งาน</h2>
-<ul><li>หลังคาคอนกรีต: พื้นผิวฐานต้องแข็งแรง สะอาด แห้ง ปราศจากฝุ่น คราบน้ำมัน สีเก่า และวัสดุหลุดร่อน</li><li>หลังคาเมทัลชีท: ฐานรองที่เสียหายต้องซ่อมแซมก่อน และทาด้วยไพรเมอร์ที่เหมาะสม</li><li>สภาพแวดล้อม: ห้ามใช้งานเมื่อฝนใกล้ตก</li><li>การทา: ใช้ลูกกลิ้ง แปรง หรือเครื่องพ่นไร้อากาศ (แอร์เลส) ได้ ให้คนเบา ๆ จนเข้ากันก่อน ชั้นรองพื้นให้เจือจางผลิตภัณฑ์นี้ด้วยน้ำสะอาด 15–20% เมื่อชั้นรองพื้นแห้งสัมผัสแล้ว จึงทาผลิตภัณฑ์ที่ไม่เจือจางอย่างน้อยสองชั้น ชั้นละ 0.8–1.0 kg/m² และต้องรอให้ชั้นก่อนหน้าแห้งสนิทจึงทาชั้นถัดไป สำหรับพื้นผิวฐานคอนกรีตที่มีโอกาสเกิดความชื้นย้อนกลับ ให้ใช้ไพรเมอร์ที่มีคุณสมบัติปิดผนึกตามที่กำหนด</li><li>การทำรายละเอียด: จุดเชื่อมต่อ เช่น รอยต่อขยายตัวและท่อระบายน้ำ ต้องเสริมแรง โดยฝังผ้าโพลีเอสเตอร์เสริมแรงลงในชั้นเคลือบ ให้สารเคลือบซึมเข้าผ้าเสริมแรงอย่างสมบูรณ์ ไม่มีรอยย่นหรือขอบยก</li><li>การทำความสะอาดอุปกรณ์: ล้างด้วยน้ำสะอาดทันทีหลังใช้งาน เมื่อแข็งตัวแล้วสามารถขจัดได้ด้วยวิธีกลเท่านั้น</li></ul>
+<ul><li>หลังคาคอนกรีต: พื้นผิวฐานต้องแข็งแรง สะอาด แห้ง ปราศจากฝุ่น คราบน้ำมัน สีเก่า และวัสดุหลุดร่อน</li><li>หลังคาเมทัลชีท: ฐานรองที่เสียหายต้องซ่อมแซมก่อน และทาด้วยไพรเมอร์ที่เหมาะสม</li><li>สภาพแวดล้อม: ห้ามใช้งานเมื่อฝนใกล้ตก</li><li>การทา: ใช้ลูกกลิ้ง แปรง หรือเครื่องพ่นไร้อากาศ (แอร์เลส) ได้ ให้คนเบา ๆ จนเข้ากันก่อน ชั้นรองพื้นให้เจือจางผลิตภัณฑ์นี้ด้วยน้ำสะอาด 15⁠–⁠20% เมื่อชั้นรองพื้นแห้งสัมผัสแล้ว จึงทาผลิตภัณฑ์ที่ไม่เจือจางอย่างน้อยสองชั้น ชั้นละ 0.8⁠–⁠1.0 kg/m² และต้องรอให้ชั้นก่อนหน้าแห้งสนิทจึงทาชั้นถัดไป สำหรับพื้นผิวฐานคอนกรีตที่มีโอกาสเกิดความชื้นย้อนกลับ ให้ใช้ไพรเมอร์ที่มีคุณสมบัติปิดผนึกตามที่กำหนด</li><li>การทำรายละเอียด: จุดเชื่อมต่อ เช่น รอยต่อขยายตัวและท่อระบายน้ำ ต้องเสริมแรง โดยฝังผ้าโพลีเอสเตอร์เสริมแรงลงในชั้นเคลือบ ให้สารเคลือบซึมเข้าผ้าเสริมแรงอย่างสมบูรณ์ ไม่มีรอยย่นหรือขอบยก</li><li>การทำความสะอาดอุปกรณ์: ล้างด้วยน้ำสะอาดทันทีหลังใช้งาน เมื่อแข็งตัวแล้วสามารถขจัดได้ด้วยวิธีกลเท่านั้น</li></ul>
 </section>
 <section class="sec" id="s-s6">
 <h2>การจัดเก็บและการขนส่ง</h2>
-<p class="">ขณะขนส่งต้องป้องกันการแข็งตัวจากความเย็น หลีกเลี่ยงแสงแดด ฝน การกดทับ และการกระแทก รักษาบรรจุภัณฑ์ให้สมบูรณ์ เก็บในคลังสินค้าที่เย็น อากาศถ่ายเท และแห้ง หลีกเลี่ยงฝนและแสงแดดโดยตรง ห่างจากแหล่งไฟ อุณหภูมิจัดเก็บ 5–35 °C ภายใต้สภาวะปกติ อายุการเก็บรักษา 12 เดือน</p>
+<p class="">ขณะขนส่งต้องป้องกันการแข็งตัวจากความเย็น หลีกเลี่ยงแสงแดด ฝน การกดทับ และการกระแทก รักษาบรรจุภัณฑ์ให้สมบูรณ์ เก็บในคลังสินค้าที่เย็น อากาศถ่ายเท และแห้ง หลีกเลี่ยงฝนและแสงแดดโดยตรง ห่างจากแหล่งไฟ อุณหภูมิจัดเก็บ 5⁠–⁠35 °C ภายใต้สภาวะปกติ อายุการเก็บรักษา 12 เดือน</p>
 </section>
 <section class="sec" id="s-s7">
 <h2>ข้อควรระวัง</h2>

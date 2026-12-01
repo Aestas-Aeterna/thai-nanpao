@@ -1188,6 +1188,43 @@ main:has(.ind-cmp) .pc-media .media img{padding:10% !important;box-sizing:border
  .hero-cta>a:nth-child(3){display:none !important}
 }
 
+
+@media (min-width:761px){.pi-hd>.media{aspect-ratio:1 / 1 !important}}
+.pi-txt>.pi-scope{padding:24px 0 0 !important;margin-top:32px;border-top:1px solid var(--line-2) !important;border-bottom:0 !important}
+.pi-txt>.pi-scope>h2{margin:0 0 12px !important}
+.pi-txt>.pi-scope :is(p,ul){max-width:none}
+
+
+@media (min-width:981px){
+ .ab-lead-blk+div{grid-template-rows:auto auto auto;row-gap:0 !important}
+ .ab-lead-blk+div>div{display:contents !important}
+ .ab-lead-blk+div>div>h3{grid-row:1;margin:0 !important;padding-top:20px;border-top:1px solid var(--ink)}
+ .ab-lead-blk+div>div:nth-child(1)>*{grid-column:1}
+ .ab-lead-blk+div>div:nth-child(2)>*{grid-column:2}
+ .ab-lead-blk+div>div:nth-child(3)>*{grid-column:3}
+ .ab-lead-blk+div>div>.ab-div-p{grid-row:2;margin-top:12px}
+ .ab-lead-blk+div>div:nth-child(2)>.ab-div-p{display:contents}
+ .ab-lead-blk+div>div:nth-child(2)>.ab-div-p>p{grid-column:2;grid-row:2;margin-top:12px}
+ .ab-lead-blk+div>div:nth-child(2)>.ab-div-p>p+p{grid-column:1 / -1;grid-row:3;margin-top:24px;max-width:none}
+}
+
+
+main section:has(.faq-grid){padding-bottom:96px !important}
+.faq-legal{background:var(--surface) !important;padding:96px 0 !important;border-top:0 !important}
+.faq-legal .legal :is(h2,h3){font-size:20px !important;line-height:1.4 !important;font-weight:500 !important;margin:0 !important}
+@media (max-width:760px){.faq-legal{padding:64px 0 !important}.faq-legal .legal :is(h2,h3){font-size:18px !important}}
+
+
+@media (max-width:760px){.lst .cards>.card,.rel .cards>.card,.picks .card,.sol-set .card{grid-template-rows:auto auto minmax(0,1fr) !important}}
+
+
+@media (max-width:760px){
+ .hero-art .gather,.hero-art img{width:100% !important;max-width:350px !important}
+ #contact .wrap>div:last-child{flex-direction:column;align-items:stretch;gap:8px !important;width:100%}
+ #contact .wrap>div:last-child>.btn-red{justify-content:center}
+ #contact .wrap>div:last-child>.btn-line{align-self:flex-start}
+}
+
 </style>
 </head>
 <body>
@@ -1265,12 +1302,12 @@ main:has(.ind-cmp) .pc-media .media img{padding:10% !important;box-sizing:border
 <div class="panel" role="tabpanel" id="panel-p" aria-labelledby="tab-p" style="">
 <div><h2 class="sub">Key Features</h2><ul class="kf"><li><span>開桶即用</span></li><li><span>深層滲透底材，阻擋水氣</span></li><li><span>遇到濕氣自行硬化</span></li></ul></div>
 <div><h2 class="sub">優點</h2><ul class="sells"><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>單液型，開桶即用，無須調配</span></li><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>滲透力強，能深入水泥細孔</span></li><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>有效阻隔水氣，幫助改善牆面潮濕、特殊配方預防壁癌</span></li><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>若牆面風化、起粉，此款產品可作為合適之封閉底漆</span></li><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>可用於調製修補砂漿，填補水泥坑洞和裂縫</span></li><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>屋頂、牆面、金屬烤漆浪板都適用</span></li></ul></div>
-<div><h2 class="sub">小提醒</h2><ol class="tips"><li>本品須搭配同系列面塗，或搭配水泥砂漿使用。</li><li>請於 5–35 °C 的氣溫下施工，並保持牆面乾燥。下雨、表面有明水、潮氣或霜，或強風時，請勿施工。</li><li>開桶後請盡量當天使用完畢；倒出來的材料請勿倒回桶內。</li><li>底漆須確實滲入水泥；如僅於表面成膜，請刮除後重塗。</li><li>塗完約 6–8 小時（依天氣潮濕程度而定），待乾燥後再做防水層。</li><li>施工時保持通風，避免吸入氣味。</li><li>避免接觸皮膚與眼睛：皮膚接觸時，請立即以清水沖洗並清潔；不慎入眼時，請以清水沖洗至少 10 分鐘並就醫；誤食時請勿催吐，並立即就醫；吸入後如感到頭暈，請立即移至通風處。</li></ol></div>
+<div><h2 class="sub">小提醒</h2><ol class="tips"><li>本品須搭配同系列面塗，或搭配水泥砂漿使用。</li><li>請於 5⁠–⁠35 °C 的氣溫下施工，並保持牆面乾燥。下雨、表面有明水、潮氣或霜，或強風時，請勿施工。</li><li>開桶後請盡量當天使用完畢；倒出來的材料請勿倒回桶內。</li><li>底漆須確實滲入水泥；如僅於表面成膜，請刮除後重塗。</li><li>塗完約 6⁠–⁠8 小時（依天氣潮濕程度而定），待乾燥後再做防水層。</li><li>施工時保持通風，避免吸入氣味。</li><li>避免接觸皮膚與眼睛：皮膚接觸時，請立即以清水沖洗並清潔；不慎入眼時，請以清水沖洗至少 10 分鐘並就醫；誤食時請勿催吐，並立即就醫；吸入後如感到頭暈，請立即移至通風處。</li></ol></div>
 </div>
 <div class="panel" role="tabpanel" id="panel-i" aria-labelledby="tab-i" style="display: none">
 <div>
 <table class="dtable"><caption class="sr">Info</caption><thead><tr><th scope="col">項目</th><th scope="col">說明</th></tr></thead><tbody>
-<tr><th scope="row">產品類型</th><td>PU 防水全效底漆</td></tr><tr><th scope="row">外觀</th><td>淡黃透明液體</td></tr><tr><th scope="row">包裝</th><td>16 kg／桶</td></tr><tr><th scope="row">一桶大約能塗</th><td>16 kg 桶約 53–80 m²（塗 1 道；依表面狀況而異）</td></tr><tr><th scope="row">適合用在</th><td>屋頂、牆面的水泥面，做防水前的打底；金屬烤漆浪板；工業地坪</td></tr><tr><th scope="row">施工工具</th><td>滾筒刷、無氣噴塗機</td></tr><tr><th scope="row">施工條件</th><td>氣溫 5–35 °C；水泥面含水量 &lt; 15%</td></tr><tr><th scope="row">可接續施工時間</th><td>約 6–8 小時後或隔天（低溫、潮濕或通風不良時須延長）</td></tr><tr><th scope="row">保存期限</th><td>6 個月（未開封，存放於 5–35 °C 通風陰涼處、避免日照）</td></tr><tr><th scope="row">安全資料</th><td><span class="btn sm" aria-disabled="true" role="link"><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23635B56%22%20stroke-width%3D%221.6%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M6%203h8l4%204v14H6z%22%2F%3E%3Cpath%20d%3D%22M14%203v4h4M9%2013h6M9%2017h6%22%2F%3E%3C%2Fsvg%3E" alt="">SDS 下載（準備中）</span></td></tr>
+<tr><th scope="row">產品類型</th><td>PU 防水全效底漆</td></tr><tr><th scope="row">外觀</th><td>淡黃透明液體</td></tr><tr><th scope="row">包裝</th><td>16 kg／桶</td></tr><tr><th scope="row">一桶大約能塗</th><td>16 kg 桶約 53⁠–⁠80 m²（塗 1 道；依表面狀況而異）</td></tr><tr><th scope="row">適合用在</th><td>屋頂、牆面的水泥面，做防水前的打底；金屬烤漆浪板；工業地坪</td></tr><tr><th scope="row">施工工具</th><td>滾筒刷、無氣噴塗機</td></tr><tr><th scope="row">施工條件</th><td>氣溫 5⁠–⁠35 °C；水泥面含水量 &lt; 15%</td></tr><tr><th scope="row">可接續施工時間</th><td>約 6⁠–⁠8 小時後或隔天（低溫、潮濕或通風不良時須延長）</td></tr><tr><th scope="row">保存期限</th><td>6 個月（未開封，存放於 5⁠–⁠35 °C 通風陰涼處、避免日照）</td></tr><tr><th scope="row">安全資料</th><td><span class="btn sm" aria-disabled="true" role="link"><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23635B56%22%20stroke-width%3D%221.6%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M6%203h8l4%204v14H6z%22%2F%3E%3Cpath%20d%3D%22M14%203v4h4M9%2013h6M9%2017h6%22%2F%3E%3C%2Fsvg%3E" alt="">SDS 下載（準備中）</span></td></tr>
 </tbody></table></div>
 <div><h2 class="sub">標準與認證</h2><ul class="certs-l"><li>—</li></ul></div>
 </div>

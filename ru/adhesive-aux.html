@@ -1188,6 +1188,43 @@ main:has(.ind-cmp) .pc-media .media img{padding:10% !important;box-sizing:border
  .hero-cta>a:nth-child(3){display:none !important}
 }
 
+
+@media (min-width:761px){.pi-hd>.media{aspect-ratio:1 / 1 !important}}
+.pi-txt>.pi-scope{padding:24px 0 0 !important;margin-top:32px;border-top:1px solid var(--line-2) !important;border-bottom:0 !important}
+.pi-txt>.pi-scope>h2{margin:0 0 12px !important}
+.pi-txt>.pi-scope :is(p,ul){max-width:none}
+
+
+@media (min-width:981px){
+ .ab-lead-blk+div{grid-template-rows:auto auto auto;row-gap:0 !important}
+ .ab-lead-blk+div>div{display:contents !important}
+ .ab-lead-blk+div>div>h3{grid-row:1;margin:0 !important;padding-top:20px;border-top:1px solid var(--ink)}
+ .ab-lead-blk+div>div:nth-child(1)>*{grid-column:1}
+ .ab-lead-blk+div>div:nth-child(2)>*{grid-column:2}
+ .ab-lead-blk+div>div:nth-child(3)>*{grid-column:3}
+ .ab-lead-blk+div>div>.ab-div-p{grid-row:2;margin-top:12px}
+ .ab-lead-blk+div>div:nth-child(2)>.ab-div-p{display:contents}
+ .ab-lead-blk+div>div:nth-child(2)>.ab-div-p>p{grid-column:2;grid-row:2;margin-top:12px}
+ .ab-lead-blk+div>div:nth-child(2)>.ab-div-p>p+p{grid-column:1 / -1;grid-row:3;margin-top:24px;max-width:none}
+}
+
+
+main section:has(.faq-grid){padding-bottom:96px !important}
+.faq-legal{background:var(--surface) !important;padding:96px 0 !important;border-top:0 !important}
+.faq-legal .legal :is(h2,h3){font-size:20px !important;line-height:1.4 !important;font-weight:500 !important;margin:0 !important}
+@media (max-width:760px){.faq-legal{padding:64px 0 !important}.faq-legal .legal :is(h2,h3){font-size:18px !important}}
+
+
+@media (max-width:760px){.lst .cards>.card,.rel .cards>.card,.picks .card,.sol-set .card{grid-template-rows:auto auto minmax(0,1fr) !important}}
+
+
+@media (max-width:760px){
+ .hero-art .gather,.hero-art img{width:100% !important;max-width:350px !important}
+ #contact .wrap>div:last-child{flex-direction:column;align-items:stretch;gap:8px !important;width:100%}
+ #contact .wrap>div:last-child>.btn-red{justify-content:center}
+ #contact .wrap>div:last-child>.btn-line{align-self:flex-start}
+}
+
 .lst-hd{display:flex;flex-direction:column;gap:16px;max-width:760px;padding:72px 0 48px}
 .lst{display:grid;grid-template-columns:232px minmax(0,1fr);gap:64px;align-items:start;padding-bottom:120px}
 .flt{position:sticky;top:100px;display:flex;flex-direction:column;gap:28px}
@@ -1322,7 +1359,7 @@ main:has(.ind-cmp) .pc-media .media img{padding:10% !important;box-sizing:border
 <div class="lst-cur"><h2>PN-70</h2><p>Ароматический полиизоцианат на основе ТДИ</p></div>
 <div class="am">
 <div><h2 class="sub">Типичные области применения</h2><ul class="sells"><li><img fetchpriority="high" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>Сшивание полиуретановых клеёв или покрытий</span></li></ul></div>
-<div><h2 class="sub">Технические характеристики</h2><table class="dtable"><tbody><tr><th scope="row">Основной компонент</th><td>Ароматический полиизоцианат на основе ТДИ</td></tr><tr><th scope="row">Вязкость (мПа·с, 25 °C)</th><td>1,000–1,600</td></tr><tr><th scope="row">Массовая доля нелетучих веществ</th><td>72 ± 3%</td></tr><tr><th scope="row">Срок хранения</th><td>6 месяцев</td></tr><tr><th scope="row">Содержание NCO</th><td>13 ± 2%</td></tr></tbody></table>
+<div><h2 class="sub">Технические характеристики</h2><table class="dtable"><tbody><tr><th scope="row">Основной компонент</th><td>Ароматический полиизоцианат на основе ТДИ</td></tr><tr><th scope="row">Вязкость (мПа·с, 25 °C)</th><td>1,000⁠–⁠1,600</td></tr><tr><th scope="row">Массовая доля нелетучих веществ</th><td>72 ± 3%</td></tr><tr><th scope="row">Срок хранения</th><td>6 месяцев</td></tr><tr><th scope="row">Содержание NCO</th><td>13 ± 2%</td></tr></tbody></table>
 <p class="ind-src">Данные приведены по техническим описаниям продукции (TDS); фактическая применимость зависит от склеиваемых материалов, условий окружающей среды и технологического процесса. Перед запуском серийного производства проведите пробные испытания.</p></div>
 </div>
 </div>
@@ -1330,7 +1367,7 @@ main:has(.ind-cmp) .pc-media .media img{padding:10% !important;box-sizing:border
 <div class="lst-cur"><h2>NP-RFE</h2><p>Ароматический полиизоцианат</p></div>
 <div class="am">
 <div><h2 class="sub">Типичные области применения</h2><ul class="sells"><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>Сшивание клеёв на основе CR и других</span></li><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>Повышает начальную прочность склеивания, термостойкость и стойкость к гидролизу</span></li></ul></div>
-<div><h2 class="sub">Технические характеристики</h2><table class="dtable"><tbody><tr><th scope="row">Основной компонент</th><td>Ароматический полиизоцианат</td></tr><tr><th scope="row">Вязкость (мПа·с, 25 °C)</th><td>&lt; 100</td></tr><tr><th scope="row">Массовая доля нелетучих веществ</th><td>11–15%</td></tr><tr><th scope="row">Срок хранения</th><td>12 месяцев</td></tr><tr><th scope="row">Содержание NCO</th><td>3.5–7.5%</td></tr></tbody></table>
+<div><h2 class="sub">Технические характеристики</h2><table class="dtable"><tbody><tr><th scope="row">Основной компонент</th><td>Ароматический полиизоцианат</td></tr><tr><th scope="row">Вязкость (мПа·с, 25 °C)</th><td>&lt; 100</td></tr><tr><th scope="row">Массовая доля нелетучих веществ</th><td>11⁠–⁠15%</td></tr><tr><th scope="row">Срок хранения</th><td>12 месяцев</td></tr><tr><th scope="row">Содержание NCO</th><td>3.5⁠–⁠7.5%</td></tr></tbody></table>
 <p class="ind-src">Данные приведены по техническим описаниям продукции (TDS); фактическая применимость зависит от склеиваемых материалов, условий окружающей среды и технологического процесса. Перед запуском серийного производства проведите пробные испытания.</p></div>
 </div>
 </div>
@@ -1357,10 +1394,10 @@ main:has(.ind-cmp) .pc-media .media img{padding:10% !important;box-sizing:border
 <div class="wrap">
 <h2>Сравнение моделей категории</h2>
 <div class="ind-tw"><table class="dtable ind-cmp"><thead><tr><th scope="col" class="">Модель</th><th scope="col" class="">Основной компонент</th><th scope="col" class="">Вязкость (мПа·с)</th><th scope="col" class="">Массовая доля нелетучих веществ</th><th scope="col" class="">Срок хранения</th></tr></thead><tbody>
-<tr><th scope="row"><span class="hy">PN-70</span></th><td class="">Ароматический полиизоцианат на основе ТДИ</td><td class="">1,000–1,600</td><td class="">72 ± 3%</td><td class="">6 месяцев</td></tr><tr><th scope="row"><span class="hy">NP-RFE</span></th><td class="">Ароматический полиизоцианат</td><td class="">&lt; 100</td><td class="">11–15%</td><td class="">12 месяцев</td></tr><tr><th scope="row">258N</th><td class="">Праймер, не содержит толуола</td><td class="">&lt; 20</td><td class="">&lt; 1%</td><td class="">12 месяцев</td></tr><tr><th scope="row"><span class="hy">SNO-291</span></th><td class="">Очиститель, не содержит толуола</td><td class="">&lt; 20</td><td class="">&lt; 1%</td><td class="">12 месяцев</td></tr>
+<tr><th scope="row"><span class="hy">PN-70</span></th><td class="">Ароматический полиизоцианат на основе ТДИ</td><td class="">1,000⁠–⁠1,600</td><td class="">72 ± 3%</td><td class="">6 месяцев</td></tr><tr><th scope="row"><span class="hy">NP-RFE</span></th><td class="">Ароматический полиизоцианат</td><td class="">&lt; 100</td><td class="">11⁠–⁠15%</td><td class="">12 месяцев</td></tr><tr><th scope="row">258N</th><td class="">Праймер, не содержит толуола</td><td class="">&lt; 20</td><td class="">&lt; 1%</td><td class="">12 месяцев</td></tr><tr><th scope="row"><span class="hy">SNO-291</span></th><td class="">Очиститель, не содержит толуола</td><td class="">&lt; 20</td><td class="">&lt; 1%</td><td class="">12 месяцев</td></tr>
 </tbody></table></div>
 <div class="cmp-m"></div>
-<div class="cmp-a"><div class="cmp-a-h"><span>Вязкость (мПа·с)</span><span>Массовая доля нелетучих веществ</span><span>Срок хранения</span></div><div class="cmp-a-r is-cur" data-mrow="0"><b>PN-70</b><span>1,000–1,600</span><span>72 ± 3%</span><span>6 месяцев</span></div><div class="cmp-a-r " data-mrow="1"><b>NP-RFE</b><span>&lt; 100</span><span>11–15%</span><span>12 месяцев</span></div><div class="cmp-a-r " data-mrow="2"><b>258N</b><span>&lt; 20</span><span>&lt; 1%</span><span>12 месяцев</span></div><div class="cmp-a-r " data-mrow="3"><b>SNO-291</b><span>&lt; 20</span><span>&lt; 1%</span><span>12 месяцев</span></div></div>
+<div class="cmp-a"><div class="cmp-a-h"><span>Вязкость (мПа·с)</span><span>Массовая доля нелетучих веществ</span><span>Срок хранения</span></div><div class="cmp-a-r is-cur" data-mrow="0"><b>PN-70</b><span>1,000⁠–⁠1,600</span><span>72 ± 3%</span><span>6 месяцев</span></div><div class="cmp-a-r " data-mrow="1"><b>NP-RFE</b><span>&lt; 100</span><span>11⁠–⁠15%</span><span>12 месяцев</span></div><div class="cmp-a-r " data-mrow="2"><b>258N</b><span>&lt; 20</span><span>&lt; 1%</span><span>12 месяцев</span></div><div class="cmp-a-r " data-mrow="3"><b>SNO-291</b><span>&lt; 20</span><span>&lt; 1%</span><span>12 месяцев</span></div></div>
 </div>
 </section>
 <section class="rel">

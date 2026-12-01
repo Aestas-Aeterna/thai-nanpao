@@ -1188,6 +1188,43 @@ main:has(.ind-cmp) .pc-media .media img{padding:10% !important;box-sizing:border
  .hero-cta>a:nth-child(3){display:none !important}
 }
 
+
+@media (min-width:761px){.pi-hd>.media{aspect-ratio:1 / 1 !important}}
+.pi-txt>.pi-scope{padding:24px 0 0 !important;margin-top:32px;border-top:1px solid var(--line-2) !important;border-bottom:0 !important}
+.pi-txt>.pi-scope>h2{margin:0 0 12px !important}
+.pi-txt>.pi-scope :is(p,ul){max-width:none}
+
+
+@media (min-width:981px){
+ .ab-lead-blk+div{grid-template-rows:auto auto auto;row-gap:0 !important}
+ .ab-lead-blk+div>div{display:contents !important}
+ .ab-lead-blk+div>div>h3{grid-row:1;margin:0 !important;padding-top:20px;border-top:1px solid var(--ink)}
+ .ab-lead-blk+div>div:nth-child(1)>*{grid-column:1}
+ .ab-lead-blk+div>div:nth-child(2)>*{grid-column:2}
+ .ab-lead-blk+div>div:nth-child(3)>*{grid-column:3}
+ .ab-lead-blk+div>div>.ab-div-p{grid-row:2;margin-top:12px}
+ .ab-lead-blk+div>div:nth-child(2)>.ab-div-p{display:contents}
+ .ab-lead-blk+div>div:nth-child(2)>.ab-div-p>p{grid-column:2;grid-row:2;margin-top:12px}
+ .ab-lead-blk+div>div:nth-child(2)>.ab-div-p>p+p{grid-column:1 / -1;grid-row:3;margin-top:24px;max-width:none}
+}
+
+
+main section:has(.faq-grid){padding-bottom:96px !important}
+.faq-legal{background:var(--surface) !important;padding:96px 0 !important;border-top:0 !important}
+.faq-legal .legal :is(h2,h3){font-size:20px !important;line-height:1.4 !important;font-weight:500 !important;margin:0 !important}
+@media (max-width:760px){.faq-legal{padding:64px 0 !important}.faq-legal .legal :is(h2,h3){font-size:18px !important}}
+
+
+@media (max-width:760px){.lst .cards>.card,.rel .cards>.card,.picks .card,.sol-set .card{grid-template-rows:auto auto minmax(0,1fr) !important}}
+
+
+@media (max-width:760px){
+ .hero-art .gather,.hero-art img{width:100% !important;max-width:350px !important}
+ #contact .wrap>div:last-child{flex-direction:column;align-items:stretch;gap:8px !important;width:100%}
+ #contact .wrap>div:last-child>.btn-red{justify-content:center}
+ #contact .wrap>div:last-child>.btn-line{align-self:flex-start}
+}
+
 </style>
 </head>
 <body>
@@ -1265,12 +1302,12 @@ main:has(.ind-cmp) .pc-media .media img{padding:10% !important;box-sizing:border
 <div class="panel" role="tabpanel" id="panel-p" aria-labelledby="tab-p" style="">
 <div><h2 class="sub">Key Features</h2><ul class="kf"><li><span>高彈性</span></li><li><span>耐候</span></li></ul></div>
 <div><h2 class="sub">優點</h2><ul class="sells"><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>單液型，開封即可使用，無需調配</span></li><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>固化後強韌且具彈性，可隨接縫伸縮</span></li><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>對 PVC 材質附著力優異</span></li><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>耐候性優異</span></li></ul></div>
-<div><h2 class="sub">小提醒</h2><ol class="tips"><li>接縫表面須堅固、乾燥、清潔，不得有灰塵、油污或鏽蝕。</li><li>多數建材無需使用底漆；僅於特殊表面處理時，須先塗佈底漆。</li><li>視需要先於接縫內填入背襯材（如泡棉條），使膠層維持適當的寬深比，再進行打膠。</li><li>伸縮縫或活動縫的寬深比，一般以 2:1 為原則；寬度小於 12 mm 的接縫，寬深比約為 1:1。</li><li>打膠前，先於接縫兩側貼上遮蔽膠帶；施工後 1 小時內或膠體硬化前，撕除遮蔽膠帶。</li><li>本產品為香腸式軟包裝，請搭配手動或氣動膠槍使用。請選用尺寸合適的膠嘴，均勻填滿接縫，避免殘留氣泡；多餘膠料以刮刀刮除，表面可修整為內凹弧面。</li><li>請於通風良好處使用，避免接觸皮膚及眼睛；如不慎入眼，請立即以大量清水沖洗並就醫。請存放於兒童無法取得之處。</li></ol></div>
+<div><h2 class="sub">小提醒</h2><ol class="tips"><li>接縫表面須堅固、乾燥、清潔，不得有灰塵、油污或鏽蝕。</li><li>多數建材無需使用底漆；僅於特殊表面處理時，須先塗佈底漆。</li><li>視需要先於接縫內填入背襯材（如泡棉條），使膠層維持適當的寬深比，再進行打膠。</li><li>伸縮縫或活動縫的寬深比，一般以 2:1 為原則；寬度小於 12 mm 的接縫，寬深比約為 1:1。</li><li>打膠前，先於接縫兩側貼上遮蔽膠帶；施工後 1 小時內或膠體硬化前，撕除遮蔽膠帶。</li><li>本產品為香腸式軟包裝，請搭配手動或氣動膠槍使用。請選用尺寸合適的膠嘴，均勻填滿接縫，避免殘留氣泡；多餘膠料以刮刀刮除，表面可修整為內凹弧面。</li><li>請於通風良好處使用，避免接觸皮膚及眼睛；如不慎入眼，請立即以大量清水沖洗並就醫。請存放於兒童無法取得之處。</li></ol></div>
 </div>
 <div class="panel" role="tabpanel" id="panel-i" aria-labelledby="tab-i" style="display: none">
 <div>
 <table class="dtable"><caption class="sr">Info</caption><thead><tr><th scope="col">項目</th><th scope="col">說明</th></tr></thead><tbody>
-<tr><th scope="row">產品類型</th><td>PU 多用途填縫劑</td></tr><tr><th scope="row">顏色</th><td>灰色</td></tr><tr><th scope="row">包裝</th><td>600 ml／支（香腸式軟包裝）</td></tr><tr><th scope="row">一支大約能填</th><td>以寬 10 mm、深 10 mm 之接縫計，理論上約 6 公尺（實際用量依接縫尺寸與施工狀況而異）</td></tr><tr><th scope="row">適合用在</th><td>門窗框四周接縫；外牆預鑄板及輕質外牆板接縫；天然石材及磁磚接縫；玻璃纖維、硬質塑膠等建材接縫</td></tr><tr><th scope="row">施工工具</th><td>膠槍（手動或氣動）</td></tr><tr><th scope="row">乾燥時間</th><td>表面結皮約 30 分鐘；表乾約 2 小時；完全固化約 2–3 天（於 23±5 °C、相對濕度 50±5% 條件下測得，實際時間依現場溫濕度而異）</td></tr><tr><th scope="row">保存期限</th><td>未開封、依建議條件存放（陰涼乾燥處，避免日照、潮濕及極端溫度），自製造日起 12 個月</td></tr>
+<tr><th scope="row">產品類型</th><td>PU 多用途填縫劑</td></tr><tr><th scope="row">顏色</th><td>灰色</td></tr><tr><th scope="row">包裝</th><td>600 ml／支（香腸式軟包裝）</td></tr><tr><th scope="row">一支大約能填</th><td>以寬 10 mm、深 10 mm 之接縫計，理論上約 6 公尺（實際用量依接縫尺寸與施工狀況而異）</td></tr><tr><th scope="row">適合用在</th><td>門窗框四周接縫；外牆預鑄板及輕質外牆板接縫；天然石材及磁磚接縫；玻璃纖維、硬質塑膠等建材接縫</td></tr><tr><th scope="row">施工工具</th><td>膠槍（手動或氣動）</td></tr><tr><th scope="row">乾燥時間</th><td>表面結皮約 30 分鐘；表乾約 2 小時；完全固化約 2⁠–⁠3 天（於 23±5 °C、相對濕度 50±5% 條件下測得，實際時間依現場溫濕度而異）</td></tr><tr><th scope="row">保存期限</th><td>未開封、依建議條件存放（陰涼乾燥處，避免日照、潮濕及極端溫度），自製造日起 12 個月</td></tr>
 </tbody></table></div>
 <div><h2 class="sub">標準與認證</h2><ul class="certs-l"><li>—</li></ul></div>
 </div>

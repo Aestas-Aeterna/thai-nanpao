@@ -1188,6 +1188,43 @@ main:has(.ind-cmp) .pc-media .media img{padding:10% !important;box-sizing:border
  .hero-cta>a:nth-child(3){display:none !important}
 }
 
+
+@media (min-width:761px){.pi-hd>.media{aspect-ratio:1 / 1 !important}}
+.pi-txt>.pi-scope{padding:24px 0 0 !important;margin-top:32px;border-top:1px solid var(--line-2) !important;border-bottom:0 !important}
+.pi-txt>.pi-scope>h2{margin:0 0 12px !important}
+.pi-txt>.pi-scope :is(p,ul){max-width:none}
+
+
+@media (min-width:981px){
+ .ab-lead-blk+div{grid-template-rows:auto auto auto;row-gap:0 !important}
+ .ab-lead-blk+div>div{display:contents !important}
+ .ab-lead-blk+div>div>h3{grid-row:1;margin:0 !important;padding-top:20px;border-top:1px solid var(--ink)}
+ .ab-lead-blk+div>div:nth-child(1)>*{grid-column:1}
+ .ab-lead-blk+div>div:nth-child(2)>*{grid-column:2}
+ .ab-lead-blk+div>div:nth-child(3)>*{grid-column:3}
+ .ab-lead-blk+div>div>.ab-div-p{grid-row:2;margin-top:12px}
+ .ab-lead-blk+div>div:nth-child(2)>.ab-div-p{display:contents}
+ .ab-lead-blk+div>div:nth-child(2)>.ab-div-p>p{grid-column:2;grid-row:2;margin-top:12px}
+ .ab-lead-blk+div>div:nth-child(2)>.ab-div-p>p+p{grid-column:1 / -1;grid-row:3;margin-top:24px;max-width:none}
+}
+
+
+main section:has(.faq-grid){padding-bottom:96px !important}
+.faq-legal{background:var(--surface) !important;padding:96px 0 !important;border-top:0 !important}
+.faq-legal .legal :is(h2,h3){font-size:20px !important;line-height:1.4 !important;font-weight:500 !important;margin:0 !important}
+@media (max-width:760px){.faq-legal{padding:64px 0 !important}.faq-legal .legal :is(h2,h3){font-size:18px !important}}
+
+
+@media (max-width:760px){.lst .cards>.card,.rel .cards>.card,.picks .card,.sol-set .card{grid-template-rows:auto auto minmax(0,1fr) !important}}
+
+
+@media (max-width:760px){
+ .hero-art .gather,.hero-art img{width:100% !important;max-width:350px !important}
+ #contact .wrap>div:last-child{flex-direction:column;align-items:stretch;gap:8px !important;width:100%}
+ #contact .wrap>div:last-child>.btn-red{justify-content:center}
+ #contact .wrap>div:last-child>.btn-line{align-self:flex-start}
+}
+
 </style>
 </head>
 <body>
@@ -1265,12 +1302,12 @@ main:has(.ind-cmp) .pc-media .media img{padding:10% !important;box-sizing:border
 <div class="panel" role="tabpanel" id="panel-p" aria-labelledby="tab-p" style="">
 <div><h2 class="sub">Key Features</h2><ul class="kf"><li><span>ใส ไม่เปลี่ยนสีพื้นผิว</span></li><li><span>ไม่ต้องรื้อทำใหม่</span></li><li><span>ใช้งานง่าย</span></li></ul></div>
 <div><h2 class="sub">ข้อดี</h2><ul class="sells"><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>ใสเมื่อแห้ง ไม่เปลี่ยนลักษณะเดิมของผนัง</span></li><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>เพียงทาบนพื้นผิวก็ช่วยซ่อมแซมการรั่วซึมได้</span></li><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>อนุภาคขนาดเล็กในสูตรซึมลึกถึงจุดรั่วเพื่อซ่อมแซม และยึดเกาะได้ดี</span></li><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>ป้องกันคราบเกลือ ทนด่าง</span></li><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>ทนสภาพอากาศ ทน UV ใช้ได้ทั้งภายในและภายนอก</span></li><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>ไม่ต้องใช้อุปกรณ์พิเศษ สามารถทาด้วยแปรงหรือลูกกลิ้งได้</span></li><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>มีความเป็นพิษต่ำ เป็นมิตรต่อสิ่งแวดล้อม</span></li><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>ประหยัดค่าใช้จ่ายในการทาเคลือบ</span></li></ul></div>
-<div><h2 class="sub">ข้อควรทราบ</h2><ol class="tips"><li>หากเป็นรอยร้าวที่กว้างกว่า 1 mm หรือรูที่มองเห็นได้ด้วยตาเปล่า กรุณาซ่อมแซมก่อนจึงใช้ผลิตภัณฑ์นี้</li><li>ขณะใช้งาน พื้นผิวที่ทาต้องแห้งและไม่มีน้ำขัง หากมีคราบเกลือ กรุณาขัดออกด้วยแปรงลวดก่อน</li><li>สำหรับพื้นผิวปูนซีเมนต์หรือคอนกรีตที่แห้ง กรุณารองพื้นด้วยผลิตภัณฑ์นี้ที่ผสมน้ำ 10% ก่อน เมื่อแห้งแล้วจึงทาชั้นถัดไปต่อ</li><li>ชั้นที่สองกรุณาทาในทิศทางตั้งฉากกับชั้นแรก ซึ่งช่วยป้องกันการทาตกหล่นได้อย่างมีประสิทธิภาพ</li><li>กรุณาใช้งานในสภาพอากาศที่มีอุณหภูมิ 10–35 °C</li></ol></div>
+<div><h2 class="sub">ข้อควรทราบ</h2><ol class="tips"><li>หากเป็นรอยร้าวที่กว้างกว่า 1 mm หรือรูที่มองเห็นได้ด้วยตาเปล่า กรุณาซ่อมแซมก่อนจึงใช้ผลิตภัณฑ์นี้</li><li>ขณะใช้งาน พื้นผิวที่ทาต้องแห้งและไม่มีน้ำขัง หากมีคราบเกลือ กรุณาขัดออกด้วยแปรงลวดก่อน</li><li>สำหรับพื้นผิวปูนซีเมนต์หรือคอนกรีตที่แห้ง กรุณารองพื้นด้วยผลิตภัณฑ์นี้ที่ผสมน้ำ 10% ก่อน เมื่อแห้งแล้วจึงทาชั้นถัดไปต่อ</li><li>ชั้นที่สองกรุณาทาในทิศทางตั้งฉากกับชั้นแรก ซึ่งช่วยป้องกันการทาตกหล่นได้อย่างมีประสิทธิภาพ</li><li>กรุณาใช้งานในสภาพอากาศที่มีอุณหภูมิ 10⁠–⁠35 °C</li></ol></div>
 </div>
 <div class="panel" role="tabpanel" id="panel-i" aria-labelledby="tab-i" style="display: none">
 <div>
 <table class="dtable"><caption class="sr">Info</caption><thead><tr><th scope="col">รายการ</th><th scope="col">รายละเอียด</th></tr></thead><tbody>
-<tr><th scope="row">ประเภทผลิตภัณฑ์</th><td>น้ำยาเคลือบกันซึมชนิดใส สำหรับงานซ่อมแซม ใช้งานง่าย</td></tr><tr><th scope="row">สี</th><td>ใส (เมื่อแห้ง)</td></tr><tr><th scope="row">บรรจุภัณฑ์</th><td>20 kg/ถัง</td></tr><tr><th scope="row">พื้นที่ทาต่อถัง (โดยประมาณ)</th><td>ประมาณ 60–80 m² (ทา 2 ชั้น ขึ้นอยู่กับสภาพพื้นผิว)</td></tr><tr><th scope="row">เหมาะสำหรับ</th><td>พื้นผิวกระเบื้อง พื้นผิวมอร์ตาร์ปูนซีเมนต์ พื้นผิวคอนกรีต พื้นผิวสีเก่า; ทั้งภายในและภายนอก</td></tr><tr><th scope="row">อุปกรณ์ที่ใช้ทา</th><td>แปรง ลูกกลิ้ง</td></tr><tr><th scope="row">เวลาแห้ง</th><td>แห้งผิวประมาณ 2–3 ชั่วโมง; แห้งสนิทประมาณ 24 ชั่วโมง</td></tr><tr><th scope="row">อายุการเก็บรักษา</th><td>—</td></tr>
+<tr><th scope="row">ประเภทผลิตภัณฑ์</th><td>น้ำยาเคลือบกันซึมชนิดใส สำหรับงานซ่อมแซม ใช้งานง่าย</td></tr><tr><th scope="row">สี</th><td>ใส (เมื่อแห้ง)</td></tr><tr><th scope="row">บรรจุภัณฑ์</th><td>20 kg/ถัง</td></tr><tr><th scope="row">พื้นที่ทาต่อถัง (โดยประมาณ)</th><td>ประมาณ 60⁠–⁠80 m² (ทา 2 ชั้น ขึ้นอยู่กับสภาพพื้นผิว)</td></tr><tr><th scope="row">เหมาะสำหรับ</th><td>พื้นผิวกระเบื้อง พื้นผิวมอร์ตาร์ปูนซีเมนต์ พื้นผิวคอนกรีต พื้นผิวสีเก่า; ทั้งภายในและภายนอก</td></tr><tr><th scope="row">อุปกรณ์ที่ใช้ทา</th><td>แปรง ลูกกลิ้ง</td></tr><tr><th scope="row">เวลาแห้ง</th><td>แห้งผิวประมาณ 2⁠–⁠3 ชั่วโมง; แห้งสนิทประมาณ 24 ชั่วโมง</td></tr><tr><th scope="row">อายุการเก็บรักษา</th><td>—</td></tr>
 </tbody></table></div>
 <div><h2 class="sub">มาตรฐานและการรับรอง</h2><ul class="certs-l"><li>—</li></ul></div>
 </div>

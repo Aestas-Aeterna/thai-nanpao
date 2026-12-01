@@ -1188,6 +1188,43 @@ main:has(.ind-cmp) .pc-media .media img{padding:10% !important;box-sizing:border
  .hero-cta>a:nth-child(3){display:none !important}
 }
 
+
+@media (min-width:761px){.pi-hd>.media{aspect-ratio:1 / 1 !important}}
+.pi-txt>.pi-scope{padding:24px 0 0 !important;margin-top:32px;border-top:1px solid var(--line-2) !important;border-bottom:0 !important}
+.pi-txt>.pi-scope>h2{margin:0 0 12px !important}
+.pi-txt>.pi-scope :is(p,ul){max-width:none}
+
+
+@media (min-width:981px){
+ .ab-lead-blk+div{grid-template-rows:auto auto auto;row-gap:0 !important}
+ .ab-lead-blk+div>div{display:contents !important}
+ .ab-lead-blk+div>div>h3{grid-row:1;margin:0 !important;padding-top:20px;border-top:1px solid var(--ink)}
+ .ab-lead-blk+div>div:nth-child(1)>*{grid-column:1}
+ .ab-lead-blk+div>div:nth-child(2)>*{grid-column:2}
+ .ab-lead-blk+div>div:nth-child(3)>*{grid-column:3}
+ .ab-lead-blk+div>div>.ab-div-p{grid-row:2;margin-top:12px}
+ .ab-lead-blk+div>div:nth-child(2)>.ab-div-p{display:contents}
+ .ab-lead-blk+div>div:nth-child(2)>.ab-div-p>p{grid-column:2;grid-row:2;margin-top:12px}
+ .ab-lead-blk+div>div:nth-child(2)>.ab-div-p>p+p{grid-column:1 / -1;grid-row:3;margin-top:24px;max-width:none}
+}
+
+
+main section:has(.faq-grid){padding-bottom:96px !important}
+.faq-legal{background:var(--surface) !important;padding:96px 0 !important;border-top:0 !important}
+.faq-legal .legal :is(h2,h3){font-size:20px !important;line-height:1.4 !important;font-weight:500 !important;margin:0 !important}
+@media (max-width:760px){.faq-legal{padding:64px 0 !important}.faq-legal .legal :is(h2,h3){font-size:18px !important}}
+
+
+@media (max-width:760px){.lst .cards>.card,.rel .cards>.card,.picks .card,.sol-set .card{grid-template-rows:auto auto minmax(0,1fr) !important}}
+
+
+@media (max-width:760px){
+ .hero-art .gather,.hero-art img{width:100% !important;max-width:350px !important}
+ #contact .wrap>div:last-child{flex-direction:column;align-items:stretch;gap:8px !important;width:100%}
+ #contact .wrap>div:last-child>.btn-red{justify-content:center}
+ #contact .wrap>div:last-child>.btn-line{align-self:flex-start}
+}
+
 .lst-hd{display:flex;flex-direction:column;gap:16px;max-width:760px;padding:72px 0 48px}
 .lst{display:grid;grid-template-columns:232px minmax(0,1fr);gap:64px;align-items:start;padding-bottom:120px}
 .flt{position:sticky;top:100px;display:flex;flex-direction:column;gap:28px}
@@ -1322,7 +1359,7 @@ main:has(.ind-cmp) .pc-media .media img{padding:10% !important;box-sizing:border
 <div class="lst-cur"><h2>DA-101</h2><p>EVA 乳液</p></div>
 <div class="am">
 <div><h2 class="sub">常見用途</h2><ul class="sells"><li><img fetchpriority="high" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>PVC 膜、TP 合板、紙、PU／EVA／PS 泡棉貼合</span></li><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>起黏快</span></li></ul></div>
-<div><h2 class="sub">規格</h2><table class="dtable"><tbody><tr><th scope="row">主成分</th><td>EVA 乳液</td></tr><tr><th scope="row">黏度（cps，25 °C）</th><td>1,500–2,500</td></tr><tr><th scope="row">固含量</th><td>55 ± 1%</td></tr><tr><th scope="row">保存期限</th><td>9 個月</td></tr></tbody></table>
+<div><h2 class="sub">規格</h2><table class="dtable"><tbody><tr><th scope="row">主成分</th><td>EVA 乳液</td></tr><tr><th scope="row">黏度（cps，25 °C）</th><td>1,500⁠–⁠2,500</td></tr><tr><th scope="row">固含量</th><td>55 ± 1%</td></tr><tr><th scope="row">保存期限</th><td>9 個月</td></tr></tbody></table>
 <p class="ind-src">數據取自產品技術資料表（TDS）；實際適用性受基材、環境與製程影響，量產前請先試作確認。</p></div>
 </div>
 </div>
@@ -1330,7 +1367,7 @@ main:has(.ind-cmp) .pc-media .media img{padding:10% !important;box-sizing:border
 <div class="lst-cur"><h2>DA-102H</h2><p>EVA 乳液</p></div>
 <div class="am">
 <div><h2 class="sub">常見用途</h2><ul class="sells"><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>PVC 膜、TP 合板、紙、PU／EVA／PS 泡棉貼合</span></li><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>起黏快</span></li></ul></div>
-<div><h2 class="sub">規格</h2><table class="dtable"><tbody><tr><th scope="row">主成分</th><td>EVA 乳液</td></tr><tr><th scope="row">黏度（cps，25 °C）</th><td>3,500–4,500</td></tr><tr><th scope="row">固含量</th><td>55 ± 1%</td></tr><tr><th scope="row">保存期限</th><td>9 個月</td></tr></tbody></table>
+<div><h2 class="sub">規格</h2><table class="dtable"><tbody><tr><th scope="row">主成分</th><td>EVA 乳液</td></tr><tr><th scope="row">黏度（cps，25 °C）</th><td>3,500⁠–⁠4,500</td></tr><tr><th scope="row">固含量</th><td>55 ± 1%</td></tr><tr><th scope="row">保存期限</th><td>9 個月</td></tr></tbody></table>
 <p class="ind-src">數據取自產品技術資料表（TDS）；實際適用性受基材、環境與製程影響，量產前請先試作確認。</p></div>
 </div>
 </div>
@@ -1338,7 +1375,7 @@ main:has(.ind-cmp) .pc-media .media img{padding:10% !important;box-sizing:border
 <div class="lst-cur"><h2>LP-120H</h2><p>EVA 乳液</p></div>
 <div class="am">
 <div><h2 class="sub">常見用途</h2><ul class="sells"><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>PVC 膜、TP 合板、紙、PU／EVA／PS 泡棉貼合</span></li><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>起黏快</span></li></ul></div>
-<div><h2 class="sub">規格</h2><table class="dtable"><tbody><tr><th scope="row">主成分</th><td>EVA 乳液</td></tr><tr><th scope="row">黏度（cps，25 °C）</th><td>3,500–4,500</td></tr><tr><th scope="row">固含量</th><td>55 ± 1%</td></tr><tr><th scope="row">保存期限</th><td>9 個月</td></tr></tbody></table>
+<div><h2 class="sub">規格</h2><table class="dtable"><tbody><tr><th scope="row">主成分</th><td>EVA 乳液</td></tr><tr><th scope="row">黏度（cps，25 °C）</th><td>3,500⁠–⁠4,500</td></tr><tr><th scope="row">固含量</th><td>55 ± 1%</td></tr><tr><th scope="row">保存期限</th><td>9 個月</td></tr></tbody></table>
 <p class="ind-src">數據取自產品技術資料表（TDS）；實際適用性受基材、環境與製程影響，量產前請先試作確認。</p></div>
 </div>
 </div>
@@ -1346,7 +1383,7 @@ main:has(.ind-cmp) .pc-media .media img{padding:10% !important;box-sizing:border
 <div class="lst-cur"><h2>LP-120HW</h2><p>EVA 乳液</p></div>
 <div class="am">
 <div><h2 class="sub">常見用途</h2><ul class="sells"><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>PVC 膜、TP 合板、紙、PU／EVA／PS 泡棉貼合</span></li><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>耐黃變性優異</span></li></ul></div>
-<div><h2 class="sub">規格</h2><table class="dtable"><tbody><tr><th scope="row">主成分</th><td>EVA 乳液</td></tr><tr><th scope="row">黏度（cps，25 °C）</th><td>2,500–4,500</td></tr><tr><th scope="row">固含量</th><td>55 ± 1%</td></tr><tr><th scope="row">保存期限</th><td>9 個月</td></tr></tbody></table>
+<div><h2 class="sub">規格</h2><table class="dtable"><tbody><tr><th scope="row">主成分</th><td>EVA 乳液</td></tr><tr><th scope="row">黏度（cps，25 °C）</th><td>2,500⁠–⁠4,500</td></tr><tr><th scope="row">固含量</th><td>55 ± 1%</td></tr><tr><th scope="row">保存期限</th><td>9 個月</td></tr></tbody></table>
 <p class="ind-src">數據取自產品技術資料表（TDS）；實際適用性受基材、環境與製程影響，量產前請先試作確認。</p></div>
 </div>
 </div>
@@ -1354,7 +1391,7 @@ main:has(.ind-cmp) .pc-media .media img{padding:10% !important;box-sizing:border
 <div class="lst-cur"><h2>LP-1107</h2><p>EVA 乳液</p></div>
 <div class="am">
 <div><h2 class="sub">常見用途</h2><ul class="sells"><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>木製家具與建材、天然皮革、布、木塊、PS 泡棉、紙盒、軟木成型</span></li><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>乾燥後手感柔軟</span></li></ul></div>
-<div><h2 class="sub">規格</h2><table class="dtable"><tbody><tr><th scope="row">主成分</th><td>EVA 乳液</td></tr><tr><th scope="row">黏度（cps，25 °C）</th><td>1,500–2,500</td></tr><tr><th scope="row">固含量</th><td>55 ± 1%</td></tr><tr><th scope="row">保存期限</th><td>6 個月</td></tr></tbody></table>
+<div><h2 class="sub">規格</h2><table class="dtable"><tbody><tr><th scope="row">主成分</th><td>EVA 乳液</td></tr><tr><th scope="row">黏度（cps，25 °C）</th><td>1,500⁠–⁠2,500</td></tr><tr><th scope="row">固含量</th><td>55 ± 1%</td></tr><tr><th scope="row">保存期限</th><td>6 個月</td></tr></tbody></table>
 <p class="ind-src">數據取自產品技術資料表（TDS）；實際適用性受基材、環境與製程影響，量產前請先試作確認。</p></div>
 </div>
 </div>
@@ -1362,7 +1399,7 @@ main:has(.ind-cmp) .pc-media .media img{padding:10% !important;box-sizing:border
 <div class="lst-cur"><h2>S-LP5338</h2><p>EVA 乳液</p></div>
 <div class="am">
 <div><h2 class="sub">常見用途</h2><ul class="sells"><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>木製家具與建材、天然皮革、布、木塊、PS 泡棉、紙盒、軟木成型</span></li><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>乾燥後手感柔軟</span></li></ul></div>
-<div><h2 class="sub">規格</h2><table class="dtable"><tbody><tr><th scope="row">主成分</th><td>EVA 乳液</td></tr><tr><th scope="row">黏度（cps，25 °C）</th><td>65,000–75,000</td></tr><tr><th scope="row">固含量</th><td>53 ± 2%</td></tr><tr><th scope="row">保存期限</th><td>6 個月</td></tr></tbody></table>
+<div><h2 class="sub">規格</h2><table class="dtable"><tbody><tr><th scope="row">主成分</th><td>EVA 乳液</td></tr><tr><th scope="row">黏度（cps，25 °C）</th><td>65,000⁠–⁠75,000</td></tr><tr><th scope="row">固含量</th><td>53 ± 2%</td></tr><tr><th scope="row">保存期限</th><td>6 個月</td></tr></tbody></table>
 <p class="ind-src">數據取自產品技術資料表（TDS）；實際適用性受基材、環境與製程影響，量產前請先試作確認。</p></div>
 </div>
 </div>
@@ -1370,7 +1407,7 @@ main:has(.ind-cmp) .pc-media .media img{padding:10% !important;box-sizing:border
 <div class="lst-cur"><h2>NO.6（S-LP5950LL）</h2><p>EVA 乳液</p></div>
 <div class="am">
 <div><h2 class="sub">常見用途</h2><ul class="sells"><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>PVC 膜、TP 合板、紙、泡棉、不織布</span></li><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>可滾塗、噴塗或注膠</span></li></ul></div>
-<div><h2 class="sub">規格</h2><table class="dtable"><tbody><tr><th scope="row">主成分</th><td>EVA 乳液</td></tr><tr><th scope="row">黏度（cps，25 °C）</th><td>400–600</td></tr><tr><th scope="row">固含量</th><td>51 ± 1%</td></tr><tr><th scope="row">保存期限</th><td>6 個月</td></tr><tr><th scope="row">法規與標準</th><td>成分皆列於 US FDA 21 CFR 175.105</td></tr></tbody></table>
+<div><h2 class="sub">規格</h2><table class="dtable"><tbody><tr><th scope="row">主成分</th><td>EVA 乳液</td></tr><tr><th scope="row">黏度（cps，25 °C）</th><td>400⁠–⁠600</td></tr><tr><th scope="row">固含量</th><td>51 ± 1%</td></tr><tr><th scope="row">保存期限</th><td>6 個月</td></tr><tr><th scope="row">法規與標準</th><td>成分皆列於 US FDA 21 CFR 175.105</td></tr></tbody></table>
 <p class="ind-src">數據取自產品技術資料表（TDS）；實際適用性受基材、環境與製程影響，量產前請先試作確認。</p></div>
 </div>
 </div>
@@ -1378,7 +1415,7 @@ main:has(.ind-cmp) .pc-media .media img{padding:10% !important;box-sizing:border
 <div class="lst-cur"><h2>S-LP5352</h2><p>EVA／壓克力改質乳液</p></div>
 <div class="am">
 <div><h2 class="sub">常見用途</h2><ul class="sells"><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>UV 上光面紙盒貼合</span></li></ul></div>
-<div><h2 class="sub">規格</h2><table class="dtable"><tbody><tr><th scope="row">主成分</th><td>EVA／壓克力改質乳液</td></tr><tr><th scope="row">黏度（cps，25 °C）</th><td>15,000–30,000</td></tr><tr><th scope="row">固含量</th><td>52 ± 2%</td></tr><tr><th scope="row">保存期限</th><td>6 個月</td></tr></tbody></table>
+<div><h2 class="sub">規格</h2><table class="dtable"><tbody><tr><th scope="row">主成分</th><td>EVA／壓克力改質乳液</td></tr><tr><th scope="row">黏度（cps，25 °C）</th><td>15,000⁠–⁠30,000</td></tr><tr><th scope="row">固含量</th><td>52 ± 2%</td></tr><tr><th scope="row">保存期限</th><td>6 個月</td></tr></tbody></table>
 <p class="ind-src">數據取自產品技術資料表（TDS）；實際適用性受基材、環境與製程影響，量產前請先試作確認。</p></div>
 </div>
 </div>
@@ -1386,7 +1423,7 @@ main:has(.ind-cmp) .pc-media .media img{padding:10% !important;box-sizing:border
 <div class="lst-cur"><h2>PR-382H</h2><p>PVAc 共聚乳液</p></div>
 <div class="am">
 <div><h2 class="sub">常見用途</h2><ul class="sells"><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>家具與建材、天然皮革、布、木塊、PS 泡棉、紙盒、軟木成型</span></li></ul></div>
-<div><h2 class="sub">規格</h2><table class="dtable"><tbody><tr><th scope="row">主成分</th><td>PVAc 共聚乳液</td></tr><tr><th scope="row">黏度（cps，25 °C）</th><td>70,000–80,000</td></tr><tr><th scope="row">固含量</th><td>50 ± 1%</td></tr><tr><th scope="row">保存期限</th><td>6 個月</td></tr><tr><th scope="row">包裝</th><td>20 kg 箱裝／100 kg 桶裝</td></tr></tbody></table>
+<div><h2 class="sub">規格</h2><table class="dtable"><tbody><tr><th scope="row">主成分</th><td>PVAc 共聚乳液</td></tr><tr><th scope="row">黏度（cps，25 °C）</th><td>70,000⁠–⁠80,000</td></tr><tr><th scope="row">固含量</th><td>50 ± 1%</td></tr><tr><th scope="row">保存期限</th><td>6 個月</td></tr><tr><th scope="row">包裝</th><td>20 kg 箱裝／100 kg 桶裝</td></tr></tbody></table>
 <p class="ind-src">數據取自產品技術資料表（TDS）；實際適用性受基材、環境與製程影響，量產前請先試作確認。</p></div>
 </div>
 </div>
@@ -1394,7 +1431,7 @@ main:has(.ind-cmp) .pc-media .media img{padding:10% !important;box-sizing:border
 <div class="lst-cur"><h2>3850HD-B</h2><p>PVAc 共聚乳液（藍色）</p></div>
 <div class="am">
 <div><h2 class="sub">常見用途</h2><ul class="sells"><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>家具與建材、天然皮革、布、木塊、PS 泡棉、紙盒、軟木成型</span></li></ul></div>
-<div><h2 class="sub">規格</h2><table class="dtable"><tbody><tr><th scope="row">主成分</th><td>PVAc 共聚乳液（藍色）</td></tr><tr><th scope="row">黏度（cps，25 °C）</th><td>70,000–80,000</td></tr><tr><th scope="row">固含量</th><td>50 ± 1%</td></tr><tr><th scope="row">保存期限</th><td>6 個月</td></tr><tr><th scope="row">包裝</th><td>20 kg 箱裝／100 kg 桶裝</td></tr></tbody></table>
+<div><h2 class="sub">規格</h2><table class="dtable"><tbody><tr><th scope="row">主成分</th><td>PVAc 共聚乳液（藍色）</td></tr><tr><th scope="row">黏度（cps，25 °C）</th><td>70,000⁠–⁠80,000</td></tr><tr><th scope="row">固含量</th><td>50 ± 1%</td></tr><tr><th scope="row">保存期限</th><td>6 個月</td></tr><tr><th scope="row">包裝</th><td>20 kg 箱裝／100 kg 桶裝</td></tr></tbody></table>
 <p class="ind-src">數據取自產品技術資料表（TDS）；實際適用性受基材、環境與製程影響，量產前請先試作確認。</p></div>
 </div>
 </div>
@@ -1402,7 +1439,7 @@ main:has(.ind-cmp) .pc-media .media img{padding:10% !important;box-sizing:border
 <div class="lst-cur"><h2>PR-276X</h2><p>PVAc 共聚乳液</p></div>
 <div class="am">
 <div><h2 class="sub">常見用途</h2><ul class="sells"><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>家具與建材、天然皮革、布、木塊、PS 泡棉、紙盒、軟木成型</span></li></ul></div>
-<div><h2 class="sub">規格</h2><table class="dtable"><tbody><tr><th scope="row">主成分</th><td>PVAc 共聚乳液</td></tr><tr><th scope="row">黏度（cps，25 °C）</th><td>120,000–140,000</td></tr><tr><th scope="row">固含量</th><td>35 ± 1%</td></tr><tr><th scope="row">保存期限</th><td>6 個月</td></tr><tr><th scope="row">包裝</th><td>20 kg 箱裝／100 kg 桶裝</td></tr></tbody></table>
+<div><h2 class="sub">規格</h2><table class="dtable"><tbody><tr><th scope="row">主成分</th><td>PVAc 共聚乳液</td></tr><tr><th scope="row">黏度（cps，25 °C）</th><td>120,000⁠–⁠140,000</td></tr><tr><th scope="row">固含量</th><td>35 ± 1%</td></tr><tr><th scope="row">保存期限</th><td>6 個月</td></tr><tr><th scope="row">包裝</th><td>20 kg 箱裝／100 kg 桶裝</td></tr></tbody></table>
 <p class="ind-src">數據取自產品技術資料表（TDS）；實際適用性受基材、環境與製程影響，量產前請先試作確認。</p></div>
 </div>
 </div>
@@ -1410,7 +1447,7 @@ main:has(.ind-cmp) .pc-media .media img{padding:10% !important;box-sizing:border
 <div class="lst-cur"><h2>PR-001</h2><p>PVA 水溶液</p></div>
 <div class="am">
 <div><h2 class="sub">常見用途</h2><ul class="sells"><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>白膠、紙用膠、建築用膠、再濕膠之配方原料</span></li></ul></div>
-<div><h2 class="sub">規格</h2><table class="dtable"><tbody><tr><th scope="row">主成分</th><td>PVA 水溶液</td></tr><tr><th scope="row">黏度（cps，25 °C）</th><td>70,000–80,000</td></tr><tr><th scope="row">固含量</th><td>19 ± 1%</td></tr><tr><th scope="row">保存期限</th><td>4 個月</td></tr></tbody></table>
+<div><h2 class="sub">規格</h2><table class="dtable"><tbody><tr><th scope="row">主成分</th><td>PVA 水溶液</td></tr><tr><th scope="row">黏度（cps，25 °C）</th><td>70,000⁠–⁠80,000</td></tr><tr><th scope="row">固含量</th><td>19 ± 1%</td></tr><tr><th scope="row">保存期限</th><td>4 個月</td></tr></tbody></table>
 <p class="ind-src">數據取自產品技術資料表（TDS）；實際適用性受基材、環境與製程影響，量產前請先試作確認。</p></div>
 </div>
 </div>
@@ -1421,10 +1458,10 @@ main:has(.ind-cmp) .pc-media .media img{padding:10% !important;box-sizing:border
 <div class="wrap">
 <h2>本類型號比較</h2>
 <div class="ind-tw"><table class="dtable ind-cmp"><thead><tr><th scope="col" class="">型號</th><th scope="col" class="">主成分</th><th scope="col" class="">黏度（cps）</th><th scope="col" class="">固含量</th><th scope="col" class="">保存期限</th></tr></thead><tbody>
-<tr><th scope="row"><span class="hy">DA-101</span></th><td class="">EVA 乳液</td><td class="">1,500–2,500</td><td class="">55 ± 1%</td><td class="">9 個月</td></tr><tr><th scope="row"><span class="hy">DA-102H</span></th><td class="">EVA 乳液</td><td class="">3,500–4,500</td><td class="">55 ± 1%</td><td class="">9 個月</td></tr><tr><th scope="row"><span class="hy">LP-120H</span></th><td class="">EVA 乳液</td><td class="">3,500–4,500</td><td class="">55 ± 1%</td><td class="">9 個月</td></tr><tr><th scope="row"><span class="hy">LP-120HW</span></th><td class="">EVA 乳液</td><td class="">2,500–4,500</td><td class="">55 ± 1%</td><td class="">9 個月</td></tr><tr><th scope="row"><span class="hy">LP-1107</span></th><td class="">EVA 乳液</td><td class="">1,500–2,500</td><td class="">55 ± 1%</td><td class="">6 個月</td></tr><tr><th scope="row"><span class="hy">S-LP5338</span></th><td class="">EVA 乳液</td><td class="">65,000–75,000</td><td class="">53 ± 2%</td><td class="">6 個月</td></tr><tr><th scope="row">NO.6（<span class="hy">S-LP5950LL</span>）</th><td class="">EVA 乳液</td><td class="">400–600</td><td class="">51 ± 1%</td><td class="">6 個月</td></tr><tr><th scope="row"><span class="hy">S-LP5352</span></th><td class="">EVA／壓克力改質乳液</td><td class="">15,000–30,000</td><td class="">52 ± 2%</td><td class="">6 個月</td></tr><tr><th scope="row"><span class="hy">PR-382H</span></th><td class="">PVAc 共聚乳液</td><td class="">70,000–80,000</td><td class="">50 ± 1%</td><td class="">6 個月</td></tr><tr><th scope="row"><span class="hy">3850HD-B</span></th><td class="">PVAc 共聚乳液（藍色）</td><td class="">70,000–80,000</td><td class="">50 ± 1%</td><td class="">6 個月</td></tr><tr><th scope="row"><span class="hy">PR-276X</span></th><td class="">PVAc 共聚乳液</td><td class="">120,000–140,000</td><td class="">35 ± 1%</td><td class="">6 個月</td></tr><tr><th scope="row"><span class="hy">PR-001</span></th><td class="">PVA 水溶液</td><td class="">70,000–80,000</td><td class="">19 ± 1%</td><td class="">4 個月</td></tr>
+<tr><th scope="row"><span class="hy">DA-101</span></th><td class="">EVA 乳液</td><td class="">1,500⁠–⁠2,500</td><td class="">55 ± 1%</td><td class="">9 個月</td></tr><tr><th scope="row"><span class="hy">DA-102H</span></th><td class="">EVA 乳液</td><td class="">3,500⁠–⁠4,500</td><td class="">55 ± 1%</td><td class="">9 個月</td></tr><tr><th scope="row"><span class="hy">LP-120H</span></th><td class="">EVA 乳液</td><td class="">3,500⁠–⁠4,500</td><td class="">55 ± 1%</td><td class="">9 個月</td></tr><tr><th scope="row"><span class="hy">LP-120HW</span></th><td class="">EVA 乳液</td><td class="">2,500⁠–⁠4,500</td><td class="">55 ± 1%</td><td class="">9 個月</td></tr><tr><th scope="row"><span class="hy">LP-1107</span></th><td class="">EVA 乳液</td><td class="">1,500⁠–⁠2,500</td><td class="">55 ± 1%</td><td class="">6 個月</td></tr><tr><th scope="row"><span class="hy">S-LP5338</span></th><td class="">EVA 乳液</td><td class="">65,000⁠–⁠75,000</td><td class="">53 ± 2%</td><td class="">6 個月</td></tr><tr><th scope="row">NO.6（<span class="hy">S-LP5950LL</span>）</th><td class="">EVA 乳液</td><td class="">400⁠–⁠600</td><td class="">51 ± 1%</td><td class="">6 個月</td></tr><tr><th scope="row"><span class="hy">S-LP5352</span></th><td class="">EVA／壓克力改質乳液</td><td class="">15,000⁠–⁠30,000</td><td class="">52 ± 2%</td><td class="">6 個月</td></tr><tr><th scope="row"><span class="hy">PR-382H</span></th><td class="">PVAc 共聚乳液</td><td class="">70,000⁠–⁠80,000</td><td class="">50 ± 1%</td><td class="">6 個月</td></tr><tr><th scope="row"><span class="hy">3850HD-B</span></th><td class="">PVAc 共聚乳液（藍色）</td><td class="">70,000⁠–⁠80,000</td><td class="">50 ± 1%</td><td class="">6 個月</td></tr><tr><th scope="row"><span class="hy">PR-276X</span></th><td class="">PVAc 共聚乳液</td><td class="">120,000⁠–⁠140,000</td><td class="">35 ± 1%</td><td class="">6 個月</td></tr><tr><th scope="row"><span class="hy">PR-001</span></th><td class="">PVA 水溶液</td><td class="">70,000⁠–⁠80,000</td><td class="">19 ± 1%</td><td class="">4 個月</td></tr>
 </tbody></table></div>
 <div class="cmp-m"></div>
-<div class="cmp-a"><div class="cmp-a-h"><span>黏度（cps）</span><span>固含量</span><span>保存期限</span></div><div class="cmp-a-r is-cur" data-mrow="0"><b>DA-101</b><span>1,500–2,500</span><span>55 ± 1%</span><span>9 個月</span></div><div class="cmp-a-r " data-mrow="1"><b>DA-102H</b><span>3,500–4,500</span><span>55 ± 1%</span><span>9 個月</span></div><div class="cmp-a-r " data-mrow="2"><b>LP-120H</b><span>3,500–4,500</span><span>55 ± 1%</span><span>9 個月</span></div><div class="cmp-a-r " data-mrow="3"><b>LP-120HW</b><span>2,500–4,500</span><span>55 ± 1%</span><span>9 個月</span></div><div class="cmp-a-r " data-mrow="4"><b>LP-1107</b><span>1,500–2,500</span><span>55 ± 1%</span><span>6 個月</span></div><div class="cmp-a-r " data-mrow="5"><b>S-LP5338</b><span>65,000–75,000</span><span>53 ± 2%</span><span>6 個月</span></div><div class="cmp-a-r " data-mrow="6"><b>NO.6（S-LP5950LL）</b><span>400–600</span><span>51 ± 1%</span><span>6 個月</span></div><div class="cmp-a-r " data-mrow="7"><b>S-LP5352</b><span>15,000–30,000</span><span>52 ± 2%</span><span>6 個月</span></div><div class="cmp-a-r " data-mrow="8"><b>PR-382H</b><span>70,000–80,000</span><span>50 ± 1%</span><span>6 個月</span></div><div class="cmp-a-r " data-mrow="9"><b>3850HD-B</b><span>70,000–80,000</span><span>50 ± 1%</span><span>6 個月</span></div><div class="cmp-a-r " data-mrow="10"><b>PR-276X</b><span>120,000–140,000</span><span>35 ± 1%</span><span>6 個月</span></div><div class="cmp-a-r " data-mrow="11"><b>PR-001</b><span>70,000–80,000</span><span>19 ± 1%</span><span>4 個月</span></div></div>
+<div class="cmp-a"><div class="cmp-a-h"><span>黏度（cps）</span><span>固含量</span><span>保存期限</span></div><div class="cmp-a-r is-cur" data-mrow="0"><b>DA-101</b><span>1,500⁠–⁠2,500</span><span>55 ± 1%</span><span>9 個月</span></div><div class="cmp-a-r " data-mrow="1"><b>DA-102H</b><span>3,500⁠–⁠4,500</span><span>55 ± 1%</span><span>9 個月</span></div><div class="cmp-a-r " data-mrow="2"><b>LP-120H</b><span>3,500⁠–⁠4,500</span><span>55 ± 1%</span><span>9 個月</span></div><div class="cmp-a-r " data-mrow="3"><b>LP-120HW</b><span>2,500⁠–⁠4,500</span><span>55 ± 1%</span><span>9 個月</span></div><div class="cmp-a-r " data-mrow="4"><b>LP-1107</b><span>1,500⁠–⁠2,500</span><span>55 ± 1%</span><span>6 個月</span></div><div class="cmp-a-r " data-mrow="5"><b>S-LP5338</b><span>65,000⁠–⁠75,000</span><span>53 ± 2%</span><span>6 個月</span></div><div class="cmp-a-r " data-mrow="6"><b>NO.6（S-LP5950LL）</b><span>400⁠–⁠600</span><span>51 ± 1%</span><span>6 個月</span></div><div class="cmp-a-r " data-mrow="7"><b>S-LP5352</b><span>15,000⁠–⁠30,000</span><span>52 ± 2%</span><span>6 個月</span></div><div class="cmp-a-r " data-mrow="8"><b>PR-382H</b><span>70,000⁠–⁠80,000</span><span>50 ± 1%</span><span>6 個月</span></div><div class="cmp-a-r " data-mrow="9"><b>3850HD-B</b><span>70,000⁠–⁠80,000</span><span>50 ± 1%</span><span>6 個月</span></div><div class="cmp-a-r " data-mrow="10"><b>PR-276X</b><span>120,000⁠–⁠140,000</span><span>35 ± 1%</span><span>6 個月</span></div><div class="cmp-a-r " data-mrow="11"><b>PR-001</b><span>70,000⁠–⁠80,000</span><span>19 ± 1%</span><span>4 個月</span></div></div>
 </div>
 </section>
 <section class="rel">

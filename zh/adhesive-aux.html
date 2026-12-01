@@ -1188,6 +1188,43 @@ main:has(.ind-cmp) .pc-media .media img{padding:10% !important;box-sizing:border
  .hero-cta>a:nth-child(3){display:none !important}
 }
 
+
+@media (min-width:761px){.pi-hd>.media{aspect-ratio:1 / 1 !important}}
+.pi-txt>.pi-scope{padding:24px 0 0 !important;margin-top:32px;border-top:1px solid var(--line-2) !important;border-bottom:0 !important}
+.pi-txt>.pi-scope>h2{margin:0 0 12px !important}
+.pi-txt>.pi-scope :is(p,ul){max-width:none}
+
+
+@media (min-width:981px){
+ .ab-lead-blk+div{grid-template-rows:auto auto auto;row-gap:0 !important}
+ .ab-lead-blk+div>div{display:contents !important}
+ .ab-lead-blk+div>div>h3{grid-row:1;margin:0 !important;padding-top:20px;border-top:1px solid var(--ink)}
+ .ab-lead-blk+div>div:nth-child(1)>*{grid-column:1}
+ .ab-lead-blk+div>div:nth-child(2)>*{grid-column:2}
+ .ab-lead-blk+div>div:nth-child(3)>*{grid-column:3}
+ .ab-lead-blk+div>div>.ab-div-p{grid-row:2;margin-top:12px}
+ .ab-lead-blk+div>div:nth-child(2)>.ab-div-p{display:contents}
+ .ab-lead-blk+div>div:nth-child(2)>.ab-div-p>p{grid-column:2;grid-row:2;margin-top:12px}
+ .ab-lead-blk+div>div:nth-child(2)>.ab-div-p>p+p{grid-column:1 / -1;grid-row:3;margin-top:24px;max-width:none}
+}
+
+
+main section:has(.faq-grid){padding-bottom:96px !important}
+.faq-legal{background:var(--surface) !important;padding:96px 0 !important;border-top:0 !important}
+.faq-legal .legal :is(h2,h3){font-size:20px !important;line-height:1.4 !important;font-weight:500 !important;margin:0 !important}
+@media (max-width:760px){.faq-legal{padding:64px 0 !important}.faq-legal .legal :is(h2,h3){font-size:18px !important}}
+
+
+@media (max-width:760px){.lst .cards>.card,.rel .cards>.card,.picks .card,.sol-set .card{grid-template-rows:auto auto minmax(0,1fr) !important}}
+
+
+@media (max-width:760px){
+ .hero-art .gather,.hero-art img{width:100% !important;max-width:350px !important}
+ #contact .wrap>div:last-child{flex-direction:column;align-items:stretch;gap:8px !important;width:100%}
+ #contact .wrap>div:last-child>.btn-red{justify-content:center}
+ #contact .wrap>div:last-child>.btn-line{align-self:flex-start}
+}
+
 .lst-hd{display:flex;flex-direction:column;gap:16px;max-width:760px;padding:72px 0 48px}
 .lst{display:grid;grid-template-columns:232px minmax(0,1fr);gap:64px;align-items:start;padding-bottom:120px}
 .flt{position:sticky;top:100px;display:flex;flex-direction:column;gap:28px}
@@ -1322,7 +1359,7 @@ main:has(.ind-cmp) .pc-media .media img{padding:10% !important;box-sizing:border
 <div class="lst-cur"><h2>PN-70</h2><p>TDI 系芳香族聚異氰酸酯</p></div>
 <div class="am">
 <div><h2 class="sub">常見用途</h2><ul class="sells"><li><img fetchpriority="high" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>PU 接著劑或塗料之交聯</span></li></ul></div>
-<div><h2 class="sub">規格</h2><table class="dtable"><tbody><tr><th scope="row">主成分</th><td>TDI 系芳香族聚異氰酸酯</td></tr><tr><th scope="row">黏度（cps，25 °C）</th><td>1,000–1,600</td></tr><tr><th scope="row">固含量</th><td>72 ± 3%</td></tr><tr><th scope="row">保存期限</th><td>6 個月</td></tr><tr><th scope="row">NCO 含量</th><td>13 ± 2%</td></tr></tbody></table>
+<div><h2 class="sub">規格</h2><table class="dtable"><tbody><tr><th scope="row">主成分</th><td>TDI 系芳香族聚異氰酸酯</td></tr><tr><th scope="row">黏度（cps，25 °C）</th><td>1,000⁠–⁠1,600</td></tr><tr><th scope="row">固含量</th><td>72 ± 3%</td></tr><tr><th scope="row">保存期限</th><td>6 個月</td></tr><tr><th scope="row">NCO 含量</th><td>13 ± 2%</td></tr></tbody></table>
 <p class="ind-src">數據取自產品技術資料表（TDS）；實際適用性受基材、環境與製程影響，量產前請先試作確認。</p></div>
 </div>
 </div>
@@ -1330,7 +1367,7 @@ main:has(.ind-cmp) .pc-media .media img{padding:10% !important;box-sizing:border
 <div class="lst-cur"><h2>NP-RFE</h2><p>芳香族聚異氰酸酯</p></div>
 <div class="am">
 <div><h2 class="sub">常見用途</h2><ul class="sells"><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>CR 膠等之交聯</span></li><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>提升初期接著力、耐熱性與耐水解性</span></li></ul></div>
-<div><h2 class="sub">規格</h2><table class="dtable"><tbody><tr><th scope="row">主成分</th><td>芳香族聚異氰酸酯</td></tr><tr><th scope="row">黏度（cps，25 °C）</th><td>&lt; 100</td></tr><tr><th scope="row">固含量</th><td>11–15%</td></tr><tr><th scope="row">保存期限</th><td>12 個月</td></tr><tr><th scope="row">NCO 含量</th><td>3.5–7.5%</td></tr></tbody></table>
+<div><h2 class="sub">規格</h2><table class="dtable"><tbody><tr><th scope="row">主成分</th><td>芳香族聚異氰酸酯</td></tr><tr><th scope="row">黏度（cps，25 °C）</th><td>&lt; 100</td></tr><tr><th scope="row">固含量</th><td>11⁠–⁠15%</td></tr><tr><th scope="row">保存期限</th><td>12 個月</td></tr><tr><th scope="row">NCO 含量</th><td>3.5⁠–⁠7.5%</td></tr></tbody></table>
 <p class="ind-src">數據取自產品技術資料表（TDS）；實際適用性受基材、環境與製程影響，量產前請先試作確認。</p></div>
 </div>
 </div>
@@ -1338,7 +1375,7 @@ main:has(.ind-cmp) .pc-media .media img{padding:10% !important;box-sizing:border
 <div class="lst-cur"><h2>258N</h2><p>處理劑，不含甲苯</p></div>
 <div class="am">
 <div><h2 class="sub">常見用途</h2><ul class="sells"><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>橡膠與 TPR 表面清潔</span></li><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>亦適用於 PU 泡棉、皮革與 EVA</span></li><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>可用於稀釋 CR 膠</span></li></ul></div>
-<div><h2 class="sub">規格</h2><table class="dtable"><tbody><tr><th scope="row">主成分</th><td>處理劑，不含甲苯</td></tr><tr><th scope="row">黏度（cps，25 °C）</th><td>&lt; 20</td></tr><tr><th scope="row">固含量</th><td>&lt; 1%</td></tr><tr><th scope="row">保存期限</th><td>12 個月</td></tr></tbody></table>
+<div><h2 class="sub">規格</h2><table class="dtable"><tbody><tr><th scope="row">主成分</th><td>處理劑，不含甲苯</td></tr><tr><th scope="row">黏度（cps，25 °C）</th><td>&lt; 20</td></tr><tr><th scope="row">固含量</th><td>&lt; 1%</td></tr><tr><th scope="row">保存期限</th><td>12 個月</td></tr></tbody></table>
 <p class="ind-src">數據取自產品技術資料表（TDS）；實際適用性受基材、環境與製程影響，量產前請先試作確認。</p></div>
 </div>
 </div>
@@ -1346,7 +1383,7 @@ main:has(.ind-cmp) .pc-media .media img{padding:10% !important;box-sizing:border
 <div class="lst-cur"><h2>SNO-291</h2><p>清洗劑，不含甲苯</p></div>
 <div class="am">
 <div><h2 class="sub">常見用途</h2><ul class="sells"><li><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23D7000F%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012.5l4.5%204.5L19%207.5%22%2F%3E%3C%2Fsvg%3E" alt=""><span>毛刷、工具與機台表面清潔</span></li></ul></div>
-<div><h2 class="sub">規格</h2><table class="dtable"><tbody><tr><th scope="row">主成分</th><td>清洗劑，不含甲苯</td></tr><tr><th scope="row">黏度（cps，25 °C）</th><td>&lt; 20</td></tr><tr><th scope="row">固含量</th><td>&lt; 1%</td></tr><tr><th scope="row">保存期限</th><td>12 個月</td></tr></tbody></table>
+<div><h2 class="sub">規格</h2><table class="dtable"><tbody><tr><th scope="row">主成分</th><td>清洗劑，不含甲苯</td></tr><tr><th scope="row">黏度（cps，25 °C）</th><td>&lt; 20</td></tr><tr><th scope="row">固含量</th><td>&lt; 1%</td></tr><tr><th scope="row">保存期限</th><td>12 個月</td></tr></tbody></table>
 <p class="ind-src">數據取自產品技術資料表（TDS）；實際適用性受基材、環境與製程影響，量產前請先試作確認。</p></div>
 </div>
 </div>
@@ -1357,10 +1394,10 @@ main:has(.ind-cmp) .pc-media .media img{padding:10% !important;box-sizing:border
 <div class="wrap">
 <h2>本類型號比較</h2>
 <div class="ind-tw"><table class="dtable ind-cmp"><thead><tr><th scope="col" class="">型號</th><th scope="col" class="">主成分</th><th scope="col" class="">黏度（cps）</th><th scope="col" class="">固含量</th><th scope="col" class="">保存期限</th></tr></thead><tbody>
-<tr><th scope="row"><span class="hy">PN-70</span></th><td class="">TDI 系芳香族聚異氰酸酯</td><td class="">1,000–1,600</td><td class="">72 ± 3%</td><td class="">6 個月</td></tr><tr><th scope="row"><span class="hy">NP-RFE</span></th><td class="">芳香族聚異氰酸酯</td><td class="">&lt; 100</td><td class="">11–15%</td><td class="">12 個月</td></tr><tr><th scope="row">258N</th><td class="">處理劑，不含甲苯</td><td class="">&lt; 20</td><td class="">&lt; 1%</td><td class="">12 個月</td></tr><tr><th scope="row"><span class="hy">SNO-291</span></th><td class="">清洗劑，不含甲苯</td><td class="">&lt; 20</td><td class="">&lt; 1%</td><td class="">12 個月</td></tr>
+<tr><th scope="row"><span class="hy">PN-70</span></th><td class="">TDI 系芳香族聚異氰酸酯</td><td class="">1,000⁠–⁠1,600</td><td class="">72 ± 3%</td><td class="">6 個月</td></tr><tr><th scope="row"><span class="hy">NP-RFE</span></th><td class="">芳香族聚異氰酸酯</td><td class="">&lt; 100</td><td class="">11⁠–⁠15%</td><td class="">12 個月</td></tr><tr><th scope="row">258N</th><td class="">處理劑，不含甲苯</td><td class="">&lt; 20</td><td class="">&lt; 1%</td><td class="">12 個月</td></tr><tr><th scope="row"><span class="hy">SNO-291</span></th><td class="">清洗劑，不含甲苯</td><td class="">&lt; 20</td><td class="">&lt; 1%</td><td class="">12 個月</td></tr>
 </tbody></table></div>
 <div class="cmp-m"></div>
-<div class="cmp-a"><div class="cmp-a-h"><span>黏度（cps）</span><span>固含量</span><span>保存期限</span></div><div class="cmp-a-r is-cur" data-mrow="0"><b>PN-70</b><span>1,000–1,600</span><span>72 ± 3%</span><span>6 個月</span></div><div class="cmp-a-r " data-mrow="1"><b>NP-RFE</b><span>&lt; 100</span><span>11–15%</span><span>12 個月</span></div><div class="cmp-a-r " data-mrow="2"><b>258N</b><span>&lt; 20</span><span>&lt; 1%</span><span>12 個月</span></div><div class="cmp-a-r " data-mrow="3"><b>SNO-291</b><span>&lt; 20</span><span>&lt; 1%</span><span>12 個月</span></div></div>
+<div class="cmp-a"><div class="cmp-a-h"><span>黏度（cps）</span><span>固含量</span><span>保存期限</span></div><div class="cmp-a-r is-cur" data-mrow="0"><b>PN-70</b><span>1,000⁠–⁠1,600</span><span>72 ± 3%</span><span>6 個月</span></div><div class="cmp-a-r " data-mrow="1"><b>NP-RFE</b><span>&lt; 100</span><span>11⁠–⁠15%</span><span>12 個月</span></div><div class="cmp-a-r " data-mrow="2"><b>258N</b><span>&lt; 20</span><span>&lt; 1%</span><span>12 個月</span></div><div class="cmp-a-r " data-mrow="3"><b>SNO-291</b><span>&lt; 20</span><span>&lt; 1%</span><span>12 個月</span></div></div>
 </div>
 </section>
 <section class="rel">
